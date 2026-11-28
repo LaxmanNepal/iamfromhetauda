@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:46:08.438587+00:00",
+  "updated_at": "2026-11-28T23:30:16.285437+00:00",
   "sources": [
     "OnlineKhabar",
     "Setopati",
@@ -32,9 +32,68 @@
       "source_count": 3,
       "verified": true,
       "local": true,
-      "score": 159.1,
+      "score": 136.1,
       "story_size": 3,
       "image_local": "images/news_5a6bba3df195e95a2a27.jpg"
+    },
+    {
+      "title": "जनताप्रति उत्तरदायी भएर काम गर्नुपर्छ : गृहमन्त्री गुरुङ",
+      "link": "https://www.ratopati.com/story/608254/we-must-act-responsibly-towards-the-people-home-minister-gurung",
+      "description": "सुनसरी । गृहमन्त्री सुधन गुरुङले जनताप्रति उत्तरदायी भएर काम गर्नुपर्ने बताएका छन् । शनिबार इटहरीमा आयोजित तमु ह्युल छोंज धी गुरुङ राष्ट्रिय परिषद्को १५औँ राष्ट्रिय पार्षद् सभालाई सम्बोधन गर्दै उनले जनताभन्दा माथि नेता नभई जनतालाई सधैँ",
+      "published": "2026-11-28T18:54:05+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/3GdMDj7kzy.jpg",
+      "related_sources": [
+        "Ratopati",
+        "Gorkhapatra Online"
+      ],
+      "id": "4220e9d116ba3d80",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 118.6,
+      "story_size": 2,
+      "image_local": "images/news_2889914e663a3d6bc6b1.jpg"
+    },
+    {
+      "title": "एक करोडभन्दा बढी मूल्यको फर्सीको बियाँ बरामद",
+      "link": "https://www.ratopati.com/story/608252/pumpkin-seeds-worth-over-rs-10-million-seized",
+      "description": "झापा । यहाँको मेचीनगर नगरपालिका–१ स्थित भालुखोपको जङ्गलमा लुकाई छिपाइ राखिएको अवस्थामा १९ हजार ४०० केजी फर्सीको बियाँ बरामद भएको छ । सशस्त्र प्रहरी बल नेपाल नं २ गण झापाबाट खटिएको टोलीले शनिबार दिउँसो बेवारिसे अवस्थामा",
+      "published": "2026-11-28T18:05:34+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/jhapa__dhzolqasr2_QnjZRO8TPN.webp",
+      "related_sources": [
+        "Ratopati",
+        "Khabarhub"
+      ],
+      "id": "b5b4cdf37578557e",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 115.4,
+      "story_size": 2,
+      "image_local": "images/news_968e2f5456e5cf33b994.webp"
+    },
+    {
+      "title": "आइतबार यस्तो छ विदेशी मुद्राको विनिमय दर",
+      "link": "https://www.ratopati.com/story/608263/this-is-the-foreign-exchange-rate-on-sunday",
+      "description": "काठमाडौँ । नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमय दर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ ४८ पैसा र बिक्रीदर १४९ रुपैयाँ ०८ पैसा निर्धारण गरिएको छ",
+      "published": "2026-11-28T23:29:03+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://rpcdn.ratopati.com/media/albums/forex_TBJOoiTBBY.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "2552e077a144295d",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.9,
+      "story_size": 1,
+      "image_local": "images/news_33fe4e313110642236c2.jpg"
     },
     {
       "title": "घोप्टेभिरको सडक खुल्यो, तुइनखोलामा दिउँसो बन्द हुने",
@@ -46,16 +105,34 @@
       "image": "https://gorkhapatraonline.com/storage/media/393868/conversions/SA_Narayanghad-IMG_2216-original.jpg",
       "related_sources": [
         "Gorkhapatra Online",
-        "Ratopati",
         "Kendrabindu"
       ],
       "id": "f40888a62a6ab789",
-      "source_count": 3,
+      "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 145.9,
-      "story_size": 3,
+      "score": 112.9,
+      "story_size": 2,
       "image_local": "images/news_a88a6d8e993a717a9e62.jpg"
+    },
+    {
+      "title": "पर्यटकीयस्थल छिल्लीकोट पुग्ने सडक स्तरवृद्धि हुँदै",
+      "link": "https://www.ratopati.com/story/608264/the-road-leading-to-the-tourist-destination-of-chillikot-is-being-upgraded",
+      "description": "दाङ । दाङको पर्यटकीय क्षेत्र तुलसीपुर उपमहानगरपालिका वडा नं १९ छिल्लीकोट जोड्ने सडक विस्तार तथा स्तरोन्नति हुने भएको छ । हाल सोही ठाउँ पुग्ने सडक कच्ची र साँघुरो छ । जसले गर्दा वर्षात्मा हिलाम्मे हुने र",
+      "published": "2026-11-28T23:24:24+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://rpcdn.ratopati.com/media/albums/dang_z0ojZweiTB.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "588a2d38c08ed062",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.6,
+      "story_size": 1,
+      "image_local": "images/news_906876ee59efd5387ecd.jpg"
     },
     {
       "title": "शैक्षिक भ्रमणबाट फर्कने क्रममा नदीमा खसेर १५ वर्षीय बालक बेपत्ता",
@@ -74,9 +151,104 @@
       "source_count": 3,
       "verified": true,
       "local": false,
-      "score": 135.6,
+      "score": 112.6,
       "story_size": 3,
       "image_local": "images/news_c7a0198d6168ad8be2d8.webp"
+    },
+    {
+      "title": "कुन राशिलाई शुभ, कुनलाई मध्यम ? हेर्नुहाेस आजको राशिफल",
+      "link": "https://www.ratopati.com/story/608260/which-zodiac-sign-is-auspicious-which-is-average-check-out-todays-horoscope",
+      "description": "आजको पञ्चाङ्ग वि.सं.२०८३ साल मंसिर १३ गते । आइतबार । इस्वी सन् २०२६ नोभेम्बर २९ तारिख । नेपाल संवत् ११४७ । रौद्र संवत्सर । दक्षिणायन । हेमन्त ऋतु । श्रीशाके १९४८ । मंसिर कृष्णपक्ष । तिथि–पञ्चमी,",
+      "published": "2026-11-28T23:15:00+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/horoscope_XkWmpVM1yU.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "a9da57b50d18a0fa",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.0,
+      "story_size": 1,
+      "image_local": "images/news_3f09ac2e5e6c89788b01.jpg"
+    },
+    {
+      "title": "जापानबाट फर्किएर किवी खेतीमा रमाउँदै घर्ती",
+      "link": "https://www.ratopati.com/story/608262/gharti-enjoying-kiwi-farming-after-returning-from-japan",
+      "description": "बागलुङ । वैदेशिक रोजगारीका लागि जापान पुगेका निसीखोला गाउँपालिका–४ थापागाउँका लीलाबहादुर घर्ती एक वर्षमै स्वदेश फर्किएर कृषि उद्यममा रमाएका छन् । विदेशमा राम्रो आम्दानी गर्ने सपना बोकेर जापान पुगेका उनी आफ्नै गाउँको माटो र कृषि",
+      "published": "2026-11-28T23:06:35+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/pNksAcmyA6.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "5d00053365847eb9",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.4,
+      "story_size": 1,
+      "image_local": "images/news_847443e25210955533f7.jpg"
+    },
+    {
+      "title": "सदरमुकाम धाउनुपर्ने बाध्यता हटाउन बैतडीमा ‘फेसलेस’ सेवा",
+      "link": "https://www.ratopati.com/story/608261/faceless-service-in-baitadi-to-eliminate-the-need-to-go-to-the-district-headquarters",
+      "description": "बैतडी । जिल्ला प्रशासन कार्यालय बैतडीले अनलाइन माध्यमबाट ‘फेसलेस’ सेवा सुरु गरेको छ । ई–गभर्नेन्सको अवधारणाअनुसार कार्यालयले आदिवासी–जनजाति, खस–आर्य तथा दलित समुदायको प्रमाणित गर्ने सेवा अनलाइनबाटै उपलब्ध गराउन थालेको हो । जिल्लाको विकट भौगोलिक अवस्थाका कारण",
+      "published": "2026-11-28T22:58:56+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://rpcdn.ratopati.com/media/albums/Baitadi2_WjecJyxoJO.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "3e534e59f24e2b38",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.9,
+      "story_size": 1,
+      "image_local": "images/news_e01e44f67f77ae2bcf0a.jpg"
+    },
+    {
+      "title": "कानुन व्यवसाय मर्यादित हुनुपर्छ : महान्यायाधिवक्ता कँडेल",
+      "link": "https://www.ratopati.com/story/608259/legal-profession-should-be-dignified-attorney-general-kandel",
+      "description": "गण्डकी । महान्यायाधिवक्ता डा नारायणदत्त कँडेलले कानुन व्यवसाय मर्यादित र जिम्मेवार हुनुपर्ने बताएका छन् । नेपाल कानुन व्यवसायी परिषद्, लयर्स एकेडमी समितिद्वारा शनिबार पोखरामा आयोजित ‘प्रोसेस बेस्ड ट्रेनिङ अफ ट्रेनर्स’ विषयक प्रशिक्षणको समापन सत्रमा उनले कानुन",
+      "published": "2026-11-28T22:47:00+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/narayandutta-kadel_wmCiOYqBwq.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "69c29be7c96a51e9",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.1,
+      "story_size": 1,
+      "image_local": "images/news_35986890cdad75674c59.webp"
+    },
+    {
+      "title": "छपकैयामा २९ जनाको मोतियाबिन्दुको निःशुल्क उपचार",
+      "link": "https://www.ratopati.com/story/608258/free-cataract-treatment-for-29-people-in-chhapakaiya",
+      "description": "पर्सा । वीरगन्ज महानगरपालिका–२ छपकैयामा आयोजित निःशुल्क आँखा परीक्षण शिविरमा १५१ जनाले सेवा लिएका छन् । शिविरमा आँखा परीक्षण गरिएकामध्ये २९ जनामा मोतियाबिन्दुको समस्या देखिएको छ । छपकैया नेपाली समाजको आयोजना तथा वीरगन्ज सामुदायिक आँखा अस्पताल",
+      "published": "2026-11-28T22:42:03+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/parsa_2glcmyd7j0_2aMfxmuNuL.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "8c725f64dd4195ac",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.8,
+      "story_size": 1,
+      "image_local": "images/news_106d400740d78f6b9960.jpg"
     },
     {
       "title": "सरकारका कामकारबाही विधिमा आधारित हुनुपर्छ : सभामुख अर्याल",
@@ -94,9 +266,28 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 132.7,
+      "score": 109.7,
       "story_size": 2,
       "image_local": "images/news_dff443130395cbb6a1c2.jpg"
+    },
+    {
+      "title": "अलाभेससँग रियल मड्रिड स्तब्ध, घरेलु मैदानमै २–१ ले पराजित",
+      "link": "https://www.ratopati.com/story/608257/real-madrid-shocked-by-alaves-losing-2-1-at-home",
+      "description": "काठमाडौँ । स्पेनिस ला लिगा फुटबल अन्तर्गत आइतबार बिहान भएको खेलमा डिपोर्टिभो अलाभेसले रियल मड्रिडमाथि २–१ गोल अन्तरको जित निकालेको छ । खेलमा पाहुना टोली अलाभेसले सुरुवाती अग्रता लिएको थियो । खेलको २२औँ मिनेटमा टोनी मार्टिनेजले",
+      "published": "2026-11-28T22:39:26+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/real-madrid_vjmD2Q3v0u.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "22b264249b762eb0",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.6,
+      "story_size": 1,
+      "image_local": "images/news_28c37ae4cde1ce9c9248.webp"
     },
     {
       "title": "शारीरिक सुगठनमा गण्डकीलाई चार स्वर्ण, आर्मी दोस्रो",
@@ -114,9 +305,28 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 127.1,
+      "score": 104.1,
       "story_size": 2,
       "image_local": "images/news_31088225b6e74eec8103.jpg"
+    },
+    {
+      "title": "कस्तो रहला यो साता तपाईंको भाग्य ?",
+      "link": "https://www.ratopati.com/story/608256/how-was-your-luck-this-week",
+      "description": "मंसिर १३ गते आइतबारदेखि १९ गते शनिबारसम्मको साप्ताहिक राशिफल। मेष (चू,चे,चो,ला,लि,लू,ले,लो,अ) सोमबारसम्मको समय मध्यम रहेकोले सरकारी तथा प्रशासनिक काममा कमजोर उपस्थिति रहनेछ। परिवारजनको असहयोगले नयाँ योजनाहरू थाती रहनेछन्। घरेलु कामको चापले गर्दा बाहिरी क्षेत्रमा सामेल हुन",
+      "published": "2026-11-28T21:15:00+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/horoscope_wraKHnbZ5T.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "39686efbe2499687",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 104.0,
+      "story_size": 1,
+      "image_local": "images/news_7b0780cf69e0d44470de.jpg"
     },
     {
       "title": "इरान–अमेरिका तनाव चर्किंदै, नाकाबन्दी तोड्ने अर्को जहाजमाथि अमेरिकी हमला",
@@ -134,27 +344,84 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 122.5,
+      "score": 99.6,
       "story_size": 2
     },
     {
-      "title": "श्रीमानको कुटपिटबाट गयो श्रीमतीको ज्यान",
-      "link": "https://gorkhapatraonline.com/news/230761",
-      "description": "सरिता दाहालहेटौंडा, मंसिर १२ गते । मकवानपुरको इन्द्रसरोवर गाउँपालिकामा श्रीमतीको कुटपिट गरी हत्या गरेको आरोपमा श्रीमान पक्राउ परेका छन्। इन्द्रसरोवर –४ गोठभित्ता बस्ने अन्दाजी ४० व...",
-      "published": "2026-11-28T21:09:28+05:45",
+      "title": "बर्दियामा स्थानीय तहमा भूमि प्रशासन सेवा विस्तारको तयारी",
+      "link": "https://www.ratopati.com/story/608255/preparations-to-expand-land-administration-services-at-local-level-in-bardiya",
+      "description": "बर्दिया । भूमि प्रशासनसम्बन्धी सेवा नागरिकलाई आफ्नै स्थानीय तहबाट उपलब्ध गराउने सरकारी नीतिअनुसार बर्दियामा सेवा विस्तारको तयारी तीव्र पारिएको छ । जिल्लाका आठ स्थानीय तहमध्ये राजापुर र ठाकुरबाबा नगरपालिकाले सेवा सञ्चालनमा ल्याइसकेका छन् भने बाँकी छ",
+      "published": "2026-11-28T18:58:35+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/OcMKe8olse.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "33dc81247b82606d",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 94.9,
+      "story_size": 1,
+      "image_local": "images/news_028ca3632ebd4122e9fd.jpg"
+    },
+    {
+      "title": "मन्त्री श्रेष्ठद्वारा म्याग्दी र पर्वतका बाढी प्रभावित क्षेत्रको निरीक्षण",
+      "link": "https://www.ratopati.com/story/608253/minister-shrestha-inspects-flood-affected-areas-of-myagdi-and-parbat",
+      "description": "म्याग्दी । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले कालीगण्डकी नदीमा आएको बाढीबाट क्षति पुगेका म्याग्दी र पर्वतका विभिन्न क्षेत्रको शनिबार स्थलगत निरीक्षण गरेका छन् । सिँचाइ विभाग, नेपाल विद्युत् प्राधिकरण, सम्बन्धित जिल्लाका प्रमुख जिल्ला अधिकारी तथा",
+      "published": "2026-11-28T18:50:39+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/0WB8I5wJwM.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "6ad73915efd54240",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 94.4,
+      "story_size": 1,
+      "image_local": "images/news_8ba3280c198023724d4b.jpg"
+    },
+    {
+      "title": "१२ बजे १२ समाचार : मधेसमा दलहरूको दौडधुप, स्वास्थ्य बजेट खुम्चिँदा आधारभूत सेवामै संकट",
+      "link": "https://www.ratopati.com/story/608251/12-oclock-12-news-political-parties-in-madhesh-crisis-in-basic-services-as-health-budget-shrinks",
+      "description": "काठमाडौँ । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुति रातोपाटी ब्रिफिङमा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. संसद् र सडकबाट खबरदारी गर्ने कांग्रेसको निर्णय नेपाली कांग्रेसले भदौ २३ र २४ का घटनासँग सम्बन्धित छानबिन,",
+      "published": "2026-11-28T18:15:00+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/12-news_A7brB45rup.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "2cce927f378138ec",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 92.0,
+      "story_size": 1,
+      "image_local": "images/news_94f58a5021894caac5d6.webp"
+    },
+    {
+      "title": "स्रोत नखुलेको रकमसहित दुई भारतीय नागरिक पक्राउ",
+      "link": "https://gorkhapatraonline.com/news/230768",
+      "description": "जनार्जन खत्रीसर्लाही, मङ्सिर १२ गते । सर्लाहीमा शनिबार स्रोत नखुलेको चार लाख नेपाली रुपियाँसहित दुई भारतीय युवक पक्राउ परेका छन् । पक्राउ पर्नेमा भारतको सितामढी इनर्वा ग्राम १ बस्न...",
+      "published": "2026-11-28T23:39:50+05:45",
       "source": "Gorkhapatra Online",
       "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/393858/conversions/Dead425-original.jpg",
+      "image": "https://gorkhapatraonline.com/storage/media/393866/conversions/2-indians-Pakrau-original.jpg",
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "91e92a2ac41829af",
+      "id": "a1845d654dbb970b",
       "source_count": 1,
       "verified": false,
-      "local": true,
-      "score": 121.6,
+      "local": false,
+      "score": 90.6,
       "story_size": 1,
-      "image_local": "images/news_0d1abbd95e4eb342dc45.jpg"
+      "image_local": "images/news_3207b7c9e4266525d1bf.jpg"
     },
     {
       "title": "कृषि र पशुपालनलाई व्यावसायिक बनाउने अभियानमा सत्यवती गाउँपालिका",
@@ -171,7 +438,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.4,
+      "score": 89.5,
       "story_size": 1,
       "image_local": "images/news_d279b4b2208e6b5ee639.jpg"
     },
@@ -190,28 +457,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.0,
+      "score": 89.1,
       "story_size": 1,
       "image_local": "images/news_91e5270fb9ac30f63d4d.webp"
-    },
-    {
-      "title": "जनताप्रति उत्तरदायी भएर काम गर्नुपर्छः गृहमन्त्री गुरुङ",
-      "link": "https://gorkhapatraonline.com/news/230769",
-      "description": "सुनसरी, मङ्सिर १२ गते । गृहमन्त्री सुधन गुरुङले जनताप्रति उत्तरदायी भएर काम गर्नुपर्ने बताउनुभएको छ ।आज इटहरीमा आयोजित तमु ह्युल छोंज धी गुरुङ राष्ट्रिय परिषद्को १५औँ राष्ट्रिय पार...",
-      "published": "2026-11-28T22:58:56+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/393867/conversions/SR_Sunsari--d820-b71b-478d-a62f-81b11e315289-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "02d5339c0cf48e6f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 110.9,
-      "story_size": 1,
-      "image_local": "images/news_aa73791ac8bf49806a12.jpg"
     },
     {
       "title": "‘म गौरी’ पुस्तक लोकार्पण",
@@ -228,7 +476,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.5,
+      "score": 87.5,
       "story_size": 1,
       "image_local": "images/news_3ce2f2bf46c6e33bf4d7.jpg"
     },
@@ -247,7 +495,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 110.2,
+      "score": 87.2,
       "story_size": 1
     },
     {
@@ -265,7 +513,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.1,
+      "score": 86.1,
       "story_size": 1,
       "image_local": "images/news_036f5484e6e9f5795515.jpg"
     },
@@ -284,7 +532,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.7,
+      "score": 85.7,
       "story_size": 1,
       "image_local": "images/news_c76ce153122080d76278.jpg"
     },
@@ -303,7 +551,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.5,
+      "score": 85.5,
       "story_size": 1,
       "image_local": "images/news_eed6c3a3f3e43d53c38f.webp"
     },
@@ -322,7 +570,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.5,
+      "score": 85.5,
       "story_size": 1,
       "image_local": "images/news_665760da8e2557292874.jpg"
     },
@@ -341,7 +589,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.3,
+      "score": 85.3,
       "story_size": 1,
       "image_local": "images/news_b0b5f69fffb15d05678f.jpg"
     },
@@ -360,7 +608,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.0,
+      "score": 85.1,
       "story_size": 1,
       "image_local": "images/news_4ab4996b51e11e85052b.jpg"
     },
@@ -379,27 +627,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.7,
+      "score": 84.7,
       "story_size": 1,
       "image_local": "images/news_17ff92f78eb05fe67fff.jpg"
-    },
-    {
-      "title": "एक करोडभन्दा बढी मूल्यको फर्सीको बियाँ बरामद",
-      "link": "https://khabarhub.com/2026/28/1052605/",
-      "description": "झापा – यहाँको मेचीनगर नगरपालिका–१ स्थित भालुखोपको जङ्गलमा लुकाइछिपाइ राखिएको अवस्थामा १९ हजार ४०० केजी फर्सीको बियाँ बरामद भएको छ । सशस्त्र प्रहरी बल नेपाल नं २ गण झापाबाट खटिएको टोलीले आज दिउँसो बेवारिसे अवस्थामा रहेको ४८५ बोरा फर्सीको बियाँ बरामद गरेको हो । गणका गणपति सशस्त्र प्रहरी उपरीक्षक सचिन कर्माचार्यका अनुसार बरामद बियाँको अनुमानित [&#8230;]",
-      "published": "2026-11-28T17:00:58+00:00",
-      "source": "Khabarhub",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "a19102c75471cd88",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 107.0,
-      "story_size": 1
     },
     {
       "title": "१० बजे १० समाचार : यस्ता छन् कांग्रेस केन्द्रीय कार्यसमिति बैठकका निर्णय, १०औँ राष्ट्रिय खेलकुद उद्घाटनको तयारी तीव्र",
@@ -416,7 +646,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.9,
+      "score": 84.0,
       "story_size": 1,
       "image_local": "images/news_77e4764c00f6f633b34b.webp"
     },
@@ -435,7 +665,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.7,
+      "score": 83.7,
       "story_size": 1,
       "image_local": "images/news_885506eb74ebf8c869d4.jpg"
     },
@@ -454,7 +684,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.0,
+      "score": 83.1,
       "story_size": 1,
       "image_local": "images/news_172a2e32838465e85a28.jpg"
     },
@@ -473,7 +703,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.9,
+      "score": 82.9,
       "story_size": 1
     },
     {
@@ -491,7 +721,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.6,
+      "score": 82.7,
       "story_size": 1
     },
     {
@@ -509,7 +739,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.5,
+      "score": 82.5,
       "story_size": 1,
       "image_local": "images/news_23b74a478e3bde2c4e9a.webp"
     },
@@ -528,28 +758,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.8,
+      "score": 81.9,
       "story_size": 1,
       "image_local": "images/news_b6fc99e01bf8843689c6.jpg"
-    },
-    {
-      "title": "दीर्घकालीन योजनाका आधारमा विकास र पुनःस्थापना गर्नुपर्छ : मन्त्री श्रेष्ठ",
-      "link": "https://gorkhapatraonline.com/news/230755",
-      "description": "पर्वत, मङ्सिर १२गते । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले विकास निर्माण तथा विपद्पछिको पुनःनिर्माण र पुनःस्थापनाका काम दीर्घकालीन योजना बनाएर अघि बढाउनुपर्ने बताउन...",
-      "published": "2026-11-28T21:15:39+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/393852/conversions/biraj-bhakta-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "fd4913b161de74da",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 104.0,
-      "story_size": 1,
-      "image_local": "images/news_3c3150c12b38af2d1b13.jpg"
     },
     {
       "title": "कर्णाली महिला बास्केटबलको फाइनलमा प्रवेश",
@@ -566,8 +777,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.9,
+      "score": 81.0,
       "story_size": 1
+    },
+    {
+      "title": "दीर्घकालीन योजनाका आधारमा विकास र पुनःस्थापना गर्नुपर्छ : मन्त्री श्रेष्ठ",
+      "link": "https://gorkhapatraonline.com/news/230755",
+      "description": "पर्वत, मङ्सिर १२गते । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले विकास निर्माण तथा विपद्पछिको पुनःनिर्माण र पुनःस्थापनाका काम दीर्घकालीन योजना बनाएर अघि बढाउनुपर्ने बताउन...",
+      "published": "2026-11-28T21:15:39+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "politics",
+      "image": "https://gorkhapatraonline.com/storage/media/393852/conversions/biraj-bhakta-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "fd4913b161de74da",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 81.0,
+      "story_size": 1,
+      "image_local": "images/news_3c3150c12b38af2d1b13.jpg"
     },
     {
       "title": "सिग्नेचर पुल निर्माणको निरीक्षणपछि पूर्वाधारमन्त्रीले सिडिओलाई भने– ठेकेदारलाई जेलमा राख्नू",
@@ -584,7 +814,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.7,
+      "score": 80.8,
       "story_size": 1
     },
     {
@@ -602,7 +832,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.7,
+      "score": 80.8,
       "story_size": 1
     },
     {
@@ -620,7 +850,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.4,
+      "score": 80.5,
       "story_size": 1,
       "image_local": "images/news_abd690b1d68a4f4258a5.webp"
     },
@@ -639,7 +869,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.3,
+      "score": 80.4,
       "story_size": 1
     },
     {
@@ -657,7 +887,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.5,
+      "score": 79.5,
       "story_size": 1
     },
     {
@@ -675,7 +905,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.3,
+      "score": 79.4,
       "story_size": 1
     },
     {
@@ -693,7 +923,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.0,
+      "score": 79.0,
       "story_size": 1
     },
     {
@@ -711,7 +941,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.9,
+      "score": 78.9,
       "story_size": 1
     },
     {
@@ -729,7 +959,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.8,
+      "score": 78.9,
       "story_size": 1
     },
     {
@@ -747,7 +977,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.8,
+      "score": 78.8,
       "story_size": 1
     },
     {
@@ -765,7 +995,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.7,
+      "score": 78.8,
       "story_size": 1
     },
     {
@@ -783,25 +1013,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.7,
-      "story_size": 1
-    },
-    {
-      "title": "शे-फोक्सुण्डोको अनुपम सौन्दर्य, डोल्पाको अपार सम्भावना",
-      "link": "https://www.onlinekhabar.com/2026/11/2066703/the-unique-beauty-of-shey-phoksundo-the-immense-potential-of-dolpa",
-      "description": "शे–फोक्सुण्डो पदमार्गको मुख्य आकर्षण भनेको यात्राको सुरुदेखि गन्तव्यसम्म बदलिँदै जाने भौगोलिक बनावट र प्राकृतिक दृश्यहरू हुन् । यस पदमार्गमा यात्रा गर्दा कतै जंगल, हरियालीको माझबाट खोला, नदी, नालाको कलकल आवाजसँगै अघि बढ्न पाइन्छ भने कतै सुख्खा भूभाग, उजाड पहाड र फरक भौगोलिक स्वरूपले यात्रुलाई आकर्षित गर्छ ।",
-      "published": "2026-11-28T15:40:59+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "1103461166d2fa07",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 101.7,
+      "score": 78.8,
       "story_size": 1
     },
     {
@@ -819,9 +1031,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.7,
+      "score": 78.8,
       "story_size": 1,
       "image_local": "images/news_0d07561017403f6191a5.jpg"
+    },
+    {
+      "title": "शे-फोक्सुण्डोको अनुपम सौन्दर्य, डोल्पाको अपार सम्भावना",
+      "link": "https://www.onlinekhabar.com/2026/11/2066703/the-unique-beauty-of-shey-phoksundo-the-immense-potential-of-dolpa",
+      "description": "शे–फोक्सुण्डो पदमार्गको मुख्य आकर्षण भनेको यात्राको सुरुदेखि गन्तव्यसम्म बदलिँदै जाने भौगोलिक बनावट र प्राकृतिक दृश्यहरू हुन् । यस पदमार्गमा यात्रा गर्दा कतै जंगल, हरियालीको माझबाट खोला, नदी, नालाको कलकल आवाजसँगै अघि बढ्न पाइन्छ भने कतै सुख्खा भूभाग, उजाड पहाड र फरक भौगोलिक स्वरूपले यात्रुलाई आकर्षित गर्छ ।",
+      "published": "2026-11-28T15:40:59+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "1103461166d2fa07",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 78.7,
+      "story_size": 1
     },
     {
       "title": "देउवा समूहको महाधिवेशन : महामन्त्रीका आकांक्षी खुल्दै",
@@ -838,7 +1068,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.6,
+      "score": 78.6,
       "story_size": 1
     },
     {
@@ -856,7 +1086,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.5,
+      "score": 78.5,
       "story_size": 1
     },
     {
@@ -874,7 +1104,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.5,
+      "score": 78.5,
       "story_size": 1
     },
     {
@@ -892,7 +1122,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.3,
+      "score": 78.4,
       "story_size": 1
     },
     {
@@ -910,7 +1140,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.2,
+      "score": 78.2,
       "story_size": 1
     },
     {
@@ -928,7 +1158,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.9,
+      "score": 77.9,
       "story_size": 1,
       "image_local": "images/news_9451e6b016d43c991b2e.jpg"
     },
@@ -947,7 +1177,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.2,
+      "score": 77.3,
       "story_size": 1
     },
     {
@@ -965,7 +1195,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.0,
+      "score": 77.0,
       "story_size": 1,
       "image_local": "images/news_ff656b0173aa8e870b25.webp"
     },
@@ -984,7 +1214,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.6,
+      "score": 76.7,
       "story_size": 1,
       "image_local": "images/news_498916662037d804b660.webp"
     },
@@ -1003,7 +1233,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.5,
+      "score": 76.5,
       "story_size": 1
     },
     {
@@ -1021,7 +1251,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.4,
+      "score": 76.5,
       "story_size": 1
     },
     {
@@ -1039,7 +1269,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.3,
+      "score": 76.4,
       "story_size": 1
     },
     {
@@ -1057,7 +1287,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.2,
+      "score": 76.3,
       "story_size": 1,
       "image_local": "images/news_52b77a1ae1b328149dbf.webp"
     },
@@ -1076,7 +1306,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.9,
+      "score": 76.0,
       "story_size": 1
     },
     {
@@ -1094,66 +1324,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.9,
+      "score": 76.0,
       "story_size": 1,
       "image_local": "images/news_7f3103309112a282ed55.webp"
-    },
-    {
-      "title": "भुटानी पर्यटकको आकर्षक गन्तव्य बन्दै नेपाल",
-      "link": "https://www.ratopati.com/story/608235/nepal-is-becoming-an-attractive-destination-for-bhutanese-tourists",
-      "description": "झापा । शान्तिका अग्रदूत गौतम बुद्धको पवित्र भूमि र अनुपम प्राकृतिक सौन्दर्यले भरिपूर्ण नेपाल भुटानी पर्यटकको आकर्षक गन्तव्य बन्दै गएको छ । धार्मिक तीर्थयात्रा र घुमफिरका लागि भुटानी नागरिकको नेपाल आगमन पछिल्लो समय उत्साहजनक देखिएको छ",
-      "published": "2026-11-28T14:08:54+00:00",
-      "source": "Ratopati",
-      "category": "business",
-      "image": "https://npcdn.ratopati.com/media/news/pokhara-city_uooq6ub6xo.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "ed2a59f9388df34e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 98.5,
-      "story_size": 1,
-      "image_local": "images/news_69bbeffc83759f5ea6d2.jpg"
-    },
-    {
-      "title": "पृथ्वीराजमार्गको भिरबाट खसेर १५ वर्षीय विद्यार्थी बेपत्ता",
-      "link": "https://www.ratopati.com/story/608234/15-year-old-student-goes-missing-after-falling-off-cliff-on-prithvi-highway",
-      "description": "दमौली । तनहुँको आँबुखैरेनी गाउँपालिका–४ डम्पिङस्थित पृथ्वीराजमार्गको भिरबाट खसेर एक विद्यार्थी बेपत्ता भएका छन् । बेपत्ता हुनेमा चितवनको भरतपुर महानगरपालिका–६ चोकबजार निवासी १५ वर्षीय अङ्कित गुरुङ रहेका छन् । उनी कक्षा ९ मा अध्ययनरत थिए । प्रहरी",
-      "published": "2026-11-28T14:05:08+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/tanahu-map_us5mlswuc2_MPGIzBN5w0.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "78caba7bbf3eb26a",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 98.3,
-      "story_size": 1,
-      "image_local": "images/news_891b9a58cb26d616f256.jpg"
-    },
-    {
-      "title": "१०औँ राष्ट्रिय खेलकुदमा एनआरएनएका १९ देशका खेलाडी, चौथो स्थानको लक्ष्य",
-      "link": "https://www.ratopati.com/story/608233/nrna-players-from-19-countries-aim-for-fourth-place-in-10th-national-games",
-      "description": "काठमाडौँ । विदेशमा बस्ने नेपालीहरूको संस्था गैरआवासीय नेपाली संघ (एनआरएनए) ले कर्णाली प्रदेशमा आयोजना भइरहेको दशौँ राष्ट्रिय खेलकुद प्रतियोगितामा सहभागिता जनाएको छ । प्रतियोगितामा एनआरएनएले १९ देशका खेलाडीसहित ८२ जनाको टोली उतारेको छ । ‘एनआरएनए स्पोर्ट्स",
-      "published": "2026-11-28T14:01:50+00:00",
-      "source": "Ratopati",
-      "category": "sports",
-      "image": "https://npcdn.ratopati.com/media/news/nrna_5OGPlD9Brn.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "66a55906272d10f1",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 98.1,
-      "story_size": 1,
-      "image_local": "images/news_aee22af21c60b506e233.webp"
     },
     {
       "title": "दशौँ राष्ट्रिय खेलकुद : शारीरिक सुगठनमा गण्डकीलाई चार स्वर्ण",
@@ -1170,27 +1343,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.0,
+      "score": 75.0,
       "story_size": 1
-    },
-    {
-      "title": "‘कर्णाली भनेको सुर्खेत मात्रै होइन, जुम्ला पनि हो’",
-      "link": "https://www.ratopati.com/story/608231/karnali-is-not-just-surkhet-it-is-also-jumla",
-      "description": "सुर्खेत । शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले राष्ट्रिय खेलकुद प्रतियोगिता देशका सबै भूगोल र समुदायको उत्सव बन्नुपर्ने बताएका छन् । दशौँ राष्ट्रिय खेलकुद प्रतियोगिता २०८३ लक्षित पत्रकार सम्मेलनमा बोल्दै उनले राष्ट्रिय खेलकुदलाई काठमाडौँमा मात्र सीमित नराखी",
-      "published": "2026-11-28T13:57:51+00:00",
-      "source": "Ratopati",
-      "category": "business",
-      "image": "https://npcdn.ratopati.com/media/news/sasmit-pokhrel_IDmrO8J0vo.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "56be88698d9b128e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 97.8,
-      "story_size": 1,
-      "image_local": "images/news_72e480956d302a8a49eb.webp"
     },
     {
       "title": "कुटपिटबाट श्रीमतीको मृत्यु, श्रीमान् पक्राउ",
@@ -1207,46 +1361,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.3,
+      "score": 74.3,
       "story_size": 1
-    },
-    {
-      "title": "सार्वजनिक यातायातमा चोरी र पाकेटमारी गर्ने १२१ जना पक्राउ",
-      "link": "https://www.ratopati.com/story/608230/121-people-arrested-for-theft-and-pickpocketing-on-public-transport",
-      "description": "काठमाडौँ । सार्वजनिक यातायातमा यात्रुका नगद, मोबाइल, गरगहना तथा व्यक्तिगत सामान चोरी गर्ने, पाकेटमारी र लुटपाट गर्ने तथा महिलामाथि दुर्व्यवहार गर्ने अभियोगमा प्रहरीले एक महिलासहित १२१ जनालाई पक्राउ गरेको छ । केन्द्रीय प्रहरी समाचारकक्षका अनुसार काठमाडौँ",
-      "published": "2026-11-28T13:49:38+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/public-transportation-(12)_YySdRo5ATQ.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "41d2bb41929b02ee",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 97.3,
-      "story_size": 1,
-      "image_local": "images/news_631d794512e48eb2fa9b.jpg"
-    },
-    {
-      "title": "वर्षौँदेखि अवरुद्ध योजना सञ्चालनमा ल्याउने मन्त्री रावलको प्रतिबद्धता",
-      "link": "https://www.ratopati.com/story/608229/minister-rawals-commitment-to-operationalize-projects-that-have-been-stalled-for-years",
-      "description": "सप्तरी । भूमि व्यवस्था, सहकारी, सङ्घीय मामिला तथा सामान्य प्रशासनमन्त्री प्रतिभा रावलले वर्षौँदेखि अवरुद्ध रहेका योजनाहरू पुनःसञ्चालनमा ल्याउन आवश्यक प्रक्रिया अघि बढाउने प्रतिबद्धता व्यक्त गरेकी छन् । मन्त्री रावलले शुक्रबार राजविराज नगरपालिका–१५ स्थित शीत भण्डारको अनुगमन",
-      "published": "2026-11-28T13:46:55+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/pratibha-rawal_LRyc5M7EbA.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "a8789e20c1ce0b71",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 97.1,
-      "story_size": 1,
-      "image_local": "images/news_c65ecff5e74873b128e5.webp"
     },
     {
       "title": "सेवाग्राहीसँग घुस लिइरहेको भिडियो भाइरल भएपछि दुई ट्राफिक प्रहरी निलम्बित",
@@ -1263,65 +1379,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.0,
+      "score": 74.0,
       "story_size": 1
-    },
-    {
-      "title": "फासीवादले कसरी जित्छ, कसरी असफल हुन्छ ?",
-      "link": "https://www.ratopati.com/story/608214/how-does-fascism-win-how-does-it-fail",
-      "description": "बीसौँ शताब्दीको सुरुवाती जर्मनी र इटालीमा समाजवादी, यहुदी र रोमा समुदायका मानिसहरूलाई आतंकित पारिरहेका बेला पनि फासीवादीहरूले आफ्नो जनाधारमा रहेका मजदुर र मध्यमवर्गीय मानिसहरूलाई सामाजिक सुरक्षा, रोजगारीका सुविधा, आवास कार्यक्रम, विशाल निर्माण परियोजना र मनोरञ्जनका",
-      "published": "2026-11-28T13:45:00+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/fascism_tX0d7bwgkv.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "3492410b17f85e7f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 96.9,
-      "story_size": 1,
-      "image_local": "images/news_c054300f22b7a0b35778.webp"
-    },
-    {
-      "title": "गौतमबुद्ध रङ्गशालामा एनपीएल खेलाउने लक्ष्य, निर्माणलाई गति दिइने",
-      "link": "https://www.ratopati.com/story/608228/goal-to-play-npl-at-gautam-buddha-stadium-construction-to-be-accelerated",
-      "description": "काठमाडौँ । नेपाल प्रिमियर लिग (एनपिएल) को चौथो संस्करणका खेल चितवनस्थित गौतमबुद्ध अन्तर्राष्ट्रिय क्रिकेट रङ्गशालामा सञ्चालन गर्ने लक्ष्यसहित निर्माण तथा व्यवस्थापनका काम अघि बढाइने भएको छ । पूर्वाधार विकासमन्त्री सुनील लम्सालले बिहीबार रङ्गशालाको स्थलगत निरीक्षण गर्दै",
-      "published": "2026-11-28T13:44:07+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/gautam-buddha_international-cricket-stadium_nepal-photo-library10_gficAAf6th.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "e65e8feac0c245cd",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 96.9,
-      "story_size": 1,
-      "image_local": "images/news_b5c71ee27f3d6a089748.jpg"
-    },
-    {
-      "title": "पूर्वमन्त्री बास्कोटाको जीवनी तथा मूल्याङ्कनसम्बन्धी पुस्तक ‘एक निष्ठावान् यात्री’ सार्वजनिक",
-      "link": "https://www.ratopati.com/story/608227/book-on-the-biography-and-evaluation-of-former-minister-baskota-ek-nishatwan-yatri-published",
-      "description": "काठमाडौँ । पूर्वमन्त्री दीपकप्रकाश बास्कोटाको जीवनी तथा मूल्याङ्कनमा आधारित पुस्तक ‘एक निष्ठावान् यात्री’ लोकार्पण गरिएको छ । दीपकप्रकाश बास्कोटा फाउण्डेशनले शुक्रबार आयोजना गरेको कार्यक्रममा प्रथम राष्ट्रपति डा. रामवरण यादवसहितले पुस्तक सार्वजनिक गरेका हुन् । कार्यक्रमलाई सम्बोधन गर्दै",
-      "published": "2026-11-28T13:41:04+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/dzdOeQL1EE.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "62091c784454b447",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 96.7,
-      "story_size": 1,
-      "image_local": "images/news_b47adab648edbd042126.jpg"
     },
     {
       "title": "स्रोत नखुलेको चार लाख रुपैयाँसहित दुई भारतीय पक्राउ",
@@ -1338,7 +1397,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.5,
+      "score": 73.5,
       "story_size": 1
     },
     {
@@ -1356,65 +1415,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.3,
+      "score": 73.3,
       "story_size": 1
-    },
-    {
-      "title": "राष्ट्रपति र प्रमुख प्रतिपक्षी नेताबिच भेटवार्ता",
-      "link": "https://www.ratopati.com/story/608225/meeting-between-the-president-and-the-main-opposition-leader",
-      "description": "काठमाडौँ । प्रमुख प्रतिपक्षी नेपाली कांग्रेस संसदीय दलका नेता भीष्मराज आङ्देम्बेले राष्ट्रपति रामचन्द्र पौडेलसँग भेटवार्ता गरेका छन् । शनिबार साँझ राष्ट्रपति भवन शीतल निवासमा भएको भेटवार्ता करिब आधा घण्टा चलेको थियो । भेटमा समसामयिक राजनीतिक परिस्थिति र",
-      "published": "2026-11-28T13:31:05+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/sital-niwas_y23KNEiesW.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "d6d00b4f8a030b7f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 96.0,
-      "story_size": 1,
-      "image_local": "images/news_fac4750a096a3ff9eae2.jpg"
-    },
-    {
-      "title": "कोशी सरकारको ओएनएम अलपत्र",
-      "link": "https://www.ratopati.com/story/608224/koshi-governments-onm-is-stranded",
-      "description": "विराटनगर । कोशी प्रदेश सरकारले चालु आर्थिक वर्षको सुरुवातमै अघि बढाएको कर्मचारी दरबन्दी तथा संगठन संरचना हेरफेर (ओएनएम) प्रक्रिया अझै निष्कर्षमा पुग्न सकेको छैन । पटक–पटक छलफल भए पनि सहमति जुट्न नसक्दा प्रक्रिया अलपत्र परेको हो",
-      "published": "2026-11-28T13:22:42+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/koshi-meeting_frblKUnlAK.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "8dfb2d00d792c14f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 95.5,
-      "story_size": 1,
-      "image_local": "images/news_9e3939bfdb2382abbfd5.webp"
-    },
-    {
-      "title": "कोशीले गण्डकीलाई ३ विकेटले हरायो",
-      "link": "https://www.ratopati.com/story/608223/koshi-defeated-gandaki-by-3-wickets",
-      "description": "धनगढी । कञ्चनपुरको महेन्द्रनगरस्थित कवर्डहल क्रिकेट मैदानमा जारी नरेश श्रेष्ठ स्मृति यू–१९ पुरुष एकदिवसीय राष्ट्रिय क्रिकेट प्रतियोगितामा कोशी प्रदेशले गण्डकी प्रदेशलाई ३ विकेटले पराजित गरेको छ । शनिबार सम्पन्न खेलमा गण्डकी प्रदेश यू–१९ ले दिएको १९२ रनको",
-      "published": "2026-11-28T13:22:37+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/koshi_ODDuPt9ilB.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "5fd4062fd6c0dff4",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 95.5,
-      "story_size": 1,
-      "image_local": "images/news_24092b5380fc79be389b.webp"
     },
     {
       "title": "आजका समाचार : कर्णालीलाई ध्यान दिने रास्वपा सभापतिको भनाइ, गृहमन्त्रीको बिहे फिक्स, कांग्रेसकै नाम प्रयोग गर्ने देउवा समूहको अडान, सुकुम्बासीको बिजोग र प्लेअफका लागि नेपाली टोली घोषणा",
@@ -1431,27 +1433,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.4,
+      "score": 72.5,
       "story_size": 1
-    },
-    {
-      "title": "स्वास्थ्य बजेट खुम्चिँदा आधारभूत सेवामै संकट, जोगाउने उपाय के ?",
-      "link": "https://www.ratopati.com/story/608192/fears-that-health-programs-will-dry-up-as-resources-dwindle",
-      "description": "काठमाडौं । समग्र स्वास्थ्य बजेट खुम्चिँदै जाँदा स्वास्थ्य प्रवर्द्धन तथा आयुर्वेद क्षेत्रका आधारभूत सेवा कार्यक्रम कटौती भई ओझेलमा पर्ने जोखिम देखिएको छ । बजेट खुम्चिँदै जाँदा आधारभूत स्वास्थ्य, स्वास्थ्य प्रवर्द्धन, आयुर्वेदका कार्यक्रमहरू सुक्ने र ओझेलमा पर्ने",
-      "published": "2026-11-28T13:15:00+00:00",
-      "source": "Ratopati",
-      "category": "business",
-      "image": "https://npcdn.ratopati.com/media/news/health-photo_2auIN7CgxC.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "76b0b693ffd72177",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 94.9,
-      "story_size": 1,
-      "image_local": "images/news_874d197dcf82a3391afc.webp"
     },
     {
       "title": "आँबुखैरेनी-मुग्लिन सडकखण्डमा भिरबाट खसेर एक विद्यार्थी वेपत्ता",
@@ -1468,7 +1451,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.5,
+      "score": 71.6,
       "story_size": 1
     },
     {
@@ -1486,7 +1469,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.9,
+      "score": 71.0,
       "story_size": 1
     },
     {
@@ -1504,7 +1487,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.6,
+      "score": 70.7,
       "story_size": 1
     },
     {
@@ -1522,7 +1505,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.0,
+      "score": 70.1,
       "story_size": 1
     },
     {
@@ -1540,7 +1523,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.9,
+      "score": 69.9,
       "story_size": 1
     },
     {
@@ -1558,7 +1541,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.7,
+      "score": 69.7,
       "story_size": 1
     },
     {
@@ -1576,7 +1559,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.5,
+      "score": 69.5,
       "story_size": 1
     },
     {
@@ -1594,7 +1577,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.4,
+      "score": 69.4,
       "story_size": 1
     },
     {
@@ -1612,7 +1595,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.4,
+      "score": 69.4,
       "story_size": 1
     },
     {
@@ -1630,7 +1613,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.9,
+      "score": 69.0,
       "story_size": 1
     },
     {
@@ -1648,7 +1631,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.4,
+      "score": 68.5,
       "story_size": 1
     },
     {
@@ -1666,7 +1649,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.2,
+      "score": 68.2,
       "story_size": 1
     },
     {
@@ -1684,7 +1667,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.9,
+      "score": 67.9,
       "story_size": 1
     },
     {
@@ -1702,25 +1685,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.4,
-      "story_size": 1
-    },
-    {
-      "title": "अफगानिस्तानमा विद्यालयनजिकै विस्फोट : १० बालबालिकाको मृत्यु, १०० भन्दा बढी घाइते",
-      "link": "https://www.onlinekhabar.com/2026/11/2066975/explosion-near-school-in-afghanistan-10-children-killed-over-100-injured",
-      "description": "कुनार प्रहरीका अनुसार शनिबार बिहान करिब १० बजे असदाबाद सहरको बाहिरी इलाका अन्डार सेरमा उक्त घटना भएको हो।",
-      "published": "2026-11-28T12:51:52+00:00",
-      "source": "OnlineKhabar",
-      "category": "society",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "9711205a57f5fb0f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 90.4,
+      "score": 67.5,
       "story_size": 1
     },
     {
@@ -1738,7 +1703,25 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.4,
+      "score": 67.5,
+      "story_size": 1
+    },
+    {
+      "title": "अफगानिस्तानमा विद्यालयनजिकै विस्फोट : १० बालबालिकाको मृत्यु, १०० भन्दा बढी घाइते",
+      "link": "https://www.onlinekhabar.com/2026/11/2066975/explosion-near-school-in-afghanistan-10-children-killed-over-100-injured",
+      "description": "कुनार प्रहरीका अनुसार शनिबार बिहान करिब १० बजे असदाबाद सहरको बाहिरी इलाका अन्डार सेरमा उक्त घटना भएको हो।",
+      "published": "2026-11-28T12:51:52+00:00",
+      "source": "OnlineKhabar",
+      "category": "society",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "9711205a57f5fb0f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 67.4,
       "story_size": 1
     },
     {
@@ -1756,7 +1739,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.4,
+      "score": 67.4,
       "story_size": 1
     },
     {
@@ -1774,7 +1757,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.2,
+      "score": 67.2,
       "story_size": 1
     },
     {
@@ -1792,7 +1775,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.8,
+      "score": 66.8,
       "story_size": 1
     },
     {
@@ -1810,7 +1793,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.3,
+      "score": 66.4,
       "story_size": 1
     },
     {
@@ -1828,7 +1811,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.9,
+      "score": 66.0,
       "story_size": 1
     },
     {
@@ -1846,7 +1829,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.4,
+      "score": 65.5,
       "story_size": 1
     },
     {
@@ -1864,7 +1847,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.3,
+      "score": 65.3,
       "story_size": 1
     },
     {
@@ -1882,7 +1865,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.9,
+      "score": 64.9,
       "story_size": 1
     },
     {
@@ -1900,7 +1883,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.5,
+      "score": 64.6,
       "story_size": 1
     },
     {
@@ -1918,7 +1901,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.5,
+      "score": 64.6,
       "story_size": 1
     },
     {
@@ -1936,7 +1919,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.0,
+      "score": 64.1,
       "story_size": 1
     },
     {
@@ -1954,7 +1937,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.9,
+      "score": 63.9,
       "story_size": 1
     },
     {
@@ -1972,7 +1955,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.7,
+      "score": 63.8,
       "story_size": 1
     },
     {
@@ -1990,7 +1973,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.1,
+      "score": 63.1,
       "story_size": 1
     },
     {
@@ -2008,7 +1991,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.9,
+      "score": 62.9,
       "story_size": 1
     },
     {
@@ -2026,7 +2009,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.5,
+      "score": 61.5,
       "story_size": 1
     },
     {
@@ -2044,7 +2027,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.4,
+      "score": 61.5,
       "story_size": 1
     },
     {
@@ -2062,7 +2045,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.4,
+      "score": 61.5,
       "story_size": 1
     },
     {
@@ -2080,7 +2063,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.4,
+      "score": 61.4,
       "story_size": 1
     },
     {
@@ -2098,7 +2081,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.2,
+      "score": 59.3,
       "story_size": 1
     },
     {
@@ -2116,7 +2099,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.1,
+      "score": 59.1,
       "story_size": 1
     },
     {
@@ -2134,7 +2117,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.8,
+      "score": 58.9,
       "story_size": 1
     },
     {
@@ -2152,7 +2135,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.8,
+      "score": 58.9,
       "story_size": 1
     },
     {
@@ -2170,7 +2153,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.2,
+      "score": 57.3,
       "story_size": 1
     },
     {
@@ -2188,7 +2171,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.0,
+      "score": 57.1,
       "story_size": 1
     },
     {
@@ -2206,7 +2189,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.0,
+      "score": 57.0,
       "story_size": 1
     },
     {
@@ -2224,7 +2207,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.6,
+      "score": 56.7,
       "story_size": 1
     },
     {
@@ -2242,7 +2225,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.2,
+      "score": 56.2,
       "story_size": 1
     },
     {
@@ -2260,7 +2243,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.6,
+      "score": 55.6,
       "story_size": 1
     },
     {
@@ -2278,7 +2261,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.8,
+      "score": 53.9,
       "story_size": 1
     },
     {
@@ -2296,7 +2279,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.5,
+      "score": 53.5,
       "story_size": 1
     },
     {
@@ -2314,7 +2297,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.7,
+      "score": 52.7,
       "story_size": 1
     },
     {
@@ -2332,7 +2315,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.2,
+      "score": 52.2,
       "story_size": 1
     },
     {
@@ -2350,7 +2333,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.9,
+      "score": 51.9,
       "story_size": 1
     },
     {
@@ -2368,7 +2351,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.5,
+      "score": 51.5,
       "story_size": 1
     },
     {
@@ -2386,7 +2369,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 62.0,
+      "score": 39.1,
       "story_size": 1
     },
     {
@@ -2404,7 +2387,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 55.2,
+      "score": 32.2,
       "story_size": 1
     },
     {
@@ -2422,7 +2405,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 53.8,
+      "score": 30.8,
       "story_size": 1
     },
     {
@@ -2440,7 +2423,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 51.4,
+      "score": 28.5,
       "story_size": 1
     },
     {
