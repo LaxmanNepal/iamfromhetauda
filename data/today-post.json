@@ -1,169 +1,64 @@
 {
-  "date_np": "2026-12-02",
-  "generated_at": "2026-12-02T17:48:52.758503+00:00",
+  "date_np": "2026-12-04",
+  "generated_at": "2026-12-03T19:26:06.692121+00:00",
   "items": [
     {
-      "title": "खानेपानीको पाइप तान्ने क्रममा लडेर युवकको मृत्यु",
-      "link": "https://gorkhapatraonline.com/news/231316",
-      "description": "म्याग्दी समाचारदाताम्याग्दी, मंसिर १६ गते । म्याग्दीको मालिकामा खानेपानीको पाइप तान्ने क्रममा लडेर एक युवकको मृत्यु भएको छ । मालिका गाउँपालिका–६ साँगाबोटमा खानेपानीको पाइप तान्ने क...",
-      "published": "2026-12-02T22:08:50+05:45",
-      "source": "Gorkhapatra Online",
+      "title": "दाङमा बर्खे धान उत्पादनमा वृद्धि",
+      "link": "https://www.ratopati.com/story/609446/increase-in-rainfed-rice-production-in-dang",
+      "description": "दाङ । दाङमा यस वर्ष बर्खे धानको उत्पादन गत वर्षको तुलनामा छ हजार ७२९ मेट्रिक टनले वृद्धि भएको छ । कृषि ज्ञान केन्द्र दाङका अनुसार यस वर्ष जिल्लामा ३४ हजार ४४८ हेक्टर क्षेत्रफलमा बर्खे धानखेती गरिएकामा",
+      "published": "2026-12-03T19:13:16+00:00",
+      "source": "Ratopati",
       "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/394585/conversions/death-1-original.jpg",
+      "image": "https://npcdn.ratopati.com/media/news/dhan_Zif4ys3f2f.webp",
       "related_sources": [
-        "Gorkhapatra Online",
-        "Thaha Khabar",
-        "Khabarhub",
-        "Ratopati",
-        "OnlineKhabar",
-        "Setopati"
-      ],
-      "id": "992223363d1fc7ea",
-      "source_count": 6,
-      "verified": true,
-      "local": false,
-      "score": 161.4,
-      "story_size": 6,
-      "image_local": "images/news_110c07c0dad72ce79b80.jpg"
-    },
-    {
-      "title": "नयाँबसपार्कमा यात्रुको झोला तानेर दुःख हैरानी दिने ३६ जना पक्राउ",
-      "link": "https://baahrakhari.com/detail/508902",
-      "description": "",
-      "published": "2026-12-02T23:18:35+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari",
-        "Gorkhapatra Online"
-      ],
-      "id": "8d88365180d0ee6f",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 133.0,
-      "story_size": 2
-    },
-    {
-      "title": "आदिवासी महिलाको अधिकार कार्यान्वयन गर्न सरकार प्रतिबद्ध छः मन्त्री चौधरी",
-      "link": "https://gorkhapatraonline.com/news/231317",
-      "description": "काठमाडौँ, मङ्सिर १६ गते । कृषि, वन तथा पर्यावरणमन्त्री गिता चौधरीले आदिवासी जनजाति महिलाहरूको अधिकार प्रवर्धन तथा संरक्षणका लागि संयुक्त राष्ट्रसङ्घीय मानव अधिकार संयन्त्रले गरेका...",
-      "published": "2026-12-02T22:29:58+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/394586/conversions/Hnbl.-Gita-Chaudhary_xkfreo6-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online",
         "Ratopati"
       ],
-      "id": "6ced106fcfb13d25",
-      "source_count": 2,
-      "verified": true,
+      "id": "6f452c6dec2535cd",
+      "source_count": 1,
+      "verified": false,
       "local": false,
-      "score": 132.8,
-      "story_size": 2,
-      "image_local": "images/news_48c476fecb4780496e0d.jpg"
+      "score": 112.2,
+      "story_size": 1,
+      "image_local": "images/news_d7c5602d476093b78bc3.webp"
     },
     {
-      "title": "दशौँ राष्ट्रिय खेलकुद प्रतियोगिता : तेक्वान्दोमा पाँच स्वर्ण पदकको टुङ्गो",
-      "link": "https://www.thahakhabar.com/detail/312894",
-      "description": "",
-      "published": "2026-12-02T22:05:00+05:45",
-      "source": "Thaha Khabar",
-      "category": "sports",
-      "image": "https://www.thahakhabar.com/uploads/posts/pumse-1796228393.jpg",
+      "title": "तिलोत्तमालाई औद्योगिक नगरीका रूपमा चिनाउँदै राष्ट्रिय औद्योगिक व्यापार मेला सम्पन्न",
+      "link": "https://www.ratopati.com/story/609445/national-industrial-trade-fair-concludes-promoting-tilottama-as-an-industrial-city",
+      "description": "रुपन्देही । तिलोत्तमालाई औद्योगिक तथा व्यावसायिक केन्द्रका रूपमा स्थापित गर्ने उद्देश्यले मणिग्राममा आयोजित नवौँ राष्ट्रिय औद्योगिक व्यापार मेला सम्पन्न भएको छ । तिलोत्तमा उद्योग वाणिज्य सङ्घको आयोजनामा सञ्चालित मेलामा तीन लाख ७५ हजार दर्शकले अवलोकन गरेको",
+      "published": "2026-12-03T18:32:32+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://rpcdn.ratopati.com/media/albums/rupandehi_3wohmj8N79.jpg",
       "related_sources": [
-        "Thaha Khabar",
         "Ratopati"
       ],
-      "id": "d115acea2bfe5d92",
-      "source_count": 2,
-      "verified": true,
+      "id": "2f742ecf0f102e10",
+      "source_count": 1,
+      "verified": false,
       "local": false,
-      "score": 131.1,
-      "story_size": 2,
-      "image_local": "images/news_9ac5c3ccfc342a16540b.jpg"
+      "score": 109.5,
+      "story_size": 1,
+      "image_local": "images/news_17606a6f6387be215ab5.jpg"
     },
     {
-      "title": "कोप–३१ को उपलब्धि समीक्षा तथा आगामी रणनीतिबारे परराष्ट्र र कृषिमन्त्रीबिच छलफल",
-      "link": "https://gorkhapatraonline.com/news/231315",
-      "description": "काठमाडौँ, मङ्सिर १६ गते । संयुक्त राष्ट्रसङ्घीय जलवायु परिवर्तनसम्बन्धी सम्मेलन (कोप–३१) मा नेपालको सहभागिता, उपलब्धि, उठाइएका प्रमुख मुद्दा तथा आगामी कार्यदिशाका विषयमा परराष्ट्र...",
-      "published": "2026-12-02T21:42:58+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/394584/conversions/1000239707-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online",
-        "Thaha Khabar"
-      ],
-      "id": "d182245dbaf366ca",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 129.7,
-      "story_size": 2,
-      "image_local": "images/news_4f8a371bc0624faf734e.jpg"
-    },
-    {
-      "title": "ऊर्जा क्षेत्रका प्रशासनिक र नीतिगत अवरोध हटाउन सरकार प्रतिबद्ध : मन्त्री श्रेष्ठ",
-      "link": "https://www.ratopati.com/story/609200/government-committed-to-removing-administrative-and-policy-obstacles-in-energy-sector-minister-shrestha",
-      "description": "काठमाडौँ। ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराज भक्त श्रेष्ठले ऊर्जामा आधारित अर्थतन्त्र निर्माणका लागि ऊर्जा क्षेत्रका प्रशासनिक झन्झट, कानुनी जटिलता र नीतिगत अवरोध हटाउन सरकार प्रतिबद्ध रहेको बताएका छन्। ऊर्जा क्षेत्रको दिगो विकास र लगानी प्रवर्द्धनका लागि",
-      "published": "2026-12-02T15:37:14+00:00",
+      "title": "१२ बजे १२ समाचार : समय र खर्च जोगाउन एकैपटक चुनाव गर्ने बहस, औषधि पसल बढे, अनुगमन खुम्चियो",
+      "link": "https://www.ratopati.com/story/609443/12-news-at-12-debate-on-holding-simultaneous-elections-to-save-time-and-expense-drug-stores-increase-monitoring-decreases",
+      "description": "काठमाडौँ । आज दिनभरका मुख्य १२ घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१२ बजे १२ समाचार’मा प्रस्तुत गरेका छौँ । १. अनुगमनको कमी देशमा औषधि पसल र औषधि उद्योगको सङ्ख्या दिनप्रतिदिन बढिरहेको छ, तर ती पसल र औषधिको",
+      "published": "2026-12-03T18:15:33+00:00",
       "source": "Ratopati",
       "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/birajbhakta_MqRd5pSCm6.png",
+      "image": "https://npcdn.ratopati.com/media/news/12-news_GIsCOrnzjm.webp",
       "related_sources": [
-        "Ratopati",
-        "Gorkhapatra Online"
-      ],
-      "id": "49d3d309445d7f3b",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 128.3,
-      "story_size": 2,
-      "image_local": "images/news_6863ff6d3cc70d71d73f.png"
-    },
-    {
-      "title": "श्रम आप्रवासन प्रक्रिया सहज बनाउने विषयमा मन्त्री यादव र साउदी राजदूतबिच छलफल",
-      "link": "https://www.ratopati.com/story/609196/minister-yadav-and-saudi-ambassador-discuss-easing-labor-immigration-process",
-      "description": "काठमाडौँ। युवा, श्रम तथा रोजगारमन्त्री रामजी यादवले नेपालका लागि साउदी अरबका राजदूत फहद मोहम्मद ए मनिखरसँग नेपाली श्रमिकको श्रम आप्रवासन प्रक्रियालाई सहज र प्रभावकारी बनाउने विषयमा छलफल गरेका छन्। मन्त्री यादवले राजदूत मनिखर तथा साउदी अरबका",
-      "published": "2026-12-02T15:25:37+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/nTfRJkNKhj.jpg",
-      "related_sources": [
-        "Ratopati",
-        "Kendrabindu"
-      ],
-      "id": "6e47685be677b8a4",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 127.5,
-      "story_size": 2,
-      "image_local": "images/news_9c256535b80ed37d4877.jpg"
-    },
-    {
-      "title": "पाकिस्तानको ग्रामीण क्षेत्रमा महँगी बढ्यो, मुद्रास्फीति १०.४ प्रतिशत",
-      "link": "https://khabarhub.com/2026/02/1053997/",
-      "description": "इस्लामाबाद &#8211; पाकिस्तानमा नोभेम्बर महिनामा वार्षिक मुद्रास्फीति दर बढेर ९.७ प्रतिशत पुगेको छ। पाकिस्तान ब्युरो अफ स्ट्याटिस्टिक्स (पीबीएस)ले मंगलबार सार्वजनिक गरेको तथ्यांकअनुसार अक्टोबरमा मुद्रास्फीति दर ९.६ प्रतिशत रहेको थियो । पीबीएसका अनुसार सन् २०२५ को नोभेम्बरमा उपभोक्ता मूल्य सूचकांक (सीपीआई)मा आधारित मुद्रास्फीति ६.१ प्रतिशत थियो। यसले एक वर्षको अवधिमा मूल्यवृद्धिको दबाब बढेको देखाएको छ । [&#8230;]",
-      "published": "2026-12-02T15:20:22+00:00",
-      "source": "Khabarhub",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Khabarhub",
         "Ratopati"
       ],
-      "id": "7ac5147b91833eff",
-      "source_count": 2,
-      "verified": true,
+      "id": "654eed35d55b9690",
+      "source_count": 1,
+      "verified": false,
       "local": false,
-      "score": 124.2,
-      "story_size": 2
+      "score": 108.3,
+      "story_size": 1,
+      "image_local": "images/news_61ce3ec59a88ed0a2f66.webp"
     }
   ],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. खानेपानीको पाइप तान्ने क्रममा लडेर युवकको मृत्यु\nस्रोत: Gorkhapatra Online, Thaha Khabar, Khabarhub\nhttps://gorkhapatraonline.com/news/231316\n\n2. नयाँबसपार्कमा यात्रुको झोला तानेर दुःख हैरानी दिने ३६ जना पक्राउ\nस्रोत: Baahrakhari, Gorkhapatra Online\nhttps://baahrakhari.com/detail/508902\n\n3. आदिवासी महिलाको अधिकार कार्यान्वयन गर्न सरकार प्रतिबद्ध छः मन्त्री चौधरी\nस्रोत: Gorkhapatra Online, Ratopati\nhttps://gorkhapatraonline.com/news/231317\n\n4. दशौँ राष्ट्रिय खेलकुद प्रतियोगिता : तेक्वान्दोमा पाँच स्वर्ण पदकको टुङ्गो\nस्रोत: Thaha Khabar, Ratopati\nhttps://www.thahakhabar.com/detail/312894\n\n5. कोप–३१ को उपलब्धि समीक्षा तथा आगामी रणनीतिबारे परराष्ट्र र कृषिमन्त्रीबिच छलफल\nस्रोत: Gorkhapatra Online, Thaha Khabar\nhttps://gorkhapatraonline.com/news/231315\n\n6. ऊर्जा क्षेत्रका प्रशासनिक र नीतिगत अवरोध हटाउन सरकार प्रतिबद्ध : मन्त्री श्रेष्ठ\nस्रोत: Ratopati, Gorkhapatra Online\nhttps://www.ratopati.com/story/609200/government-committed-to-removing-administrative-and-policy-obstacles-in-energy-sector-minister-shrestha\n\n7. श्रम आप्रवासन प्रक्रिया सहज बनाउने विषयमा मन्त्री यादव र साउदी राजदूतबिच छलफल\nस्रोत: Ratopati, Kendrabindu\nhttps://www.ratopati.com/story/609196/minister-yadav-and-saudi-ambassador-discuss-easing-labor-immigration-process\n\n8. पाकिस्तानको ग्रामीण क्षेत्रमा महँगी बढ्यो, मुद्रास्फीति १०.४ प्रतिशत\nस्रोत: Khabarhub, Ratopati\nhttps://khabarhub.com/2026/02/1053997/\n\n— I Am From Hetauda"
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. दाङमा बर्खे धान उत्पादनमा वृद्धि\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/609446/increase-in-rainfed-rice-production-in-dang\n\n2. तिलोत्तमालाई औद्योगिक नगरीका रूपमा चिनाउँदै राष्ट्रिय औद्योगिक व्यापार मेला सम्पन्न\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/609445/national-industrial-trade-fair-concludes-promoting-tilottama-as-an-industrial-city\n\n3. १२ बजे १२ समाचार : समय र खर्च जोगाउन एकैपटक चुनाव गर्ने बहस, औषधि पसल बढे, अनुगमन खुम्चियो\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/609443/12-news-at-12-debate-on-holding-simultaneous-elections-to-save-time-and-expense-drug-stores-increase-monitoring-decreases\n\n— I Am From Hetauda"
 }
