@@ -1,91 +1,32 @@
 {
   "date_np": "2026-12-06",
-  "generated_at": "2026-12-06T08:16:04.461872+00:00",
+  "generated_at": "2026-12-06T17:25:15.074059+00:00",
   "items": [
     {
-      "title": "राष्ट्रपतिबाट अध्यादेश जारी गर्न ढिलाइ हुनु जायज होइन- महामन्त्री आचार्य",
-      "link": "https://www.setopati.com/politics/404107",
-      "description": "राष्ट्रिय स्वतन्त्र पार्टीका महामन्त्री विपिन आचार्यले सरकारले राष्ट्रपतिसमक्ष पठाएका अध्यादेश जारी गर्न ढिलाइ हुनु जायज नभएको बताएका छन्।",
-      "published": "2026-12-06T13:18:00+05:45",
-      "source": "Setopati",
-      "category": "politics",
-      "image": "",
+      "title": "मेची रङ्गशाला स्तरोन्नतिका लागि बहुवर्षीय बजेट",
+      "link": "https://www.ratopati.com/story/609966/multi-year-budget-for-mechi-stadium-upgrade",
+      "description": "झापा । भद्रपुरस्थित मेची रङ्गशालाको स्तरोन्नतिका लागि सङ्घीय सरकारले बहुवर्षीय योजनाअन्तर्गत रु ३० करोड बजेट सुनिश्चित गरेको छ । झापा क्षेत्र नं ३ का प्रतिनिधिसभा सदस्य प्रकाश पाठकका अनुसार सो बजेट तीन आर्थिक वर्षमा चरणबद्ध रूपमा",
+      "published": "2026-12-06T17:08:16+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/mechi-rangasala-maintance_d8NlvgJ6vg.jpg",
       "related_sources": [
-        "Setopati",
         "Ratopati",
-        "OnlineKhabar"
+        "Khabarhub"
       ],
-      "id": "15c124aefeb71664",
-      "source_count": 3,
-      "verified": true,
-      "local": false,
-      "score": 141.2,
-      "story_size": 3
-    },
-    {
-      "title": "धौलागिरिका बाढी प्रभावित क्षेत्रको प्राविधिक अध्ययन",
-      "link": "https://www.onlinekhabar.com/2026/12/2071456/technical-study-of-flood-affected-areas-of-dhaulagiri",
-      "description": "ऊर्जा, जलस्रोत तथा सिँचाइ मन्त्रालयबाट आएको विज्ञसहितको टोलीले धौलागिरिको बाढी प्रभावित क्षेत्रको प्राविधिक अध्ययन गरेको छ ।",
-      "published": "2026-12-06T07:09:54+00:00",
-      "source": "OnlineKhabar",
-      "category": "society",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar",
-        "Gorkhapatra Online",
-        "Ratopati"
-      ],
-      "id": "2d1c74d996866fdf",
-      "source_count": 3,
-      "verified": true,
-      "local": false,
-      "score": 139.6,
-      "story_size": 3
-    },
-    {
-      "title": "दसौँ राष्ट्रिय खेलकुदः महिला फुटबलको पहिलो खेल बराबरीमा सकियो",
-      "link": "https://gorkhapatraonline.com/news/231693",
-      "description": "सुर्खेत, मङ्सिर २० गते । दसौँ राष्ट्रिय खेलकुद प्रतियोगिता अन्तर्गत महिला फुटबलको आज कर्णाली र गण्डकी प्रदेशबीच भएको पहिलो खेल बराबरीमा सकिएको छ । कर्णाली रङ्गशालामा भर्खंरै सम्पन्...",
-      "published": "2026-12-06T13:27:36+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "sports",
-      "image": "https://gorkhapatraonline.com/storage/media/395087/conversions/khe-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online",
-        "Kendrabindu"
-      ],
-      "id": "d8e41a815f3e3e56",
+      "id": "aa0ed68bf7fbae45",
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 134.8,
+      "score": 135.9,
       "story_size": 2,
-      "image_local": "images/news_4cc0ae38f307c882292c.jpg"
+      "image_local": "images/news_75a5e8e3674ca79bb69f.jpg"
     },
     {
-      "title": "साउदी हवाई आक्रमणमा ८ जनाको मृत्यु, १० घाइते भएको हुथी विद्रोहीको दाबी",
-      "link": "https://www.onlinekhabar.com/2026/12/2071475/houthi-rebels-claim-8-killed-10-injured-in-saudi-airstrike",
-      "description": "यमन र साउदी अरबबीच सीमापार तनाव बढिरहेका बेला पछिल्लो आक्रमण भएको हो ।",
-      "published": "2026-12-06T07:27:53+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar",
-        "Ratopati"
-      ],
-      "id": "32bb79412de81a6e",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 130.8,
-      "story_size": 2
-    },
-    {
-      "title": "युगान्डाविरुद्ध नेपालले दियो २१० रनको लक्ष्य",
-      "link": "https://khabarhub.com/2026/06/1055083/",
-      "description": "काठमाडौँ– आईसीसी क्रिकेट विश्वकप क्वालिफायर प्लेअफमा नेपालले युगान्डालाई २१० रनको लक्ष्य दिएको छ । कीर्तिपुरस्थित त्रिवि क्रिकेट मैदानमा जारी खेलमा टस हारेर पहिले ब्याटिङको निम्तो पाएको नेपालले ४७ ओभर ३ बलमा अलआउट हुँदै २०९ रन बनाएको छ । नेपालका लागि कुशल भुर्तेलले सर्वाधिक ९० रनको अर्धशतकीय पारी खेले । यस्तै, रोहित पौडेलले २७, आशिफ शेखले [&#8230;]",
-      "published": "2026-12-06T06:54:55+00:00",
+      "title": "बेपत्ता अङ्कितको शव नौ दिनपछि फेला",
+      "link": "https://khabarhub.com/2026/06/1055254/",
+      "description": "तनहुँ – तनहुँको आँबुखैरेनी गाउँपालिका–४ डम्पिङस्थित भिरबाट खसेर मर्स्याङ्दी नदीमा बेपत्ता भएका १५ वर्षीय बालकको शव आज फेलापरेको छ । गत मङ्सिर १२ गते पोखराबाट चितवन फर्कँदै गर्दा डम्पिङमा पिसाब फेर्न झरेका बेला नदीमा खसेर बेपत्ता चितवनको भरतपुर महानगरपालिका–६ चोकबजारस्थित १५ वर्षीय अङ्कित गुरुङको शव नौ दिनपछि फेलापरेको हो । उनको निरन्तर खोजी कार्य जारी [&#8230;]",
+      "published": "2026-12-06T16:56:30+00:00",
       "source": "Khabarhub",
       "category": "nepal",
       "image": "",
@@ -93,69 +34,125 @@
         "Khabarhub",
         "Ratopati"
       ],
-      "id": "bc05246ca3321c5e",
+      "id": "d1cbe17002207742",
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 128.6,
+      "score": 132.1,
       "story_size": 2
     },
     {
-      "title": "गुल्मी दरबारमा योगदानमा आधारित पेन्सन योजना सुरु",
-      "link": "https://kendrabindu.com/economy/580224/",
-      "description": "गुल्मी । स्थानीय गुल्मीदरबार गाउँपालिकाले १७७ जनालाई योगदानमा आधारित पेन्सन योजनामा आबद्ध गराएको छ । गाउँपालिकाले महिला स्वास्थ्य स्वयंसेविका, विद्यालय कर्मचारी, बाल विकास सहजकर्ता तथा अनुदान शिक्षकलाई लक्षित गरी नागरिक लगानी कोषको सहकार्यमा योजना लागू गरेको हो । योजनाअनुसार आबद्ध प्रत्येक सहभागीले मासिक रु एक हजार योगदान गर्ने र गाउँपालिकाले पनि उत्तिकै रकम थप गरी [&#8230;]",
-      "published": "2026-12-06T06:37:17+00:00",
-      "source": "Kendrabindu",
+      "title": "इभी गाडीको ठक्करबाट बालकको मृत्यु",
+      "link": "https://gorkhapatraonline.com/news/231749",
+      "description": "अनिल पराजुलीमकवानपुर, मङ्सिर २० गते । विद्युतीय सवारी (इभी) को ठक्करबाट मकवानपुरको हेटौँडामा १० वर्षीय बालकको मृत्यु भएको छ । चितवनको रत्ननगर नगरपालिका–२ घर भई हाल हेटौँडा उपमहानगर...",
+      "published": "2026-12-06T22:19:53+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "business",
+      "image": "https://gorkhapatraonline.com/storage/media/395162/conversions/death-child-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "7d44918a3efdc51f",
+      "source_count": 1,
+      "verified": false,
+      "local": true,
+      "score": 127.7,
+      "story_size": 1,
+      "image_local": "images/news_6e2f4a6541cc14841acf.jpg"
+    },
+    {
+      "title": "सिट घुमाउँदा केबिन लाउन्जमा बदलिने चाङ्गानको नेभो एक्स कन्सेप्ट सार्वजनिक",
+      "link": "https://www.ratopati.com/story/609952/changans-nevo-x-concept-unveiled-where-the-cabin-turns-into-a-lounge-when-the-seats-are-rotated",
+      "description": "काठमाडौँ । चाङ्गानले थाइल्यान्डको बैंककमा आयोजित ‘थाइल्यान्ड अटो शो २०२६’ मा नेभो एक्स कन्सेप्ट एसयूभी सार्वजनिक गरेको छ । भित्र तान्न मिल्ने स्टेयरिङ ह्विल र १८० डिग्रीसम्म घुमाउन मिल्ने सिटसहितको यो ६ सिटे एसयूभीले नेभोको",
+      "published": "2026-12-06T14:58:13+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/nevox_QpgrftJ3Om.webp",
+      "related_sources": [
+        "Ratopati",
+        "Kendrabindu"
+      ],
+      "id": "ed864d362787c699",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 127.2,
+      "story_size": 2,
+      "image_local": "images/news_dd87ee8df0a75479cddd.webp"
+    },
+    {
+      "title": "‘सङ्घीयता कार्यान्वयनमा सङ्घीय सरकार इमानदार भएन’",
+      "link": "https://www.ratopati.com/story/609959/the-federal-government-was-not-honest-in-implementing-federalism",
+      "description": "हेटौँडा । बागमती प्रदेशसभा सदस्यहरूले सङ्घीयता कार्यान्वयनमा सङ्घीय सरकार इमानदार नभएको बताएका छन् । सङ्घीय संसद् सचिवालयको आयोजनामा आइतबार हेटौँडामा आयोजित कार्यक्रममा सांसदहरूले सङ्घीय सरकारले अधिकार नदिँदा प्रदेशहरू पङ्गु बनेको बताए । राष्ट्रियसभा सदस्य र बागमती",
+      "published": "2026-12-06T16:24:21+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/944349791_2352556462263807_2145754915904871172_n_HXBrnPkwwN.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "64c0c002dc3110b1",
+      "source_count": 1,
+      "verified": false,
+      "local": true,
+      "score": 127.0,
+      "story_size": 1,
+      "image_local": "images/news_d26a0d7df112a97a91dc.webp"
+    },
+    {
+      "title": "दशौँ राष्ट्रिय खेलकुद : कबड्डीमा पाँच टिमको विजयी सुरुवात",
+      "link": "https://www.onlinekhabar.com/2026/12/2071800/10th-national-games-five-teams-make-winning-start-in-kabaddi",
+      "description": "२० मंसिर, सुर्खेत । दशौँ राष्ट्रिय खेलकुद २०८३ अन्तर्गत आइतबारदेखि सुरु भएको महिला तथा पुरुष कबड्डी प्रतियोगितामा विभिन्न पाँच टिमले विजयी सुरुवात गरेका छन् । महिलातर्फ त्रिभुवन आर्मी, नेपाल पुलिस र कर्णाली प्रदेशले विजयी सुरुवात गरेका छन् । महिलातर्फ आर्मीले बागमती ६९–१४ को फराकिलो अन्तरले पराजित गर्दा पुलिसले सुदुरपश्चिम प्रदेशलाई ४८–२१ ले हरायो । कर्णाली [&#8230;]",
+      "published": "2026-12-06T16:09:32+00:00",
+      "source": "OnlineKhabar",
+      "category": "sports",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "8ef8f8bf8d408407",
+      "source_count": 1,
+      "verified": false,
+      "local": true,
+      "score": 123.0,
+      "story_size": 1
+    },
+    {
+      "title": "साइक्लिङमा राजेश र लक्ष्मीलाई स्वर्ण",
+      "link": "https://www.onlinekhabar.com/2026/12/2071793/rajesh-and-lakshmi-win-gold-in-cycling",
+      "description": "२० मंसिर, सुर्खेत । दशौँ राष्ट्रिय खेलकुद अन्तर्गत साइक्लिङमा आर्मीका राजेश मगर र बागमतीकी लक्ष्मी मगरले आइतबार स्वर्ण जितो छन् । डाउनहिल व्यक्तिगतको पुरुषमा राजेश तथा महिलामा लक्ष्मी पहिलो भएका हुन् । सुर्खेतको काक्रेबिहारमा भइरहेको प्रतियोगिताको दुवै स्पर्धाको दूरी ९ सय मिटरको थियो । राजेशले निर्धारित दूरी १ मिनेट ३४.६४० सेकेन्डमा पूरा गरे । दोश्रो [&#8230;]",
+      "published": "2026-12-06T16:07:07+00:00",
+      "source": "OnlineKhabar",
       "category": "nepal",
       "image": "",
       "related_sources": [
-        "Kendrabindu",
-        "Ratopati"
+        "OnlineKhabar"
       ],
-      "id": "8f6896935c973e24",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 127.4,
-      "story_size": 2
+      "id": "1bcce708a41f6f25",
+      "source_count": 1,
+      "verified": false,
+      "local": true,
+      "score": 122.8,
+      "story_size": 1
     },
     {
-      "title": "‘भ्रष्टाचार, बेरोजगारी र भनसुन रास्वपाका प्रमुख शत्रु हुन्’",
-      "link": "https://khabarhub.com/2026/06/1055097/",
-      "description": "काठमाडौँ &#8211; राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछानेले भ्रष्टाचार, बेरोजगारी, भनसुन र अशिक्षा पार्टीको प्रमुख शत्रुका रूपमा रहेको बताएका छन् । पार्टीको बागमती प्रदेशस्तरीय प्रशिक्षणलाई आइतबार सम्बोधन गर्दै उनले पार्टीका यी र यस्ता दुस्मनविरुद्ध सबै नेता, कार्यकर्ता एकजुट भएर सुशासन र पारदर्शिताका लागि उभिनुपर्नेमा जोड दिए । उनले कुनै पनि राजनीतिक दल रास्वपाका [&#8230;]",
-      "published": "2026-12-06T07:56:06+00:00",
+      "title": "नवौँ बागमती गोल्डकप सुरु",
+      "link": "https://khabarhub.com/2026/06/1055250/",
+      "description": "हेटौँडा – मकवानपुरको बागमती गाउँपालिकामा नवौँ संस्करणको बागमती गोल्डकप फुटबल प्रतियोगिता आजदेखि सुरु भएको छ । एक कार्यक्रमबीच पूर्वप्रधानमन्त्री पुष्पकमल दाहाल ‘प्रचण्ड’ले प्रतियोगिताको उद्घाटन गरे । बागमती गाउँपालिका खेलकुद विकास समितिको आयोजनामा हुँदै आएको प्रतियोगिताको नवौँ संस्करणमा अभिषेक चर्च रहजरले विजयी यात्रा सुरु गरेको छ । आयोजक खेलकुद विकास समितिलाई ४–० गोलले हराउँदै रजहरले विजयी [&#8230;]",
+      "published": "2026-12-06T15:53:33+00:00",
       "source": "Khabarhub",
-      "category": "politics",
+      "category": "nepal",
       "image": "",
       "related_sources": [
         "Khabarhub"
       ],
-      "id": "876c98a7fc167e5a",
+      "id": "bb2f9fce4728dd64",
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 126.7,
+      "score": 121.9,
       "story_size": 1
-    },
-    {
-      "title": "रसुवा–भोटेकोशी बाढी : एक हजार ५३८ बेपत्ता, २४ करोड ४४ लाख रुपैयाँ निकासा",
-      "link": "https://khabarhub.com/2026/06/1055074/",
-      "description": "रसुवा– जिल्ला प्रशासन कार्यालय रसुवाले भोटेकोशी बाढीबाट भएको क्षतिको आधिकारिक विवरण सार्वजनिक गरेको छ । सहायक प्रमुख जिल्ला अधिकारी एवं सूचना अधिकारी दीपेश रिजालका अनुसार बाढीमा परी रसुवा जिल्लामा एक हजार ५३८ जना नागरिक बेपत्ता भएका छन् । त्यसमध्ये १७ जनाको शव सनाखत भइसकेको छ । उनका अनुसार बाढीबाट उत्तरगया गाउँपालिकामा सबैभन्दा बढी ६६६ जना [&#8230;]",
-      "published": "2026-12-06T06:15:18+00:00",
-      "source": "Khabarhub",
-      "category": "tech",
-      "image": "",
-      "related_sources": [
-        "Khabarhub",
-        "Ratopati"
-      ],
-      "id": "8cc83c06feefa7ba",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 126.0,
-      "story_size": 2
     }
   ],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. राष्ट्रपतिबाट अध्यादेश जारी गर्न ढिलाइ हुनु जायज होइन- महामन्त्री आचार्य\nस्रोत: Setopati, Ratopati, OnlineKhabar\nhttps://www.setopati.com/politics/404107\n\n2. धौलागिरिका बाढी प्रभावित क्षेत्रको प्राविधिक अध्ययन\nस्रोत: OnlineKhabar, Gorkhapatra Online, Ratopati\nhttps://www.onlinekhabar.com/2026/12/2071456/technical-study-of-flood-affected-areas-of-dhaulagiri\n\n3. दसौँ राष्ट्रिय खेलकुदः महिला फुटबलको पहिलो खेल बराबरीमा सकियो\nस्रोत: Gorkhapatra Online, Kendrabindu\nhttps://gorkhapatraonline.com/news/231693\n\n4. साउदी हवाई आक्रमणमा ८ जनाको मृत्यु, १० घाइते भएको हुथी विद्रोहीको दाबी\nस्रोत: OnlineKhabar, Ratopati\nhttps://www.onlinekhabar.com/2026/12/2071475/houthi-rebels-claim-8-killed-10-injured-in-saudi-airstrike\n\n5. युगान्डाविरुद्ध नेपालले दियो २१० रनको लक्ष्य\nस्रोत: Khabarhub, Ratopati\nhttps://khabarhub.com/2026/06/1055083/\n\n6. गुल्मी दरबारमा योगदानमा आधारित पेन्सन योजना सुरु\nस्रोत: Kendrabindu, Ratopati\nhttps://kendrabindu.com/economy/580224/\n\n7. ‘भ्रष्टाचार, बेरोजगारी र भनसुन रास्वपाका प्रमुख शत्रु हुन्’\nस्रोत: Khabarhub\nhttps://khabarhub.com/2026/06/1055097/\n\n8. रसुवा–भोटेकोशी बाढी : एक हजार ५३८ बेपत्ता, २४ करोड ४४ लाख रुपैयाँ निकासा\nस्रोत: Khabarhub, Ratopati\nhttps://khabarhub.com/2026/06/1055074/\n\n— I Am From Hetauda"
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. मेची रङ्गशाला स्तरोन्नतिका लागि बहुवर्षीय बजेट\nस्रोत: Ratopati, Khabarhub\nhttps://www.ratopati.com/story/609966/multi-year-budget-for-mechi-stadium-upgrade\n\n2. बेपत्ता अङ्कितको शव नौ दिनपछि फेला\nस्रोत: Khabarhub, Ratopati\nhttps://khabarhub.com/2026/06/1055254/\n\n3. इभी गाडीको ठक्करबाट बालकको मृत्यु\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/231749\n\n4. सिट घुमाउँदा केबिन लाउन्जमा बदलिने चाङ्गानको नेभो एक्स कन्सेप्ट सार्वजनिक\nस्रोत: Ratopati, Kendrabindu\nhttps://www.ratopati.com/story/609952/changans-nevo-x-concept-unveiled-where-the-cabin-turns-into-a-lounge-when-the-seats-are-rotated\n\n5. ‘सङ्घीयता कार्यान्वयनमा सङ्घीय सरकार इमानदार भएन’\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/609959/the-federal-government-was-not-honest-in-implementing-federalism\n\n6. दशौँ राष्ट्रिय खेलकुद : कबड्डीमा पाँच टिमको विजयी सुरुवात\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2026/12/2071800/10th-national-games-five-teams-make-winning-start-in-kabaddi\n\n7. साइक्लिङमा राजेश र लक्ष्मीलाई स्वर्ण\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2026/12/2071793/rajesh-and-lakshmi-win-gold-in-cycling\n\n8. नवौँ बागमती गोल्डकप सुरु\nस्रोत: Khabarhub\nhttps://khabarhub.com/2026/06/1055250/\n\n— I Am From Hetauda"
 }
