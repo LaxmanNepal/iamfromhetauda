@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:50:34.141044+00:00",
+  "updated_at": "2026-12-17T21:00:36.500473+00:00",
   "sources": [
     "OnlineKhabar",
     "Setopati",
@@ -16,6 +16,25 @@
   ],
   "items": [
     {
+      "title": "विचौलियामा सक्रिय रहेको आरोपमा पाँच जना पक्राउ",
+      "link": "https://gorkhapatraonline.com/news/233063",
+      "description": "सरिता दाहाल हेटौंडा, पुस २ गते । जग्गा कारोवारलगायतको विषयमा मालपोत कार्यालय परिसरमै बसेर विचौलिया गरेको आरोपमा जिल्ला प्रहरी कार्यालय मकवानपुरले ५ जनालाई नियन्त्रणमा लिएको छ ।मालप...",
+      "published": "2026-12-17T23:19:58+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/396942/conversions/pakrau-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "e6c2f78606aec735",
+      "source_count": 1,
+      "verified": false,
+      "local": true,
+      "score": 117.3,
+      "story_size": 1,
+      "image_local": "images/news_634ca86810edffb83cfe.jpg"
+    },
+    {
       "title": "डुबेर एक पुरुषको मृत्यु",
       "link": "https://baahrakhari.com/detail/510449",
       "description": "",
@@ -31,7 +50,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 132.8,
+      "score": 116.1,
       "story_size": 2
     },
     {
@@ -49,7 +68,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 130.0,
+      "score": 113.3,
       "story_size": 1,
       "image_local": "images/news_552fe72304e1edf87b46.jpg"
     },
@@ -68,7 +87,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 128.2,
+      "score": 111.5,
       "story_size": 1,
       "image_local": "images/news_d723e6d2ce03614fd811.jpg"
     },
@@ -87,9 +106,28 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 120.6,
+      "score": 103.9,
       "story_size": 1,
       "image_local": "images/news_7193babaa33fdeee40dc.jpg"
+    },
+    {
+      "title": "१२ बजे १२ समाचार : सैनिक मारिएको घटनामा बोल्यो सरकार, सहकारीमार्फत डीडीसीको २५ करोड अपचलन",
+      "link": "https://www.ratopati.com/story/612486/12-oclock-12-news-government-speaks-out-on-the-incident-of-killing-of-soldiers-embezzlement-of-rs-250-million-from-ddc-through-cooperatives",
+      "description": "काठमाडौँ । आज मिति २०८३ साल पुस महिनाको २ गते बिहीबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुति रातोपाटी ब्रिफिङमा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. शशांक समूहलाई धक्का नेपाली कांग्रेसको शशांक समूहले",
+      "published": "2026-12-17T18:14:00+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/cover-recovered_lgIhjil6Sr.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "67ad57c92c3d7fb3",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.9,
+      "story_size": 1,
+      "image_local": "images/news_b7758647fe0defb393e4.webp"
     },
     {
       "title": "भूमि प्रशासन कार्यालय मकवानपुरबाट पाँच जना विचौलिया पक्राउ",
@@ -106,8 +144,122 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 118.5,
+      "score": 101.8,
       "story_size": 1
+    },
+    {
+      "title": "काठले लागेर मजदुरको मृत्यु",
+      "link": "https://gorkhapatraonline.com/news/233067",
+      "description": "जनार्जन खत्रीसर्लाही, पुस २ गते । सर्लाहीको बरहथवा नगरपालिका–३, पथलैयाचोकमा आफैले बोकेको काठले लागेर गम्भीर घाइते एक मजदुरको उपचारका क्रममा बिहीबार मृत्यु भएको छ । स्थानीय शिवजी बै...",
+      "published": "2026-12-17T23:40:28+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/396946/conversions/death-1-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "94809589c128be96",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 100.7,
+      "story_size": 1,
+      "image_local": "images/news_49f3187f30abe681b276.jpg"
+    },
+    {
+      "title": "नगरकोटको पर्यटन प्रवर्धनमा पूर्वाधार र प्रचारप्रसारको अभाव",
+      "link": "https://gorkhapatraonline.com/news/233066",
+      "description": "सरोज ढुङ्गेल भक्तपुर, पुस २ गते । काभ्रेपलाञ्चोक, भक्तपुर र काठमाडौँ जिल्लाको संगमस्थलका रुपमा रहेको नगरकोटको पर्यटन विकासका लागि तीनवटै जिल्लाबिच सहकार्य र एकीकृत योजना आवश्यक रहे...",
+      "published": "2026-12-17T23:36:30+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/396945/conversions/IMG-20261217-WA0040-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "c7813615ffdc0db2",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 100.4,
+      "story_size": 1,
+      "image_local": "images/news_4f896b816c10821c693d.jpg"
+    },
+    {
+      "title": "भक्तपुर नगरपालिकाको ७७ औँ स्थापना दिवस सम्पन्न",
+      "link": "https://gorkhapatraonline.com/news/233065",
+      "description": "नगेन्द्र सापकोटा भक्तपुुर, पुस २ गते । भक्तपुर नगरपालिकाको ७७ औँ स्थापना दिवसको अवसरमा प्रवचन तथा सम्मान कार्यक्रम सम्पन्न भएको छ । नगरपालिकाको स्थापना दिवसको अवसरमा नेपाल मजदुुर क...",
+      "published": "2026-12-17T23:31:22+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/396944/conversions/RG_BHAKTAPUR_IMG_2245-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "d5909fcfee4d8074",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 100.1,
+      "story_size": 1,
+      "image_local": "images/news_7f81bd008e88e595f5f0.jpg"
+    },
+    {
+      "title": "नेपालले संयुक्त राष्ट्रसङ्घमा भन्यो– नेपाली शान्ति सैनिकमाथि भएको आक्रमणको निष्पक्ष र स्वतन्त्र अनुसन्धान गरी दोषीलाई कारबाही गर",
+      "link": "https://www.ratopati.com/story/612487/nepal-tells-un-to-conduct-fair-and-independent-investigation-into-attack-on-nepali-peacekeepers-and-take-action-against-perpetrators",
+      "description": "काठमाडौँ । सिरियास्थित संयुक्त राष्ट्रसङ्घीय शान्ति मिसन (अनडफ) अन्तर्गत कार्यरत नेपाली शान्ति सैनिकमाथि भएको आक्रमणको निष्पक्ष र स्वतन्त्र अनुसन्धान गरी दोषीलाई कारबाही गर्न नेपालले संयुक्त राष्ट्रसङ्घीय सुरक्षा परिषद्‌मा माग गरेको छ। न्युयोर्कस्थित संयुक्त राष्ट्रसङ्घका लागि नेपालका",
+      "published": "2026-12-17T17:40:25+00:00",
+      "source": "Ratopati",
+      "category": "world",
+      "image": "https://npcdn.ratopati.com/media/news/lokbahadur-thapa_I2ElKmuD2E.png",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "0ee2da1971ad31cb",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 99.7,
+      "story_size": 1,
+      "image_local": "images/news_abc627b619c2975640de.png"
+    },
+    {
+      "title": "गुल्मीमा एक महिनामा १८ जना हराए",
+      "link": "https://gorkhapatraonline.com/news/233064",
+      "description": "तिलाचन पाण्डेगुल्मी, पुस २ गते । गुल्मीमा मङ्सिर महिनामा १८ जना हराएकोमा १५ जना फेला परेका छन् । जिल्ला प्रहरी कार्यालय गुल्मीका प्रहरी नायब उपरीक्षक वीरेन्द्र बिश्वकर्माका अनुसार...",
+      "published": "2026-12-17T23:25:20+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/396943/conversions/police-pragati-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "1f3383fa7bae8d48",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 99.7,
+      "story_size": 1,
+      "image_local": "images/news_11f70e73e9dc6c4f75e4.jpg"
+    },
+    {
+      "title": "लुम्बिनीका प्रमुख सचिव कुँवरले दिनुभयो राजीनामा",
+      "link": "https://gorkhapatraonline.com/news/233062",
+      "description": "सन्तोष दहितदाङ, पुस २ गते । लुम्बिनी प्रदेशका प्रमुख सचिव विनोदबहादुर कुँवरले अनिवार्य अवकाश पाउन करिब छ महिना बाँकी रहँदै पदबाट राजीनामा दिनुभएको छ । उहाँले आगामी पुस ६ गतेदेखि ला...",
+      "published": "2026-12-17T23:15:06+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/396941/conversions/93158-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "74aa066fe7934d0a",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 99.0,
+      "story_size": 1,
+      "image_local": "images/news_aa6eaae05939e068959b.jpg"
     },
     {
       "title": "कर्मचारी सरुवाले बेरुजु फर्छ्यौट प्रभावित भयो : मुख्यमन्त्री थापा",
@@ -124,8 +276,103 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 115.7,
+      "score": 99.0,
       "story_size": 1
+    },
+    {
+      "title": "कांग्रेस सल्यानको सभापतिमा सुरेश अधिकारी",
+      "link": "https://gorkhapatraonline.com/news/233061",
+      "description": "प्रतीक इच्छुक शर्मासल्यान, पुस २ गते । नेपाली कांग्रेस सल्यानको १५औँ जिल्ला अधिवेशनबाट सभापतिमा सुरेश अधिकारी सर्वसम्मत निर्वाचित हुनुभएको छ । अधिवेशनले उपसभापतिमा दिल्लीप्रसाद जैस...",
+      "published": "2026-12-17T23:09:26+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "politics",
+      "image": "https://gorkhapatraonline.com/storage/media/396940/conversions/336641246_162622433324717_1541104544295477032_n-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "ea1a480ccefbe94d",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 98.6,
+      "story_size": 1,
+      "image_local": "images/news_8cd81c114ccf73bb3685.jpg"
+    },
+    {
+      "title": "अटो र ट्याक्टर ठोक्किँदा एकको मृत्यु",
+      "link": "https://gorkhapatraonline.com/news/233060",
+      "description": "साहारा लिम्बूताप्लेजुङ, पुस २ गते । ताप्लेजुङको फुङ्लिङ नगरपालिका–४ माछापोखरीमा अटो र ट्याक्टर एकापसमा ठोक्किँदा एक जनाको मृत्यु भएको छ भने दुई जना घाइते भएका छन्।बुधबार साँझ भएको...",
+      "published": "2026-12-17T23:03:31+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/396939/conversions/unnamed-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "570046c8c49ad5c1",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 98.2,
+      "story_size": 1,
+      "image_local": "images/news_885c6a2d5e4123597a94.jpg"
+    },
+    {
+      "title": "नुहाउने क्रममा इनारमा डुबेर युवतीको मृत्यु",
+      "link": "https://gorkhapatraonline.com/news/233059",
+      "description": "जनार्जन खत्रीसर्लाही, पुस २ गते । सर्लाहीको दक्षिण–पश्चिम भेगस्थित चक्रघट्टा गाउँपालिका–५, पडरियामा बिहीबार साँझ नुहाउनेक्रममा इनारमा डुबेर एक महिलाको मृत्यु भएको छ । स्थानीय कैलाश...",
+      "published": "2026-12-17T22:59:41+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/396938/conversions/Duber-Mirtu-Photo-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "ea2966ef51974d87",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 98.0,
+      "story_size": 1,
+      "image_local": "images/news_786cc1f339bf0a413b0b.jpg"
+    },
+    {
+      "title": "बाढीप्रभावितको आवास निर्माणलाई तीव्रता दिन उच्चस्तरीय छलफल",
+      "link": "https://gorkhapatraonline.com/news/233057",
+      "description": "काठमाडौँ, पुस २ गते । रसुवा भोटेकोसी बाढीबाट प्रभावित नागरिकको आवास निर्माण तथा पुनःस्थापनाको कामलाई तीव्रता दिन सरकारले जग्गा व्यवस्थापन, एकीकृत बस्ती विकास, पूर्वाधार निर्माण र...",
+      "published": "2026-12-17T22:35:42+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "society",
+      "image": "https://gorkhapatraonline.com/storage/media/396935/conversions/RSS_KTM_1I0A9887-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "e60a001d46da37aa",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 96.4,
+      "story_size": 1,
+      "image_local": "images/news_0e027edde944b69d55ee.jpg"
+    },
+    {
+      "title": "नेपाल–भारत द्विपक्षीय परामर्श समूहको बैठक काठमाडौँमा सुरु",
+      "link": "https://www.ratopati.com/story/612485/nepal-india-bilateral-consultative-group-meeting-begins-in-kathmandu",
+      "description": "काठमाडौँ । नेपाल–भारत द्विपक्षीय परामर्श समूहको बैठक आज काठमाडौँमा शुभारम्भ भएको छ । सत्रौँ संस्करणको सो बैठकमा दुई देशबिचको रक्षा तथा सुरक्षा सहयोग, सैनिक तालिम, क्षमता अभिवृद्धिलगायत विविध विषयमा छलफल हुने सैनिक जनसम्पर्क तथा सूचना",
+      "published": "2026-12-17T16:49:16+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/yuwQzJeMN6.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "15edc0ea85c2df31",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 96.3,
+      "story_size": 1,
+      "image_local": "images/news_abd8c65f83ccbd857fc0.jpg"
     },
     {
       "title": "भोटेकोशी बाढी प्रभावित ६ परिवारले पाए राहत",
@@ -142,28 +389,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.2,
+      "score": 95.5,
       "story_size": 1,
       "image_local": "images/news_80814a2e784a92032c0d.jpg"
     },
     {
-      "title": "परराष्ट्रमन्त्रीसँग भारतका विदेश मन्त्रालयका अतिरिक्त सचिवको शिष्टाचार भेट",
-      "link": "https://gorkhapatraonline.com/news/233056",
-      "description": "काठमाडौँ, पुस २ गते । परराष्ट्रमन्त्री शिशिर खनालसँग भारतको विदेश मन्त्रालयका अतिरिक्त सचिव मुनु महावरले शिष्टाचार भेटवार्ता गर्नुभएको छ । परराष्ट्र मन्त्रालयमा आज भएको भेटमा उहाँह...",
-      "published": "2026-12-17T22:19:59+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/396933/conversions/WhatsApp-Image-2026-12-17-at-20.14.47-original.jpg",
+      "title": "सामाजिक सञ्जालमा महिलाको चरित्रहत्या गर्ने चारजना पक्राउ",
+      "link": "https://baahrakhari.com/detail/510452",
+      "description": "",
+      "published": "2026-12-17T23:02:56+05:45",
+      "source": "Baahrakhari",
+      "category": "society",
+      "image": "",
       "related_sources": [
-        "Gorkhapatra Online"
+        "Baahrakhari"
       ],
-      "id": "8833ca5eb0cdb154",
+      "id": "24646cd9bd8e8cf8",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.0,
-      "story_size": 1,
-      "image_local": "images/news_f42438bdb183e8dfb1a8.jpg"
+      "score": 95.2,
+      "story_size": 1
     },
     {
       "title": "हात्ती धपाउन रातभर जाग्राम",
@@ -180,28 +426,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 111.5,
+      "score": 94.8,
       "story_size": 1,
       "image_local": "images/news_8053527f73be32abd39d.webp"
-    },
-    {
-      "title": "अर्थमन्त्रीद्वारा आन्तरिक राजस्व कार्यालय पोखराको अनुगमन",
-      "link": "https://gorkhapatraonline.com/news/233055",
-      "description": "कास्की, पुस २ गते । अर्थमन्त्री डा. स्वर्णिम वाग्लेले आन्तरिक राजस्व कार्यालय पोखराको आज अनुगमन गरी राजस्व सङ्कलनलाई प्रभावकारी बनाउन कर्मचारीलाई निर्देशन दिनुभएको छ ।कार्यालयको अन...",
-      "published": "2026-12-17T22:09:20+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/396931/conversions/IMG-20261217-WA0017-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "bd4bcb544969eba3",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 111.3,
-      "story_size": 1,
-      "image_local": "images/news_0018f46a0254db1255af.jpg"
     },
     {
       "title": "भोटेकोशी बाढी प्रभावित ६ परिवारलाई राहत",
@@ -218,7 +445,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.8,
+      "score": 94.1,
       "story_size": 1,
       "image_local": "images/news_c96f32da29c1eb082a9f.jpg"
     },
@@ -237,7 +464,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.7,
+      "score": 94.0,
       "story_size": 1,
       "image_local": "images/news_50d641fd7c5f6e0d573a.webp"
     },
@@ -256,28 +483,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.6,
+      "score": 93.9,
       "story_size": 1,
       "image_local": "images/news_0f9bdba08dc3d42c3fe2.webp"
     },
     {
-      "title": "कृषि मन्त्रीसँग भारतीय राजदूतको शिष्टाचार भेट",
-      "link": "https://gorkhapatraonline.com/news/233054",
-      "description": "काठमाडौँ, पुस २ गते । कृषि, वन तथा पर्यावरणमन्त्री गीता चौधरीसँग नेपालका लागि भारतका राजदूत सुधाकर दलेलाले शिष्टाचार भेट गर्नुभएको छ । सो भेटमा कृषि, वन, पर्यावरण तथा जलवायु परिवर्...",
-      "published": "2026-12-17T21:57:11+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/396929/conversions/Meeting-original.jpg",
+      "title": "पोखरामा अन्तरकलेज तथा क्याम्पसस्तरीय क्रिकेट प्रतियोगिता हुने",
+      "link": "https://baahrakhari.com/detail/510451",
+      "description": "",
+      "published": "2026-12-17T22:38:57+05:45",
+      "source": "Baahrakhari",
+      "category": "sports",
+      "image": "",
       "related_sources": [
-        "Gorkhapatra Online"
+        "Baahrakhari"
       ],
-      "id": "48a3f20724f41f1a",
+      "id": "2e4d6dabcba79862",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.5,
-      "story_size": 1,
-      "image_local": "images/news_8646a3877d8e30d1771b.jpg"
+      "score": 93.6,
+      "story_size": 1
     },
     {
       "title": "सिरियामा इजरायली आक्रमण : ४ नेपाली सैनिकको मृत्यु, नेपालले माग्यो कारबाही",
@@ -294,28 +520,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.2,
+      "score": 93.5,
       "story_size": 1,
       "image_local": "images/news_7884683a299b9524e26c.jpg"
-    },
-    {
-      "title": "विज्ञापन उद्योगलाई सिर्जनशील, जिम्मेवार र प्रतिस्पर्धी बनाउन सरकार प्रतिबद्धः सञ्चारमन्त्री डा. तिमिल्सिना",
-      "link": "https://gorkhapatraonline.com/news/233053",
-      "description": "काठमाडौँ, पुस २ गते । सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिनाले विज्ञापन क्षेत्रलाई वस्तु तथा सेवाको प्रचारप्रसारमा मात्र सीमित नराखी आर्थिक विकास, ‘ब्राण्ड’ निर्माण, राष्ट्...",
-      "published": "2026-12-17T21:46:46+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/396930/conversions/1I0A0029-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "c4df27052b2522fc",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 109.8,
-      "story_size": 1,
-      "image_local": "images/news_895118987dff7169943a.jpg"
     },
     {
       "title": "यात्रुमाथि अभद्र व्यवहार गर्ने ३९ जना पक्राउ",
@@ -332,7 +539,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.5,
+      "score": 92.8,
       "story_size": 1
     },
     {
@@ -350,7 +557,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.5,
+      "score": 92.8,
       "story_size": 1,
       "image_local": "images/news_d87e072eefe06e160695.jpg"
     },
@@ -369,7 +576,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.5,
+      "score": 92.8,
       "story_size": 1,
       "image_local": "images/news_658e0066d28ced62dbfe.jpg"
     },
@@ -388,7 +595,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.4,
+      "score": 92.7,
       "story_size": 1,
       "image_local": "images/news_6087346fc587a0f2018a.jpg"
     },
@@ -407,7 +614,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.4,
+      "score": 92.7,
       "story_size": 1,
       "image_local": "images/news_1e8a2c03fb0be2d628c6.jpg"
     },
@@ -426,28 +633,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.4,
+      "score": 92.7,
       "story_size": 1,
       "image_local": "images/news_c931457e1103f31685aa.jpg"
-    },
-    {
-      "title": "मञ्जली शाक्य बज्राचार्यद्वारा ललितपुरको कला, संस्कृति र सम्पदा संरक्षणको प्रशंसा [भिडियो]",
-      "link": "https://nepalsamaya.com/detail/148598",
-      "description": "",
-      "published": "2026-12-17T21:39:43+05:45",
-      "source": "Nepal Samaya",
-      "category": "nepal",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-3_adb77545-1797522599.jpg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "3c24e5add0befa4a",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 109.3,
-      "story_size": 1,
-      "image_local": "images/news_7c549fd51fff333692b0.jpg"
     },
     {
       "title": "नेपालदेखि दक्षिण अफ्रिकासम्म, जब ट्राइब दाजुभाईले एकैदिन अर्धशतक बनाए",
@@ -464,8 +652,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.2,
+      "score": 92.6,
       "story_size": 1
+    },
+    {
+      "title": "मञ्जली शाक्य बज्राचार्यद्वारा ललितपुरको कला, संस्कृति र सम्पदा संरक्षणको प्रशंसा [भिडियो]",
+      "link": "https://nepalsamaya.com/detail/148598",
+      "description": "",
+      "published": "2026-12-17T21:39:43+05:45",
+      "source": "Nepal Samaya",
+      "category": "nepal",
+      "image": "https://nepalsamaya.com/uploads/posts/photo-3_adb77545-1797522599.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "3c24e5add0befa4a",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 92.6,
+      "story_size": 1,
+      "image_local": "images/news_7c549fd51fff333692b0.jpg"
     },
     {
       "title": "जङ्गली हात्तीको त्रासले झापाका बासिन्दा रातभर जाग्राम",
@@ -482,7 +689,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.0,
+      "score": 92.4,
       "story_size": 1
     },
     {
@@ -500,7 +707,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.0,
+      "score": 92.3,
       "story_size": 1,
       "image_local": "images/news_a734b2c528412ec0bb7c.webp"
     },
@@ -519,7 +726,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.9,
+      "score": 92.2,
       "story_size": 1,
       "image_local": "images/news_e86ce515ab4a61875880.webp"
     },
@@ -538,7 +745,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.7,
+      "score": 92.0,
       "story_size": 1,
       "image_local": "images/news_d11e795f5e178c41e789.jpg"
     },
@@ -557,7 +764,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.3,
+      "score": 91.6,
       "story_size": 1,
       "image_local": "images/news_18ae60076be3423d1cf7.webp"
     },
@@ -576,7 +783,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.0,
+      "score": 91.3,
       "story_size": 1,
       "image_local": "images/news_59d900ff1cfa00c44eff.webp"
     },
@@ -595,7 +802,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.9,
+      "score": 91.2,
       "story_size": 1
     },
     {
@@ -613,7 +820,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.7,
+      "score": 91.0,
       "story_size": 1
     },
     {
@@ -631,7 +838,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.7,
+      "score": 91.0,
       "story_size": 1
     },
     {
@@ -649,7 +856,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.7,
+      "score": 91.0,
       "story_size": 1
     },
     {
@@ -667,7 +874,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.5,
+      "score": 90.8,
       "story_size": 1
     },
     {
@@ -685,7 +892,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.5,
+      "score": 90.8,
       "story_size": 1
     },
     {
@@ -703,7 +910,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.5,
+      "score": 90.8,
       "story_size": 1
     },
     {
@@ -721,7 +928,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.5,
+      "score": 90.8,
       "story_size": 1,
       "image_local": "images/news_f5eac980a0cdeeaa8daa.jpg"
     },
@@ -740,7 +947,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.4,
+      "score": 90.7,
       "story_size": 1
     },
     {
@@ -758,13 +965,13 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.4,
+      "score": 90.7,
       "story_size": 1
     },
     {
       "title": "पीएम कप महिला क्रिकेटमा एपीएफको एकछत्र राज, आठौंपटक च्याम्पियन",
       "link": "https://www.onlinekhabar.com/2026/12/2079456/apfs-undisputed-dominance-in-pm-cup-womens-cricket-champions-for-the-eighth-time",
-      "description": "विभागीय डर्बीमा आर्मीलाई हराउँदै दशाैं राष्ट्रिय खेलकुदको फाइनलको हारको बदला समेत लिन सफल भयो । दशाैंमा आर्मीसँग फाइनलमा हार्दा एपीएफले स्वर्ण पदक गुमाएको थियो ।",
+      "description": "एपीएफले विभागीय डर्बीमा आर्मीलाई हराउँदै दशाैं राष्ट्रिय खेलकुदको फाइनलको हारको बदला समेत लिन सफल भयो । दशाैंमा आर्मीसँग फाइनलमा हार्दा एपीएफले स्वर्ण पदक गुमाएको थियो ।",
       "published": "2026-12-17T16:10:31+00:00",
       "source": "OnlineKhabar",
       "category": "sports",
@@ -776,7 +983,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.4,
+      "score": 90.7,
       "story_size": 1
     },
     {
@@ -794,7 +1001,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.4,
+      "score": 90.7,
       "story_size": 1
     },
     {
@@ -812,7 +1019,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.4,
+      "score": 90.7,
       "story_size": 1,
       "image_local": "images/news_bca347e184447233128d.jpg"
     },
@@ -831,7 +1038,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.3,
+      "score": 90.6,
       "story_size": 1
     },
     {
@@ -849,7 +1056,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.2,
+      "score": 90.5,
       "story_size": 1
     },
     {
@@ -867,7 +1074,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.2,
+      "score": 90.5,
       "story_size": 1
     },
     {
@@ -885,7 +1092,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.0,
+      "score": 90.4,
       "story_size": 1
     },
     {
@@ -903,7 +1110,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.0,
+      "score": 90.3,
       "story_size": 1,
       "image_local": "images/news_07af9723aeb9e8233161.webp"
     },
@@ -922,25 +1129,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.9,
-      "story_size": 1
-    },
-    {
-      "title": "थन्डरबोल्ट्स कप २०२६ प्रारम्भ, विजेतालाई ५ लाख पुरस्कार",
-      "link": "https://baahrakhari.com/detail/510447",
-      "description": "",
-      "published": "2026-12-17T21:46:52+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "ea2712dab3ef3383",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 106.8,
+      "score": 90.2,
       "story_size": 1
     },
     {
@@ -958,7 +1147,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.8,
+      "score": 90.1,
       "story_size": 1
     },
     {
@@ -976,7 +1165,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.7,
+      "score": 90.0,
       "story_size": 1,
       "image_local": "images/news_bf975a286b8e445d7f29.jpeg"
     },
@@ -995,7 +1184,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.6,
+      "score": 89.9,
       "story_size": 1
     },
     {
@@ -1013,25 +1202,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.2,
-      "story_size": 1
-    },
-    {
-      "title": "सिरियामा इजरायली आक्रमणको यूएईद्वारा निन्दा, नेपालप्रति समवेदना",
-      "link": "https://baahrakhari.com/detail/510446",
-      "description": "",
-      "published": "2026-12-17T21:28:06+05:45",
-      "source": "Baahrakhari",
-      "category": "world",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "0ac2b70c0973453b",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 105.5,
+      "score": 89.5,
       "story_size": 1
     },
     {
@@ -1049,7 +1220,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.1,
+      "score": 88.4,
       "story_size": 1,
       "image_local": "images/news_d4f277d4ac74e1f7470e.webp"
     },
@@ -1068,7 +1239,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.7,
+      "score": 88.0,
       "story_size": 1,
       "image_local": "images/news_8d76eddc5543055b9e9f.webp"
     },
@@ -1087,7 +1258,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.5,
+      "score": 87.9,
       "story_size": 1,
       "image_local": "images/news_b7b46cdf8ec2a9ea7d7a.webp"
     },
@@ -1106,7 +1277,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.5,
+      "score": 87.8,
       "story_size": 1,
       "image_local": "images/news_35a4e8350bdfab4d9096.webp"
     },
@@ -1125,7 +1296,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.1,
+      "score": 87.4,
       "story_size": 1,
       "image_local": "images/news_7605e5553d0e4bd62169.webp"
     },
@@ -1144,7 +1315,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.9,
+      "score": 87.2,
       "story_size": 1
     },
     {
@@ -1162,7 +1333,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.8,
+      "score": 87.1,
       "story_size": 1
     },
     {
@@ -1180,7 +1351,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.6,
+      "score": 86.9,
       "story_size": 1
     },
     {
@@ -1198,7 +1369,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.5,
+      "score": 86.9,
       "story_size": 1,
       "image_local": "images/news_b4299259acbb13a97f29.webp"
     },
@@ -1217,27 +1388,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.4,
+      "score": 86.7,
       "story_size": 1
-    },
-    {
-      "title": "पोषण कार्यक्रमलाई प्रभावकारी बनाउनुपर्नेमा जोड",
-      "link": "https://gorkhapatraonline.com/news/233052",
-      "description": "धर्बेन्द्र झाजनकपुरधाम, पुष २ गते । पर्याप्त पोषण नपाँउदा आमा र शिशुको ज्यान नै जोखिममा पर्ने गरेको अवस्थालाई सुधार गर्नका लागि नेपाल सरकारले मधेस प्रदेशमा अघि बढाएको मातृ बहुसूक्ष...",
-      "published": "2026-12-17T20:11:23+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/396923/conversions/sms-karaykaram-ma-sahbhagiharu-(1)-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "87ad2134e283e24f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 103.4,
-      "story_size": 1,
-      "image_local": "images/news_c9fe2e8ade209c22fddd.jpg"
     },
     {
       "title": "विद्यालयको चेक चोरी गरी ठगी गर्ने शिक्षक कारागार चलान",
@@ -1254,7 +1406,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.2,
+      "score": 86.5,
       "story_size": 1,
       "image_local": "images/news_848ffdcc9eac9e40ceb3.webp"
     },
@@ -1273,7 +1425,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.1,
+      "score": 86.4,
       "story_size": 1
     },
     {
@@ -1291,7 +1443,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.9,
+      "score": 86.2,
       "story_size": 1,
       "image_local": "images/news_b3be512d2e0e55d06739.webp"
     },
@@ -1310,7 +1462,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.8,
+      "score": 86.1,
       "story_size": 1
     },
     {
@@ -1328,7 +1480,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.7,
+      "score": 86.0,
       "story_size": 1,
       "image_local": "images/news_6449e0ea60d424f027f2.webp"
     },
@@ -1347,28 +1499,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.4,
+      "score": 85.7,
       "story_size": 1,
       "image_local": "images/news_4379e7b5b8d70fbf41ab.webp"
-    },
-    {
-      "title": "बाढी प्रभावित चार जिल्लामा सङ्क्रामक रोगविरुद्ध विशेष खोप अभियान",
-      "link": "https://gorkhapatraonline.com/news/233051",
-      "description": "सरोज ढुङ्गेल काठमाडौँ, पुस २ गते । सरकारले चार जिल्लामा दादुरा–रुबेला र हैजाविरुद्धको विशेष खोप अभियान सञ्चालन गरेको छ ।बाढीपछि सङ्क्रामक रोग फैलिन सक्ने जोखिमलाई ध्यानमा राख्दै सर...",
-      "published": "2026-12-17T19:51:48+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "society",
-      "image": "https://gorkhapatraonline.com/storage/media/396922/conversions/vaccine--original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "6f96503ef04a7ec7",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 102.1,
-      "story_size": 1,
-      "image_local": "images/news_214026ab83e2a159e313.jpg"
     },
     {
       "title": "विमानस्थलको बर्गर हाउसमा खानेकुराभित्र साङ्लो, ५० हजार जरिबाना",
@@ -1385,7 +1518,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.0,
+      "score": 85.3,
       "story_size": 1
     },
     {
@@ -1403,46 +1536,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.8,
+      "score": 85.1,
       "story_size": 1
-    },
-    {
-      "title": "ललितपुुर महानगरमा वडाबाटै जग्गासम्बन्धी सेवा",
-      "link": "https://gorkhapatraonline.com/news/233050",
-      "description": "नगेन्द्र सापकोटा ललितपुुर, पुस २ गते । ललितपुर महानगरपालिकाले जग्गा नापजाँच, जाँचपास तथा नामसारीलगायत भू–प्रशासनसम्बन्धी सेवा वडा कार्यालयबाटै प्रदान गरिने भएको छ । ललितपुुर महानगर...",
-      "published": "2026-12-17T19:46:24+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/396921/conversions/lalitpur-wada-sewa-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "ee2e7cdb2c25109e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 101.8,
-      "story_size": 1,
-      "image_local": "images/news_25b3e3db8780a38e64b8.jpg"
-    },
-    {
-      "title": "नेकपाद्वारा अधिवेशन कार्यतालिका सार्वजनिक, विधान मस्यौदा समिति गठन",
-      "link": "https://www.ratopati.com/story/612458/ncp-makes-convention-schedule-public-forms-statute-drafting-committee",
-      "description": "काठमाडौँ । नेपाली कम्युनिस्ट पार्टीले वडा तथा पालिका अधिवेशनको कार्यतालिका तय गर्दै स्थानीय तह निर्वाचनको तयारी र सरकारविरुद्ध सदन तथा सडक सङ्घर्ष गर्ने निर्णयसहित १२ बुँदे ‘अन्तरपार्टी निर्देशन–६’ जारी गरेको छ। पार्टीका केन्द्रीय संयोजक पुष्पकमल दाहाल",
-      "published": "2026-12-17T13:58:34+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/nekapa-metting_qgu5bvbbva_r09Nd0qhuy.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "572cf685998d9756",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 101.6,
-      "story_size": 1,
-      "image_local": "images/news_41a8ec447bf5f1893554.webp"
     },
     {
       "title": "कर्णाली डेभलपमेन्ट बैंक पुन: सञ्चालन गर्न ८ बैंकको १ अर्ब ७० करोड लगानी",
@@ -1459,7 +1554,25 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.5,
+      "score": 84.9,
+      "story_size": 1
+    },
+    {
+      "title": "नेकपाद्वारा अधिवेशन कार्यतालिका सार्वजनिक, विधान मस्यौदा समिति गठन",
+      "link": "https://www.ratopati.com/story/612458/ncp-makes-convention-schedule-public-forms-statute-drafting-committee",
+      "description": "काठमाडौँ । नेपाली कम्युनिस्ट पार्टीले वडा तथा पालिका अधिवेशनको कार्यतालिका तय गर्दै स्थानीय तह निर्वाचनको तयारी र सरकारविरुद्ध सदन तथा सडक सङ्घर्ष गर्ने निर्णयसहित १२ बुँदे ‘अन्तरपार्टी निर्देशन–६’ जारी गरेको छ। पार्टीका केन्द्रीय संयोजक पुष्पकमल दाहाल",
+      "published": "2026-12-17T13:58:34+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/nekapa-metting_qgu5bvbbva_r09Nd0qhuy.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "572cf685998d9756",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 84.9,
       "story_size": 1
     },
     {
@@ -1477,27 +1590,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.4,
+      "score": 84.7,
       "story_size": 1
-    },
-    {
-      "title": "दुई मोटरसाइकल ठोक्किँदा एकको मृत्यु, दुई घाइते",
-      "link": "https://gorkhapatraonline.com/news/233049",
-      "description": "जानु पाण्डेकपिलवस्तु, पुस २ गते । कपिलवस्तुको विजयनगर गाउँपालिका–३ पत्थरदेहिया स्थित सुरही पुलमा दुई मोटरसाइकल एक आपसमा ठोक्किँदा एकको मृत्यु दुई जना घाइते भएका छन् । बिहीबार दिउँस...",
-      "published": "2026-12-17T19:40:24+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/396924/conversions/accident-kapilvastu-(3)-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "984df64afa0ccf50",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 101.4,
-      "story_size": 1,
-      "image_local": "images/news_81dac5c9a088b0b065ac.jpg"
     },
     {
       "title": "अनलाइनबाट प्रत्यक्ष भेटघाटमा जोड्ने नयाँ एप ‘आइसब्रेकर’",
@@ -1514,7 +1608,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.3,
+      "score": 84.6,
       "story_size": 1
     },
     {
@@ -1532,7 +1626,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.2,
+      "score": 84.5,
       "story_size": 1
     },
     {
@@ -1550,29 +1644,11 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.1,
+      "score": 84.4,
       "story_size": 1
     },
     {
-      "title": "एनआरटीलाई हराउँदै सलहेस सेमिफाइनलमा",
-      "link": "https://gorkhapatraonline.com/news/233048",
-      "description": "हरिप्रसाद कोइराला मोरङ (मिक्लाजुुङ), पुुस २ गते । दोस्रो मधुमल्ला अन्तर्राष्ट्रिय आमन्त्रण गोल्डकप फुटबल प्रतियोगिताको तेस्रो दिनको खेलमा सलहेश फुटबल क्लब सिराहाले एनआरटी काठमाडौंल...",
-      "published": "2026-12-17T19:36:36+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/396919/conversions/awar-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "f0e77181cec398c8",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 101.1,
-      "story_size": 1
-    },
-    {
-      "title": "हाेटल ‘क्राउन प्लाजा काठमाडौं पुल्चोक’ सञ्चालनमा",
+      "title": "होटल ‘क्राउन प्लाजा काठमाडौं पुल्चोक’ सञ्चालनमा",
       "link": "https://www.onlinekhabar.com/2026/12/2079487/hotel-crowne-plaza-kathmandu-pulchowk-in-operation",
       "description": "ललितपुर झम्सिखेलमा अवस्थित यो होटलले क्राउन प्लाजाको विशिष्ट आतिथ्य सेवा अनुभव प्रदान गर्ने कम्पनीले जनाएको छ ।",
       "published": "2026-12-17T14:31:31+00:00",
@@ -1582,65 +1658,11 @@
       "related_sources": [
         "OnlineKhabar"
       ],
-      "id": "6b6d5081041ecd70",
+      "id": "8c16eb7588dafa8d",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.8,
-      "story_size": 1
-    },
-    {
-      "title": "उखुको न्यूनतम मूल्य : ढिलो आयो, गुलियो आएन",
-      "link": "https://www.ratopati.com/story/612454/minimum-sugarcane-price-it-came-late-but-it-was-not-sweet",
-      "description": "काठमाडौँ । सरकारले उखुको न्यूनतम समर्थन मूल्य तोक्नेबित्तिकै देशभरका उखु किसान रिसाएका छन् । हिजो पुस १ गते बसेको मन्त्रिपरिषद् बैठकले सामान्य जातको उखुको न्यूनतम समर्थन मूल्य प्रतिक्विन्टल ६ सय ५० रुपैयाँ र उन्नत (अर्ली) जातको मूल्य",
-      "published": "2026-12-17T13:45:00+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/ukhu-kisan_I2pxQisdSC.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "41b9c7c99787aa75",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 100.7,
-      "story_size": 1
-    },
-    {
-      "title": "सुनकोशी–मरिण आयोजनाको ठेक्का रद्द गरेकोप्रति किसान महासङ्घको आपत्ति, मधेसमा आन्दोलन घोषणा",
-      "link": "https://www.ratopati.com/story/612456/farmers-federation-objects-to-cancellation-of-sunkoshi-marin-project-contract-announces-protest-in-madhesh",
-      "description": "काठमाडौँ । सुनकोशी–मरिण डाइभर्सन बहुउद्देश्यीय आयोजनाको ठेक्का प्रक्रिया रद्द भएको विषयप्रति अखिल नेपाल किसान महासङ्घले गम्भीर ध्यानाकर्षण भएको जनाएको छ । महासङ्घका अध्यक्ष डा. प्रेम दङ्गालले बिहीबार जारी गरेको प्रेस विज्ञप्तिमा सरकारको ठेक्का तोड्ने निर्णय",
-      "published": "2026-12-17T13:41:39+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/sunkoshi-marin_bpx0nu5ira_wwZ6rnMMrt.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "5a76e19ef2cf2613",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 100.4,
-      "story_size": 1
-    },
-    {
-      "title": "सञ्चालनमा आयो डडेलधुरा अस्पतालको सिटी स्क्यान सेवा",
-      "link": "https://gorkhapatraonline.com/news/233047",
-      "description": "शेरबहादुर भण्डारी डडेलधुरा, पुस २ गते । सुदूरपश्चिमका सात पहाडी जिल्लाका बिरामीको प्रमुख उपचार केन्द्रका रुपमा रहेको डडेलधुरा अस्पतालको सिटी स्क्यान सेवा सञ्चालनमा आएको छ । विगत नौ...",
-      "published": "2026-12-17T19:26:06+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "society",
-      "image": "https://gorkhapatraonline.com/storage/media/396918/conversions/Dadeldhura-Hospital-(1)-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "7dd1417a513731c2",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 100.4,
+      "score": 84.1,
       "story_size": 1
     },
     {
@@ -1658,7 +1680,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.3,
+      "score": 83.6,
       "story_size": 1
     },
     {
@@ -1676,25 +1698,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.1,
-      "story_size": 1
-    },
-    {
-      "title": "बाढीप्रभावितको आवास निर्माणलाई तीव्रता दिन उच्चस्तरीय छलफल, जग्गा टुङ्गो लागेका ठाउँमा तत्काल काम थाल्ने तयारी",
-      "link": "https://www.ratopati.com/story/612455/high-level-discussions-to-accelerate-housing-construction-for-flood-affected-people-preparations-to-begin-work-immediately-in-areas-where-land-has-been-finalized",
-      "description": "काठमाडौँ। रसुवा भोटेकोसी बाढीबाट प्रभावित नागरिकको आवास निर्माण तथा पुनःस्थापनाको कामलाई तीव्रता दिन सरकारले जग्गा व्यवस्थापन, एकीकृत बस्ती विकास, पूर्वाधार निर्माण र आर्थिक पुनरुत्थानलाई प्राथमिकताका साथ अघि बढाएको छ। सार्वजनिक तथा सरकारी जग्गामा आवास निर्माणको प्रक्रिया",
-      "published": "2026-12-17T13:36:08+00:00",
-      "source": "Ratopati",
-      "category": "society",
-      "image": "https://npcdn.ratopati.com/media/news/rasuwa-badhi_27y4wVkjOC.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "e9c08425633c70f8",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 100.1,
+      "score": 83.4,
       "story_size": 1
     },
     {
@@ -1712,7 +1716,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.7,
+      "score": 83.0,
       "story_size": 1
     },
     {
@@ -1730,7 +1734,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.2,
+      "score": 82.5,
       "story_size": 1
     },
     {
@@ -1748,7 +1752,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.0,
+      "score": 82.3,
       "story_size": 1
     },
     {
@@ -1766,7 +1770,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.8,
+      "score": 82.1,
       "story_size": 1
     },
     {
@@ -1784,7 +1788,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.6,
+      "score": 81.9,
       "story_size": 1
     },
     {
@@ -1802,7 +1806,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.5,
+      "score": 81.8,
       "story_size": 1
     },
     {
@@ -1820,7 +1824,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.9,
+      "score": 81.2,
       "story_size": 1
     },
     {
@@ -1838,7 +1842,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.8,
+      "score": 81.1,
       "story_size": 1
     },
     {
@@ -1856,7 +1860,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.3,
+      "score": 80.6,
       "story_size": 1
     },
     {
@@ -1874,7 +1878,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.2,
+      "score": 80.5,
       "story_size": 1
     },
     {
@@ -1892,7 +1896,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.8,
+      "score": 80.1,
       "story_size": 1
     },
     {
@@ -1910,7 +1914,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.7,
+      "score": 80.0,
       "story_size": 1
     },
     {
@@ -1928,7 +1932,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.8,
+      "score": 79.1,
       "story_size": 1
     },
     {
@@ -1946,7 +1950,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.4,
+      "score": 78.7,
       "story_size": 1
     },
     {
@@ -1964,7 +1968,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.3,
+      "score": 78.6,
       "story_size": 1
     },
     {
@@ -1982,7 +1986,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.6,
+      "score": 77.9,
       "story_size": 1
     },
     {
@@ -2000,7 +2004,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.2,
+      "score": 77.5,
       "story_size": 1
     },
     {
@@ -2018,7 +2022,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.0,
+      "score": 77.3,
       "story_size": 1
     },
     {
@@ -2036,7 +2040,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.8,
+      "score": 77.1,
       "story_size": 1
     },
     {
@@ -2054,7 +2058,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.8,
+      "score": 77.1,
       "story_size": 1
     },
     {
@@ -2072,7 +2076,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.6,
+      "score": 76.9,
       "story_size": 1
     },
     {
@@ -2090,7 +2094,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.4,
+      "score": 76.7,
       "story_size": 1
     },
     {
@@ -2108,7 +2112,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.7,
+      "score": 76.0,
       "story_size": 1
     },
     {
@@ -2126,7 +2130,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.6,
+      "score": 75.9,
       "story_size": 1
     },
     {
@@ -2144,7 +2148,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.5,
+      "score": 75.8,
       "story_size": 1
     },
     {
@@ -2162,7 +2166,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.5,
+      "score": 75.8,
       "story_size": 1
     },
     {
@@ -2180,7 +2184,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.0,
+      "score": 75.3,
       "story_size": 1
     },
     {
@@ -2198,7 +2202,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.8,
+      "score": 75.1,
       "story_size": 1
     },
     {
@@ -2216,7 +2220,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.6,
+      "score": 74.9,
       "story_size": 1
     },
     {
@@ -2234,7 +2238,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.2,
+      "score": 74.5,
       "story_size": 1
     },
     {
@@ -2252,7 +2256,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.1,
+      "score": 74.4,
       "story_size": 1
     },
     {
@@ -2270,7 +2274,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.0,
+      "score": 74.3,
       "story_size": 1
     },
     {
@@ -2288,7 +2292,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.4,
+      "score": 73.7,
       "story_size": 1
     },
     {
@@ -2306,7 +2310,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.3,
+      "score": 73.6,
       "story_size": 1
     },
     {
@@ -2324,7 +2328,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.1,
+      "score": 73.4,
       "story_size": 1
     },
     {
@@ -2342,7 +2346,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.9,
+      "score": 73.2,
       "story_size": 1
     },
     {
@@ -2360,7 +2364,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.6,
+      "score": 73.0,
       "story_size": 1
     },
     {
@@ -2378,7 +2382,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.2,
+      "score": 72.5,
       "story_size": 1
     },
     {
@@ -2396,7 +2400,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.0,
+      "score": 72.3,
       "story_size": 1
     },
     {
@@ -2414,7 +2418,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.8,
+      "score": 72.1,
       "story_size": 1
     },
     {
@@ -2432,7 +2436,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.7,
+      "score": 72.0,
       "story_size": 1
     },
     {
@@ -2450,7 +2454,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.7,
+      "score": 72.0,
       "story_size": 1
     },
     {
@@ -2468,7 +2472,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.6,
+      "score": 71.9,
       "story_size": 1
     },
     {
@@ -2486,25 +2490,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.1,
-      "story_size": 1
-    },
-    {
-      "title": "मिलापत्रपछि कांग्रेस सहमहामन्त्री खतिवडा रिहा हुँदै",
-      "link": "https://www.onlinekhabar.com/2026/12/2079294/congress-joint-general-secretary-khatiwada-to-be-released-after-settlement",
-      "description": "नेपाली कांग्रेसका सहमहामन्त्री रामहरि खतिवडा रिहा आजै हुने भएका छन्।",
-      "published": "2026-12-17T11:13:16+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "8850fe58c6c058d1",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 87.6,
+      "score": 71.4,
       "story_size": 1
     },
     {
@@ -2522,7 +2508,25 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.6,
+      "score": 71.0,
+      "story_size": 1
+    },
+    {
+      "title": "मिलापत्रपछि कांग्रेस सहमहामन्त्री खतिवडा रिहा हुँदै",
+      "link": "https://www.onlinekhabar.com/2026/12/2079294/congress-joint-general-secretary-khatiwada-to-be-released-after-settlement",
+      "description": "नेपाली कांग्रेसका सहमहामन्त्री रामहरि खतिवडा रिहा आजै हुने भएका छन्।",
+      "published": "2026-12-17T11:13:16+00:00",
+      "source": "OnlineKhabar",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "8850fe58c6c058d1",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 70.9,
       "story_size": 1
     },
     {
@@ -2540,7 +2544,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.1,
+      "score": 70.4,
       "story_size": 1
     },
     {
@@ -2558,7 +2562,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 65.2,
+      "score": 48.5,
       "story_size": 1
     },
     {
@@ -2576,7 +2580,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 53.1,
+      "score": 36.4,
       "story_size": 1
     },
     {
