@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:00:36.500473+00:00",
+  "updated_at": "2026-12-18T00:38:46.437754+00:00",
   "sources": [
     "OnlineKhabar",
     "Setopati",
@@ -16,6 +16,208 @@
   ],
   "items": [
     {
+      "title": "राष्ट्रिय सभा सदस्य महन्थ ठाकुरको निधन",
+      "link": "https://www.ratopati.com/story/612488/national-assembly-member-mahant-thakur-passes-away",
+      "description": "काठमाडौँ। राष्ट्रिय सभा सदस्य एवं जनता समाजवादी पार्टी (जसपा) नेपालका संरक्षक महन्थ ठाकुरको निधन भएको छ । गएराति स्वास्थ्यमा अचानक समस्या देखिएपछि उपचारका क्रममा ललितपुरस्थित सुमेरु अस्पताल भर्ना गरिएकोमा उपचारकै क्रममा उनको निधन भएको पारिवारिक स्रोतले",
+      "published": "2026-12-18T00:32:28+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/mahanta-thakur-new-black-and-white_4vz4UJEkOV.webp",
+      "related_sources": [
+        "Ratopati",
+        "Thaha Khabar",
+        "OnlineKhabar"
+      ],
+      "id": "fb1eed7579ca063b",
+      "source_count": 3,
+      "verified": true,
+      "local": false,
+      "score": 146.6,
+      "story_size": 3,
+      "image_local": "images/news_2bea023041fc6e1e4c25.webp"
+    },
+    {
+      "title": "‘हेलो सरकार’ प्रति बढ्यो जनविश्वास",
+      "link": "https://gorkhapatraonline.com/news/233069",
+      "description": "काठमाडौँ, पुस ३ गते । प्रधानमन्त्री तथा मन्त्रीपरिषद् कार्यालय अन्तर्गतको ‘हेलो सरकार’ प्रति नागरिकको आकर्षण बढेपछि गुनासो दर्ता हुने र सम्बोधन हुने क्रम दुवैले नयाँ कीर्तिमान कायम...",
+      "published": "2026-12-18T05:54:39+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "politics",
+      "image": "https://gorkhapatraonline.com/storage/media/396948/conversions/hello-sarkar-af3c94d4-9c5b-4454-a93a-e73d9c88a3d1-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "19df40c0d1bf695c",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.1,
+      "story_size": 1,
+      "image_local": "images/news_d1373602315d003f8878.jpg"
+    },
+    {
+      "title": "सुरक्षा परिषद्‍मा नेपालको अडान- ‘शान्ति सैनिकमाथि आक्रमण गर्नेलाई न्यायको कठघरामा उभ्याऊ’",
+      "link": "https://khabarhub.com/2026/18/1059305/",
+      "description": "काठमाडाैँ &#8211; सिरियास्थित संयुक्त राष्ट्रसङ्घीय शान्ति मिसन (अनडफ) मा कार्यरत नेपाली शान्ति सैनिकमाथि भएको आक्रमणको निष्पक्ष र स्वतन्त्र अनुसन्धान गरी दोषीलाई कारबाही गर्न नेपालले सुरक्षा परिषद्सँग माग गरेको छ। न्युयोर्कस्थित राष्ट्रसङ्घका लागि नेपालका स्थायी प्रतिनिधि लोकबहादुर थापाले बिहीबार सुरक्षा परिषद् बैठकलाई सम्बोधन गर्दै इजरायल डिफेन्स फोर्स (आईडीएफ) बाट बुधबार भएको आक्रमणमा चार नेपाली सैनिकको मृत्यु [&#8230;]",
+      "published": "2026-12-18T00:29:39+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "5001b7bea589bd27",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.4,
+      "story_size": 1
+    },
+    {
+      "title": "वाग्मतीसहित तीनवटा प्रदेशमा हावाहुरीको सम्भावना",
+      "link": "https://baahrakhari.com/detail/510454",
+      "description": "",
+      "published": "2026-12-18T06:07:06+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "5d7ff00a912fcb51",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.9,
+      "story_size": 1
+    },
+    {
+      "title": "तपाईं खाना खाने समय मिलाउनु हुन्छ कि हुन्न? स्वास्थ्यमा पर्न सक्छ यस्तो असर",
+      "link": "https://www.setopati.com/social/405090",
+      "description": "हामी दिनहुँ खाना खान्छौँ, तर स्वस्थ रहन के खाने र कति खाने भन्नेमा मात्र ध्यान दिइरहेका त छैनौं? आखिर स्वस्थ रहन कुन समयमा के खाने र कुन बानी बदल्ने?",
+      "published": "2026-12-18T06:03:04+05:45",
+      "source": "Setopati",
+      "category": "society",
+      "image": "",
+      "related_sources": [
+        "Setopati"
+      ],
+      "id": "46cc8212428e5151",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.6,
+      "story_size": 1
+    },
+    {
+      "title": "आजका लागि कुन विदेशी मुद्राको विनिमय दर कति ?",
+      "link": "https://khabarhub.com/2026/18/1059303/",
+      "description": "काठमाडौँ – नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ३८ पैसा र बिक्रीदर १४७ रुपैयाँ ९८ पैसा निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५७ रुपैयाँ ७० पैसा र बिक्रीदर १५८ रुपैयाँ ३४ पैसा, युके पाउन्ड स्ट्रलिङ एकको खरिददर १८८ [&#8230;]",
+      "published": "2026-12-18T00:15:34+00:00",
+      "source": "Khabarhub",
+      "category": "business",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "b16444e2341c7be4",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.5,
+      "story_size": 1
+    },
+    {
+      "title": "नामिबियाविरुद्ध नेपाल : को पहिले क्वालिफायर्स पुग्ने ?",
+      "link": "https://baahrakhari.com/detail/510431",
+      "description": "",
+      "published": "2026-12-18T05:53:56+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "4d756ab6b12a4d4b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.0,
+      "story_size": 1
+    },
+    {
+      "title": "अमेरिकी डलरको मूल्य कति छ ?",
+      "link": "https://baahrakhari.com/detail/510453",
+      "description": "युरोपियन युरो एकको खरिददर १५७ रुपैयाँ ७० पैसा र बिक्रीदर १५८ रुपैयाँ ३४ पैसा, यूके पाउन्ड स्ट्रलिङ एकको खरिददर १८८ रुपैयाँ ३३ पैसा र बिक्रीदर १८९ रुपैयाँ १० पैसा, स्विस फ्रयांक एकको खरिददर १६९ रुपैयाँ ४९ पैसा र बिक्रीदर १७० रुपैयाँ १८ पैसा कायम गरिएको छ ।",
+      "published": "2026-12-18T05:51:20+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "581b0c6e499da683",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.8,
+      "story_size": 1
+    },
+    {
+      "title": "शुक्रबार, सन्तोषी माता र वैभवलक्ष्मीको पूजा",
+      "link": "https://khabarhub.com/2026/18/1059301/",
+      "description": "काठमाडौँ – २०८३ साल पुस ३ गते शुक्रबार सन् २०२६ डिसेम्बर १८ तारिख। मङ्सिर शुक्ल पक्षको नवमी तिथि। अन्तर्राष्ट्रिय आप्रवासी दिवस । हिन्दू धर्मावलम्बीले आज शुक्रका साथै सन्तोषी माता र वैभवलक्ष्मीको पूजाआराधना गर्दछन्। साथै यस दिनमा लक्ष्मी माताका अवतार अन्नपूर्णेश्वरी माता र दुर्गा भवानीको पनि पूजा गरिन्छ। धर्मशास्त्रमा उल्लेख भएअनुसार माता लक्ष्मीको व्रत बसी विधिवत [&#8230;]",
+      "published": "2026-12-17T23:55:00+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "3b1525996853abaf",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.1,
+      "story_size": 1
+    },
+    {
+      "title": "आज २०८३ साल पुस ३ गते शुक्रबारको राशिफल",
+      "link": "https://khabarhub.com/2026/18/1059299/",
+      "description": "काठमाडौँ – २०८३ साल पुस ३ गते शुक्रबार सन् २०२६ डिसेम्बर १८ तारिख। मङ्सिर शुक्ल पक्षको नवमी तिथि। अन्तर्राष्ट्रिय आप्रवासी दिवस । नक्षत्र अनुसार १२ वटा राशि हुन्छन्। चन्द्रमा अनुसार राशि र नक्षत्रका पद अनुसार नाम राखिन्छ। त्यही आधारमा व्यक्तिको दैनिकीको विषयमा भविष्यवाणी हुन्छ। खबरहबका लागि ज्योतिष पण्डित सूर्यनाथ लुइटेलले तयार पार्नुभएको आजको फलादेशः मेष [&#8230;]",
+      "published": "2026-12-17T23:34:00+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "2c7d39fb9709d973",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 105.7,
+      "story_size": 1
+    },
+    {
+      "title": "डलर, पाउन्ड र स्विस फ्र्यांकको भाउ बढ्यो, युरोको घट्यो",
+      "link": "https://www.onlinekhabar.com/2026/12/2079529/dollar-pound-and-swiss-franc-rise-euro-falls",
+      "description": "३ पुस, काठमाडौं । नेपाल राष्ट्र बैंकका अनुसार आज अमेरिकी, अष्ट्रेलियन, क्यानेडियन र सिंगापुर डलरको भाउ बढेको छ । पाउन्ड स्टर्लिङ र स्विस फ्र्यांकको भाउ पनि बढ्दा युरोपियन युरोको भाउ भने घटेको छ । आज अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ३८ पैसा र बिक्रीदर १४७ रुपैयाँ ९८ पैसा छ । हिजो अमेरिकी डलर एकको [&#8230;]",
+      "published": "2026-12-17T23:20:55+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "1e012968116aec4e",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 104.8,
+      "story_size": 1
+    },
+    {
       "title": "विचौलियामा सक्रिय रहेको आरोपमा पाँच जना पक्राउ",
       "link": "https://gorkhapatraonline.com/news/233063",
       "description": "सरिता दाहाल हेटौंडा, पुस २ गते । जग्गा कारोवारलगायतको विषयमा मालपोत कार्यालय परिसरमै बसेर विचौलिया गरेको आरोपमा जिल्ला प्रहरी कार्यालय मकवानपुरले ५ जनालाई नियन्त्रणमा लिएको छ ।मालप...",
@@ -30,28 +232,9 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 117.3,
+      "score": 102.7,
       "story_size": 1,
       "image_local": "images/news_634ca86810edffb83cfe.jpg"
-    },
-    {
-      "title": "डुबेर एक पुरुषको मृत्यु",
-      "link": "https://baahrakhari.com/detail/510449",
-      "description": "",
-      "published": "2026-12-17T22:16:19+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari",
-        "Ratopati"
-      ],
-      "id": "9881bea741780c8b",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 116.1,
-      "story_size": 2
     },
     {
       "title": "मालपोतबाट पक्राउ गरिएका ३ जना छुटे",
@@ -68,7 +251,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 113.3,
+      "score": 98.8,
       "story_size": 1,
       "image_local": "images/news_552fe72304e1edf87b46.jpg"
     },
@@ -87,7 +270,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 111.5,
+      "score": 97.0,
       "story_size": 1,
       "image_local": "images/news_d723e6d2ce03614fd811.jpg"
     },
@@ -106,7 +289,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 103.9,
+      "score": 89.4,
       "story_size": 1,
       "image_local": "images/news_7193babaa33fdeee40dc.jpg"
     },
@@ -125,7 +308,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.9,
+      "score": 87.4,
       "story_size": 1,
       "image_local": "images/news_b7758647fe0defb393e4.webp"
     },
@@ -144,7 +327,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 101.8,
+      "score": 87.2,
       "story_size": 1
     },
     {
@@ -162,7 +345,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.7,
+      "score": 86.1,
       "story_size": 1,
       "image_local": "images/news_49f3187f30abe681b276.jpg"
     },
@@ -181,7 +364,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.4,
+      "score": 85.9,
       "story_size": 1,
       "image_local": "images/news_4f896b816c10821c693d.jpg"
     },
@@ -200,7 +383,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.1,
+      "score": 85.5,
       "story_size": 1,
       "image_local": "images/news_7f81bd008e88e595f5f0.jpg"
     },
@@ -219,7 +402,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.7,
+      "score": 85.1,
       "story_size": 1,
       "image_local": "images/news_abc627b619c2975640de.png"
     },
@@ -238,7 +421,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.7,
+      "score": 85.1,
       "story_size": 1,
       "image_local": "images/news_11f70e73e9dc6c4f75e4.jpg"
     },
@@ -257,27 +440,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.0,
+      "score": 84.4,
       "story_size": 1,
       "image_local": "images/news_aa6eaae05939e068959b.jpg"
-    },
-    {
-      "title": "कर्मचारी सरुवाले बेरुजु फर्छ्यौट प्रभावित भयो : मुख्यमन्त्री थापा",
-      "link": "https://khabarhub.com/2026/17/1059279/",
-      "description": "हेटौँडा-&#160;बागमती प्रदेशका मुख्यमन्त्री किरण थापामगरले कर्मचारी सरुवासँगै विगतका कामप्रतिको जिम्मेवारी र निरन्तरता कमजोर हुँदा सरकारी निकायको बेरुजु फर्छ्योट प्रभावित भएको बताएका छन् । महालेखापरीक्षकको कार्यालयले बिहीबार हेटौँडामा आयोजना गरेको वित्तीय सुशासन तथा लेखापरीक्षणसम्बन्धी अन्तरक्रियामा उनले कर्मचारी प्रशासनले विगतका कामको अपनत्व लिएर बेरुजु न्यूनीकरणमा भूमिका खेल्नुपर्ने बताए । राजनीतिक नेतृत्व परिवर्तन भइरहे पनि स्थायी सरकारका रूपमा [&#8230;]",
-      "published": "2026-12-17T13:44:43+00:00",
-      "source": "Khabarhub",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "578404d23ddc18e6",
-      "source_count": 1,
-      "verified": false,
-      "local": true,
-      "score": 99.0,
-      "story_size": 1
     },
     {
       "title": "कांग्रेस सल्यानको सभापतिमा सुरेश अधिकारी",
@@ -294,7 +459,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.6,
+      "score": 84.0,
       "story_size": 1,
       "image_local": "images/news_8cd81c114ccf73bb3685.jpg"
     },
@@ -313,7 +478,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.2,
+      "score": 83.7,
       "story_size": 1,
       "image_local": "images/news_885c6a2d5e4123597a94.jpg"
     },
@@ -332,28 +497,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.0,
+      "score": 83.4,
       "story_size": 1,
       "image_local": "images/news_786cc1f339bf0a413b0b.jpg"
-    },
-    {
-      "title": "बाढीप्रभावितको आवास निर्माणलाई तीव्रता दिन उच्चस्तरीय छलफल",
-      "link": "https://gorkhapatraonline.com/news/233057",
-      "description": "काठमाडौँ, पुस २ गते । रसुवा भोटेकोसी बाढीबाट प्रभावित नागरिकको आवास निर्माण तथा पुनःस्थापनाको कामलाई तीव्रता दिन सरकारले जग्गा व्यवस्थापन, एकीकृत बस्ती विकास, पूर्वाधार निर्माण र...",
-      "published": "2026-12-17T22:35:42+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "society",
-      "image": "https://gorkhapatraonline.com/storage/media/396935/conversions/RSS_KTM_1I0A9887-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "e60a001d46da37aa",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 96.4,
-      "story_size": 1,
-      "image_local": "images/news_0e027edde944b69d55ee.jpg"
     },
     {
       "title": "नेपाल–भारत द्विपक्षीय परामर्श समूहको बैठक काठमाडौँमा सुरु",
@@ -370,7 +516,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.3,
+      "score": 81.7,
       "story_size": 1,
       "image_local": "images/news_abd8c65f83ccbd857fc0.jpg"
     },
@@ -389,7 +535,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.5,
+      "score": 81.0,
       "story_size": 1,
       "image_local": "images/news_80814a2e784a92032c0d.jpg"
     },
@@ -408,7 +554,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.2,
+      "score": 80.6,
       "story_size": 1
     },
     {
@@ -426,7 +572,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.8,
+      "score": 80.3,
       "story_size": 1,
       "image_local": "images/news_8053527f73be32abd39d.webp"
     },
@@ -445,7 +591,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.1,
+      "score": 79.5,
       "story_size": 1,
       "image_local": "images/news_c96f32da29c1eb082a9f.jpg"
     },
@@ -464,7 +610,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.0,
+      "score": 79.4,
       "story_size": 1,
       "image_local": "images/news_50d641fd7c5f6e0d573a.webp"
     },
@@ -483,7 +629,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.9,
+      "score": 79.3,
       "story_size": 1,
       "image_local": "images/news_0f9bdba08dc3d42c3fe2.webp"
     },
@@ -502,7 +648,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.6,
+      "score": 79.0,
       "story_size": 1
     },
     {
@@ -520,27 +666,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.5,
+      "score": 79.0,
       "story_size": 1,
       "image_local": "images/news_7884683a299b9524e26c.jpg"
-    },
-    {
-      "title": "यात्रुमाथि अभद्र व्यवहार गर्ने ३९ जना पक्राउ",
-      "link": "https://baahrakhari.com/detail/510450",
-      "description": "",
-      "published": "2026-12-17T22:27:54+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "c4d51f7337e66180",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 92.8,
-      "story_size": 1
     },
     {
       "title": "राष्ट्रिय स्वाधीनता र जनअधिकार रक्षाका लागि वामपन्थी तथा देशभक्त शक्तिबीच मोर्चाबन्दी आवश्यक: विप्लव [भिडियो]",
@@ -557,7 +685,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.8,
+      "score": 78.2,
       "story_size": 1,
       "image_local": "images/news_d87e072eefe06e160695.jpg"
     },
@@ -576,7 +704,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.8,
+      "score": 78.2,
       "story_size": 1,
       "image_local": "images/news_658e0066d28ced62dbfe.jpg"
     },
@@ -595,7 +723,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.7,
+      "score": 78.2,
       "story_size": 1,
       "image_local": "images/news_6087346fc587a0f2018a.jpg"
     },
@@ -614,7 +742,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.7,
+      "score": 78.2,
       "story_size": 1,
       "image_local": "images/news_1e8a2c03fb0be2d628c6.jpg"
     },
@@ -633,27 +761,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.7,
+      "score": 78.1,
       "story_size": 1,
       "image_local": "images/news_c931457e1103f31685aa.jpg"
-    },
-    {
-      "title": "नेपालदेखि दक्षिण अफ्रिकासम्म, जब ट्राइब दाजुभाईले एकैदिन अर्धशतक बनाए",
-      "link": "https://www.onlinekhabar.com/2026/12/2079537/from-nepal-to-south-africa-when-the-tribe-brothers-scored-half-centuries-on-the-same-day",
-      "description": "२ पुस, काठमाडौं । क्रिकेटमा संयोग पनि कति रोचक हुन्छन् ! एउटै परिवारका दुई दाजुभाइले फरक देशमा, फरक प्रतियोगितामा र फरक टोलीबाट खेल्दै एकै दिन अर्धशतक बनाएका छन्। इंग्ल्यान्डबाट टेस्ट डेब्यू गरेका असा ट्राइब र नेपालमा जारी आईसीसी पुरुष क्रिकेट विश्वकप क्वालिफायर प्लेअफमा जर्सीबाट खेलिरहेका उनका दाजु जाक ट्राइबले बिहीबार अर्धशतक पूरा गरेका हुन्। २२ [&#8230;]",
-      "published": "2026-12-17T16:38:37+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "16c5f52192c3353c",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 92.6,
-      "story_size": 1
     },
     {
       "title": "मञ्जली शाक्य बज्राचार्यद्वारा ललितपुरको कला, संस्कृति र सम्पदा संरक्षणको प्रशंसा [भिडियो]",
@@ -670,9 +780,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.6,
+      "score": 78.1,
       "story_size": 1,
       "image_local": "images/news_7c549fd51fff333692b0.jpg"
+    },
+    {
+      "title": "नेपालदेखि दक्षिण अफ्रिकासम्म, जब ट्राइब दाजुभाईले एकैदिन अर्धशतक बनाए",
+      "link": "https://www.onlinekhabar.com/2026/12/2079537/from-nepal-to-south-africa-when-the-tribe-brothers-scored-half-centuries-on-the-same-day",
+      "description": "२ पुस, काठमाडौं । क्रिकेटमा संयोग पनि कति रोचक हुन्छन् ! एउटै परिवारका दुई दाजुभाइले फरक देशमा, फरक प्रतियोगितामा र फरक टोलीबाट खेल्दै एकै दिन अर्धशतक बनाएका छन्। इंग्ल्यान्डबाट टेस्ट डेब्यू गरेका असा ट्राइब र नेपालमा जारी आईसीसी पुरुष क्रिकेट विश्वकप क्वालिफायर प्लेअफमा जर्सीबाट खेलिरहेका उनका दाजु जाक ट्राइबले बिहीबार अर्धशतक पूरा गरेका हुन्। २२ [&#8230;]",
+      "published": "2026-12-17T16:38:37+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "16c5f52192c3353c",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 78.0,
+      "story_size": 1
     },
     {
       "title": "जङ्गली हात्तीको त्रासले झापाका बासिन्दा रातभर जाग्राम",
@@ -689,7 +817,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.4,
+      "score": 77.8,
       "story_size": 1
     },
     {
@@ -707,7 +835,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.3,
+      "score": 77.8,
       "story_size": 1,
       "image_local": "images/news_a734b2c528412ec0bb7c.webp"
     },
@@ -726,7 +854,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.2,
+      "score": 77.6,
       "story_size": 1,
       "image_local": "images/news_e86ce515ab4a61875880.webp"
     },
@@ -745,7 +873,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.0,
+      "score": 77.4,
       "story_size": 1,
       "image_local": "images/news_d11e795f5e178c41e789.jpg"
     },
@@ -764,9 +892,28 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.6,
+      "score": 77.1,
       "story_size": 1,
       "image_local": "images/news_18ae60076be3423d1cf7.webp"
+    },
+    {
+      "title": "डुबेर एक पुरुषको मृत्यु",
+      "link": "https://www.ratopati.com/story/612473/a-man-died-by-drowning",
+      "description": "लमजुङ। लमजुङको राइनास नगरपालिका–६ स्थित ढोप्सेखोलामा आज एक पुरुष मृत अवस्थामा फेला परेका छन्। जिल्ला प्रहरी कार्यालयका अनुसार मृत्यु हुनेमा सोही नगरपालिका–६ धमिलीकुवाका ५६ वर्षीय जगत चिलुवाल रहेका छन्। घरबाट ढोप्सेखोलामा नुहाउन गएको र छारे रोगका",
+      "published": "2026-12-17T15:36:05+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "8d144f961c92478f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 76.8,
+      "story_size": 1,
+      "image_local": "images/news_31088225b6e74eec8103.jpg"
     },
     {
       "title": "बुटवलमा शुक्रबारदेखि राष्ट्रिय औद्योगिक व्यापार मेला, सभामुख अर्यालले उद्घाटन गर्ने",
@@ -783,7 +930,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.3,
+      "score": 76.8,
       "story_size": 1,
       "image_local": "images/news_59d900ff1cfa00c44eff.webp"
     },
@@ -802,7 +949,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.2,
+      "score": 76.6,
       "story_size": 1
     },
     {
@@ -820,7 +967,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.0,
+      "score": 76.5,
       "story_size": 1
     },
     {
@@ -838,25 +985,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.0,
-      "story_size": 1
-    },
-    {
-      "title": "नेपाल-भारत द्विपक्षीय परामर्श समूहको सत्रौँ संस्करणको बैठक सुरु",
-      "link": "https://baahrakhari.com/detail/510448",
-      "description": "",
-      "published": "2026-12-17T21:59:41+05:45",
-      "source": "Baahrakhari",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "a23f27c7e8e3ebc4",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 91.0,
+      "score": 76.4,
       "story_size": 1
     },
     {
@@ -874,7 +1003,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.8,
+      "score": 76.2,
       "story_size": 1
     },
     {
@@ -892,7 +1021,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.8,
+      "score": 76.2,
       "story_size": 1
     },
     {
@@ -910,7 +1039,25 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.8,
+      "score": 76.2,
+      "story_size": 1
+    },
+    {
+      "title": "माग्दै हिँड्ने ३३ जनालाई प्रहरीले पठायो मानव सेवा आश्रम र धर्मशालामा",
+      "link": "https://khabarhub.com/2026/17/1059295/",
+      "description": "काठमाडौं – काठमाडौंका विभिन्न स्थानमा माग्दै हिँड्ने ३३ जनालाई मानव सेवा आश्रम र पशुपतिस्थित धर्मशालाको जिम्मा लगाइएको छ । काठमाडौंको पशुपति, लाजिम्पाट, केशरमहललगायत विभिन्न चोक, सडक पेटी तथा ट्राफिक बत्ति भएका सडक क्षेत्रबाट यात्रा गर्ने व्यक्तिसँग जबरजस्ती पैसा माग्ने, झोला तान्ने र खुट्टा समाउनेजस्ता गतिविधिमा संलग्न उनीहरूलाई आज मानव सेवा आश्रम र धर्मशाला पठाइएको काठमाडौँ [&#8230;]",
+      "published": "2026-12-17T16:11:30+00:00",
+      "source": "Khabarhub",
+      "category": "society",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "ff4afcd4e77aa67c",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 76.2,
       "story_size": 1
     },
     {
@@ -928,27 +1075,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.8,
+      "score": 76.2,
       "story_size": 1,
       "image_local": "images/news_f5eac980a0cdeeaa8daa.jpg"
-    },
-    {
-      "title": "माग्दै हिँड्ने ३३ जनालाई प्रहरीले पठायो मानव सेवा आश्रम र धर्मशालामा",
-      "link": "https://khabarhub.com/2026/17/1059295/",
-      "description": "काठमाडौं – काठमाडौंका विभिन्न स्थानमा माग्दै हिँड्ने ३३ जनालाई मानव सेवा आश्रम र पशुपतिस्थित धर्मशालाको जिम्मा लगाइएको छ । काठमाडौंको पशुपति, लाजिम्पाट, केशरमहललगायत विभिन्न चोक, सडक पेटी तथा ट्राफिक बत्ति भएका सडक क्षेत्रबाट यात्रा गर्ने व्यक्तिसँग जबरजस्ती पैसा माग्ने, झोला तान्ने र खुट्टा समाउनेजस्ता गतिविधिमा संलग्न उनीहरूलाई आज मानव सेवा आश्रम र धर्मशाला पठाइएको काठमाडौँ [&#8230;]",
-      "published": "2026-12-17T16:11:30+00:00",
-      "source": "Khabarhub",
-      "category": "society",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "ff4afcd4e77aa67c",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 90.7,
-      "story_size": 1
     },
     {
       "title": "नामिबिया-नेपाल भिडन्त अब ‘भर्चुअल फाइनल’",
@@ -965,7 +1094,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.7,
+      "score": 76.1,
       "story_size": 1
     },
     {
@@ -983,7 +1112,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.7,
+      "score": 76.1,
       "story_size": 1
     },
     {
@@ -1001,7 +1130,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.7,
+      "score": 76.1,
       "story_size": 1
     },
     {
@@ -1019,7 +1148,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.7,
+      "score": 76.1,
       "story_size": 1,
       "image_local": "images/news_bca347e184447233128d.jpg"
     },
@@ -1038,7 +1167,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.6,
+      "score": 76.0,
       "story_size": 1
     },
     {
@@ -1056,7 +1185,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.5,
+      "score": 76.0,
       "story_size": 1
     },
     {
@@ -1074,7 +1203,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.5,
+      "score": 75.9,
       "story_size": 1
     },
     {
@@ -1092,7 +1221,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.4,
+      "score": 75.8,
       "story_size": 1
     },
     {
@@ -1110,7 +1239,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.3,
+      "score": 75.8,
       "story_size": 1,
       "image_local": "images/news_07af9723aeb9e8233161.webp"
     },
@@ -1129,7 +1258,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.2,
+      "score": 75.6,
       "story_size": 1
     },
     {
@@ -1147,27 +1276,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.1,
+      "score": 75.5,
       "story_size": 1
-    },
-    {
-      "title": "छारे रोगले ढलेर ढोप्सेखोलामा डुब्दा चिलुवालको मृत्यु",
-      "link": "https://www.thahakhabar.com/detail/313838",
-      "description": "",
-      "published": "2026-12-17T20:59:49+05:45",
-      "source": "Thaha Khabar",
-      "category": "nepal",
-      "image": "https://www.thahakhabar.com/uploads/posts/Death-Mrityu-1766798396.jpeg",
-      "related_sources": [
-        "Thaha Khabar"
-      ],
-      "id": "ab78ec7916d600bc",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 90.0,
-      "story_size": 1,
-      "image_local": "images/news_bf975a286b8e445d7f29.jpeg"
     },
     {
       "title": "पूँजीबजारमा नीतिगत व्यवस्थाका चाङ, बढेन मनोबल",
@@ -1184,7 +1294,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.9,
+      "score": 75.4,
       "story_size": 1
     },
     {
@@ -1202,7 +1312,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.5,
+      "score": 75.0,
       "story_size": 1
     },
     {
@@ -1220,7 +1330,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.4,
+      "score": 73.8,
       "story_size": 1,
       "image_local": "images/news_d4f277d4ac74e1f7470e.webp"
     },
@@ -1239,7 +1349,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.0,
+      "score": 73.4,
       "story_size": 1,
       "image_local": "images/news_8d76eddc5543055b9e9f.webp"
     },
@@ -1258,7 +1368,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.9,
+      "score": 73.3,
       "story_size": 1,
       "image_local": "images/news_b7b46cdf8ec2a9ea7d7a.webp"
     },
@@ -1277,7 +1387,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.8,
+      "score": 73.2,
       "story_size": 1,
       "image_local": "images/news_35a4e8350bdfab4d9096.webp"
     },
@@ -1296,7 +1406,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.4,
+      "score": 72.8,
       "story_size": 1,
       "image_local": "images/news_7605e5553d0e4bd62169.webp"
     },
@@ -1315,7 +1425,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.2,
+      "score": 72.6,
       "story_size": 1
     },
     {
@@ -1333,7 +1443,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.1,
+      "score": 72.5,
       "story_size": 1
     },
     {
@@ -1351,7 +1461,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.9,
+      "score": 72.3,
       "story_size": 1
     },
     {
@@ -1369,7 +1479,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.9,
+      "score": 72.3,
       "story_size": 1,
       "image_local": "images/news_b4299259acbb13a97f29.webp"
     },
@@ -1388,7 +1498,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.7,
+      "score": 72.2,
       "story_size": 1
     },
     {
@@ -1406,9 +1516,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.5,
-      "story_size": 1,
-      "image_local": "images/news_848ffdcc9eac9e40ceb3.webp"
+      "score": 71.9,
+      "story_size": 1
     },
     {
       "title": "लमजुङको ढोप्सेखोलामा डुबेर एक पुरुषको मृत्यु",
@@ -1425,7 +1534,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.4,
+      "score": 71.8,
       "story_size": 1
     },
     {
@@ -1443,9 +1552,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.2,
-      "story_size": 1,
-      "image_local": "images/news_b3be512d2e0e55d06739.webp"
+      "score": 71.6,
+      "story_size": 1
     },
     {
       "title": "विदेशी नागरिकता लिँदा पनि नेपाली नागरिकता कायम हुनुपर्ने रास्वपा सांसदको माग",
@@ -1462,7 +1570,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.1,
+      "score": 71.5,
       "story_size": 1
     },
     {
@@ -1480,9 +1588,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.0,
-      "story_size": 1,
-      "image_local": "images/news_6449e0ea60d424f027f2.webp"
+      "score": 71.4,
+      "story_size": 1
     },
     {
       "title": "नेकपाकाे राष्ट्रिय जागरण अभियानमा २९ नेता परिचालन, म्याद पुस मसान्तसम्म थप",
@@ -1499,9 +1606,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.7,
-      "story_size": 1,
-      "image_local": "images/news_4379e7b5b8d70fbf41ab.webp"
+      "score": 71.1,
+      "story_size": 1
     },
     {
       "title": "विमानस्थलको बर्गर हाउसमा खानेकुराभित्र साङ्लो, ५० हजार जरिबाना",
@@ -1518,7 +1624,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.3,
+      "score": 70.7,
       "story_size": 1
     },
     {
@@ -1536,7 +1642,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.1,
+      "score": 70.5,
       "story_size": 1
     },
     {
@@ -1554,7 +1660,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.9,
+      "score": 70.3,
       "story_size": 1
     },
     {
@@ -1572,7 +1678,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.9,
+      "score": 70.3,
       "story_size": 1
     },
     {
@@ -1590,7 +1696,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.7,
+      "score": 70.1,
       "story_size": 1
     },
     {
@@ -1608,25 +1714,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.6,
-      "story_size": 1
-    },
-    {
-      "title": "विमानस्थलको बर्गर हाउसको खानेकुरामा साङ्लो, ५० हजार जरिबाना",
-      "link": "https://www.ratopati.com/story/612457/cockroaches-in-food-at-airport-burger-house-fined-50000",
-      "description": "काठमाडौँ। काठमाडौँ महानगरपालिका वडा नं. ९ स्थित त्रिभुवन अन्तर्राष्ट्रिय विमानस्थलको पार्किङ क्षेत्रमा सञ्चालनमा रहेको ‘बर्गर हाउस एण्ड थकाली किचन’ को खानेकुरामा साङ्लो भेटिएको छ । खानेकुरामा साङ्लो भेटिएपछि महानगर प्रहरी बलले जरिबाना गरेको छ। खाद्य स्वच्छता तथा",
-      "published": "2026-12-17T13:53:17+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/sanglo_H5ScXloj7K.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "d9d8ba6a3a1efd01",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 84.5,
+      "score": 70.1,
       "story_size": 1
     },
     {
@@ -1644,7 +1732,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.4,
+      "score": 69.8,
       "story_size": 1
     },
     {
@@ -1662,7 +1750,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.1,
+      "score": 69.5,
       "story_size": 1
     },
     {
@@ -1680,7 +1768,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.6,
+      "score": 69.1,
       "story_size": 1
     },
     {
@@ -1698,7 +1786,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.4,
+      "score": 68.9,
       "story_size": 1
     },
     {
@@ -1716,25 +1804,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.0,
-      "story_size": 1
-    },
-    {
-      "title": "आजका समाचार : सिरियामा नेपाली शान्ति सैनिक मारिए, चार राजदूतले लिए शपथ, देउवा कांग्रेस अस्वीकृत र फिलिपिन्सकी उपराष्ट्रपति पदमुक्त",
-      "link": "https://khabarhub.com/2026/17/1059268/",
-      "description": "सिरिया घटनाबारे प्रधानमन्त्री र परराष्ट्रमन्त्रीलाई प्रधानसेनापति सिग्देलको ब्रिफिङसिरियास्थित संयुक्त राष्ट्रसंघीय शान्ति मिसन (यूएनडीओएफ)मा खटिएका नेपाली शान्ति सैनिकमाथि भएको आक्रमणका विषयमा नेपाली सेनाका प्रधानसेनापति अशोकराज सिग्देलले प्रधानमन्त्री बालेन्द्र शाह र परराष्ट्रमन्त्री शिशिर खनाललाई ब्रिफिङ गरेका छन् । सिंहदरबारस्थित प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालयमा जारी छलफलमा प्रधानसेनापति सिग्देलले घटनाको पछिल्लो अवस्था र वस्तुस्थितिबारे प्रधानमन्त्री र परराष्ट्रमन्त्रीलाई जानकारी गराएका [&#8230;]",
-      "published": "2026-12-17T14:08:18+00:00",
-      "source": "Khabarhub",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "5042fdca947d2335",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 82.5,
+      "score": 68.4,
       "story_size": 1
     },
     {
@@ -1752,25 +1822,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.3,
-      "story_size": 1
-    },
-    {
-      "title": "भूमिगत पानी व्यवस्थापनका लागि एकीकृत नीति आवश्यक",
-      "link": "https://khabarhub.com/2026/17/1059281/",
-      "description": "काठमाडौं- भूमिगत पानीको बढ्दो दोहन, सिँचाइमा मौसमी निर्भरता र जलवायु परिवर्तनका चुनौती सम्बोधन गर्न नेपालमा एकीकृत जल व्यवस्थापन नीति आवश्यक रहेको सरोकारवालाले बताएका छन् । वर्षभरि भरपर्दो सिँचाइ सुविधा उपलब्ध गराउन भूमिगत पानीको दिगो उपयोग, प्रभावकारी नियमन र सरकारी निकायबीच समन्वय गर्नुपर्ने उनीहरूको जोड छ । बिहीबार काठमाडौंमा आयोजित ‘नीतिदेखि अभ्याससम्म : खाद्य सुरक्षा, वातावरण [&#8230;]",
-      "published": "2026-12-17T14:02:15+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "cbe50dbb31185154",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 82.1,
+      "score": 67.8,
       "story_size": 1
     },
     {
@@ -1788,7 +1840,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.9,
+      "score": 67.3,
       "story_size": 1
     },
     {
@@ -1806,7 +1858,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.8,
+      "score": 67.2,
       "story_size": 1
     },
     {
@@ -1824,7 +1876,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.2,
+      "score": 66.6,
       "story_size": 1
     },
     {
@@ -1842,7 +1894,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.1,
+      "score": 66.6,
       "story_size": 1
     },
     {
@@ -1860,25 +1912,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.6,
-      "story_size": 1
-    },
-    {
-      "title": "नेपालमा कृषि अनुसन्धान केन्द्र स्थापना गर्ने भारतको प्रस्ताव",
-      "link": "https://khabarhub.com/2026/17/1059276/",
-      "description": "काठमाडौं &#8211; भारतले नेपालमा कृषि अनुसन्धानसम्बन्धी उत्कृष्टता केन्द्र स्थापना गर्ने भएको छ । नेपालका लागि भारतीय राजदूत सुधाकर दलेलाले कृषि अनुसन्धान, जलवायु उत्थानशील बाली र दिगो खेती प्रणालीको प्रवर्द्धनमा यसले सहयोग पुग्ने बताएका छन् । कृषि, वन तथा पर्यावरणमन्त्री गीता चौधरीसँग बिहीबार भएको शिष्टाचार भेटमा राजदूत दलेलाले यस्तो बताएका हुन् । भेटमा कृषि, वन, पर्यावरण [&#8230;]",
-      "published": "2026-12-17T13:38:16+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "a2790424856f7b5a",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 80.5,
+      "score": 66.1,
       "story_size": 1
     },
     {
@@ -1896,7 +1930,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.1,
+      "score": 65.6,
       "story_size": 1
     },
     {
@@ -1914,7 +1948,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.0,
+      "score": 65.5,
       "story_size": 1
     },
     {
@@ -1932,7 +1966,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.1,
+      "score": 64.6,
       "story_size": 1
     },
     {
@@ -1950,7 +1984,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.7,
+      "score": 64.1,
       "story_size": 1
     },
     {
@@ -1968,25 +2002,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.6,
-      "story_size": 1
-    },
-    {
-      "title": "कांग्रेस सल्यानमा सर्वसम्मत नेतृत्व चयन",
-      "link": "https://www.setopati.com/politics/405085",
-      "description": "",
-      "published": "2026-12-17T18:44:31+05:45",
-      "source": "Setopati",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Setopati"
-      ],
-      "id": "9314c134522dab00",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 77.9,
+      "score": 64.1,
       "story_size": 1
     },
     {
@@ -2004,7 +2020,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.5,
+      "score": 63.0,
       "story_size": 1
     },
     {
@@ -2022,7 +2038,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.3,
+      "score": 62.7,
       "story_size": 1
     },
     {
@@ -2040,7 +2056,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.1,
+      "score": 62.6,
       "story_size": 1
     },
     {
@@ -2058,7 +2074,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.1,
+      "score": 62.5,
       "story_size": 1
     },
     {
@@ -2076,7 +2092,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.9,
+      "score": 62.4,
       "story_size": 1
     },
     {
@@ -2094,7 +2110,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.7,
+      "score": 62.1,
       "story_size": 1
     },
     {
@@ -2112,25 +2128,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.0,
-      "story_size": 1
-    },
-    {
-      "title": "स्पेनमा नक्कली प्याजभित्र लुकाएर कोकेन तस्करी गर्ने गिरोह प्रहरीको फन्दामा",
-      "link": "https://www.bbc.com/nepali/watch/cq4gnnej1kr3o?at_medium=RSS&at_campaign=rss",
-      "description": "स्पेनमा अधिकारीहरूले लागुपदार्थ तस्करी गर्ने एउटा एउटा अन्तर्राष्ट्रिय गिरोहमाथि छापा मारी दुरुस्तै देखिने नक्कली प्याजभित्र लुकाएर राखिएको झन्डै १०० किलोग्राम कोकेन बरामद गरेका छन्।",
-      "published": "2026-12-17T11:43:57+00:00",
-      "source": "BBC Nepali",
-      "category": "business",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e28e/live/51ebace0-fa0b-11f1-857b-116d6e26972c.jpg",
-      "related_sources": [
-        "BBC Nepali"
-      ],
-      "id": "07c5004c85c4f3d3",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 75.9,
+      "score": 61.5,
       "story_size": 1
     },
     {
@@ -2148,7 +2146,25 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.8,
+      "score": 61.3,
+      "story_size": 1
+    },
+    {
+      "title": "स्पेनमा नक्कली प्याजभित्र लुकाएर कोकेन तस्करी गर्ने गिरोह प्रहरीको फन्दामा",
+      "link": "https://www.bbc.com/nepali/watch/cq4gnnej1kr3o?at_medium=RSS&at_campaign=rss",
+      "description": "स्पेनमा अधिकारीहरूले लागुपदार्थ तस्करी गर्ने एउटा एउटा अन्तर्राष्ट्रिय गिरोहमाथि छापा मारी दुरुस्तै देखिने नक्कली प्याजभित्र लुकाएर राखिएको झन्डै १०० किलोग्राम कोकेन बरामद गरेका छन्।",
+      "published": "2026-12-17T11:43:57+00:00",
+      "source": "BBC Nepali",
+      "category": "business",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e28e/live/51ebace0-fa0b-11f1-857b-116d6e26972c.jpg",
+      "related_sources": [
+        "BBC Nepali"
+      ],
+      "id": "07c5004c85c4f3d3",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 61.3,
       "story_size": 1
     },
     {
@@ -2166,7 +2182,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.8,
+      "score": 61.2,
       "story_size": 1
     },
     {
@@ -2184,7 +2200,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.3,
+      "score": 60.8,
       "story_size": 1
     },
     {
@@ -2202,7 +2218,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.1,
+      "score": 60.5,
       "story_size": 1
     },
     {
@@ -2220,7 +2236,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.9,
+      "score": 60.4,
       "story_size": 1
     },
     {
@@ -2238,7 +2254,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.5,
+      "score": 59.9,
       "story_size": 1
     },
     {
@@ -2256,7 +2272,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.4,
+      "score": 59.9,
       "story_size": 1
     },
     {
@@ -2274,7 +2290,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.3,
+      "score": 59.7,
       "story_size": 1
     },
     {
@@ -2292,7 +2308,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 73.7,
+      "score": 59.1,
       "story_size": 1
     },
     {
@@ -2310,7 +2326,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 73.6,
+      "score": 59.0,
       "story_size": 1
     },
     {
@@ -2328,7 +2344,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 73.4,
+      "score": 58.9,
       "story_size": 1
     },
     {
@@ -2346,7 +2362,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 73.2,
+      "score": 58.6,
       "story_size": 1
     },
     {
@@ -2364,7 +2380,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 73.0,
+      "score": 58.4,
       "story_size": 1
     },
     {
@@ -2382,7 +2398,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 72.5,
+      "score": 57.9,
       "story_size": 1
     },
     {
@@ -2400,7 +2416,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 72.3,
+      "score": 57.8,
       "story_size": 1
     },
     {
@@ -2418,7 +2434,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 72.1,
+      "score": 57.5,
       "story_size": 1
     },
     {
@@ -2436,7 +2452,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 72.0,
+      "score": 57.5,
       "story_size": 1
     },
     {
@@ -2454,7 +2470,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 72.0,
+      "score": 57.4,
       "story_size": 1
     },
     {
@@ -2472,7 +2488,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 71.9,
+      "score": 57.3,
       "story_size": 1
     },
     {
@@ -2490,7 +2506,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 71.4,
+      "score": 56.8,
       "story_size": 1
     },
     {
@@ -2508,43 +2524,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 71.0,
-      "story_size": 1
-    },
-    {
-      "title": "मिलापत्रपछि कांग्रेस सहमहामन्त्री खतिवडा रिहा हुँदै",
-      "link": "https://www.onlinekhabar.com/2026/12/2079294/congress-joint-general-secretary-khatiwada-to-be-released-after-settlement",
-      "description": "नेपाली कांग्रेसका सहमहामन्त्री रामहरि खतिवडा रिहा आजै हुने भएका छन्।",
-      "published": "2026-12-17T11:13:16+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "8850fe58c6c058d1",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 70.9,
-      "story_size": 1
-    },
-    {
-      "title": "देउवा समूह निर्वाचन आयोगविरुद्ध फेरि सर्वोच्च अदालत जाने",
-      "link": "https://www.onlinekhabar.com/2026/12/2079283/deuba-group-to-move-supreme-court-again-against-election-commission",
-      "description": "देउवा समूहका महामन्त्री रमेश लेखकले आफूहरू अद्यावधिक नगरिएको विषयमा अदालत जाने प्रतिक्रिया दिए ।",
-      "published": "2026-12-17T11:06:45+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "ad9259f701f13a66",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 70.4,
+      "score": 56.4,
       "story_size": 1
     },
     {
@@ -2562,7 +2542,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 48.5,
+      "score": 33.9,
       "story_size": 1
     },
     {
@@ -2580,7 +2560,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 36.4,
+      "score": 21.8,
       "story_size": 1
     },
     {
@@ -2757,6 +2737,24 @@
         "BBC Nepali"
       ],
       "id": "be4c406d616f3f5f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 13,
+      "story_size": 1
+    },
+    {
+      "title": "बाढीबाट प्रभावित पशुपक्षी व्यवसायीलाई 'पुनः व्यवसायमा फर्काउने पहल'",
+      "link": "https://www.bbc.com/nepali/listen/c83vg4edgr20o?at_medium=RSS&at_campaign=rss",
+      "description": "बाढीका कारण पशुपक्षी व्यवसायीहरू अहिले बिचल्लीमा परेका छन्। त्यहाँका स्थानीय जनताको जीविकोपार्जनसँग जोडिएको यो समस्या दिनानुदिन झन् जटिल बन्दै गएको छ।",
+      "published": "2026-12-14T11:15:36+00:00",
+      "source": "BBC Nepali",
+      "category": "business",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e88d/live/85eb3dc0-f7af-11f1-a177-cdd300155b36.jpg",
+      "related_sources": [
+        "BBC Nepali"
+      ],
+      "id": "f605a904787316be",
       "source_count": 1,
       "verified": false,
       "local": false,
