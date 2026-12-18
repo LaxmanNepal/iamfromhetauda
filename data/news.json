@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:51:40.132453+00:00",
+  "updated_at": "2026-12-18T21:46:16.199078+00:00",
   "sources": [
     "OnlineKhabar",
     "Setopati",
@@ -17,7 +17,7 @@
   "items": [
     {
       "title": "नेपाल–भारत सुरक्षा परामर्श समूहको बैठक सम्पन्न",
-      "link": "https://www.gorkhapatraonline.com/news/233182",
+      "link": "https://gorkhapatraonline.com/news/233182",
       "description": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस ३ गते । नेपाल र भारतबिच सुरक्षा सहकार्यलाई थप सुदृढ बनाउने तथा नेपाली र भारतीय सेनाबिच सहयोगको नयाँ क्षेत्र पहिचान गर्ने विषयमा छलफल गर्दै नेपाल–भ...",
       "published": "2026-12-18T22:41:24+05:45",
       "source": "Gorkhapatra Online",
@@ -29,11 +29,11 @@
         "Ratopati",
         "OnlineKhabar"
       ],
-      "id": "ad3f3e24d2d7887d",
+      "id": "1c6404797afb3a37",
       "source_count": 4,
       "verified": true,
       "local": false,
-      "score": 153.4,
+      "score": 137.7,
       "story_size": 4,
       "image_local": "images/news_37395e49dc3e59fdba4a.jpg"
     },
@@ -54,7 +54,7 @@
       "source_count": 3,
       "verified": true,
       "local": false,
-      "score": 140.9,
+      "score": 125.2,
       "story_size": 3
     },
     {
@@ -73,7 +73,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 132.6,
+      "score": 116.9,
       "story_size": 2,
       "image_local": "images/news_3470ed455aa787edd411.jpg"
     },
@@ -94,7 +94,7 @@
       "source_count": 3,
       "verified": true,
       "local": false,
-      "score": 129.8,
+      "score": 114.2,
       "story_size": 3
     },
     {
@@ -113,7 +113,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 126.5,
+      "score": 110.8,
       "story_size": 2,
       "image_local": "images/news_d48c0e23ee46f28a14b3.png"
     },
@@ -133,7 +133,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 126.2,
+      "score": 110.5,
       "story_size": 2,
       "image_local": "images/news_c83563caf12e81600be4.webp"
     },
@@ -153,7 +153,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 123.3,
+      "score": 107.7,
       "story_size": 2
     },
     {
@@ -171,7 +171,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 122.7,
+      "score": 107.0,
       "story_size": 1,
       "image_local": "images/news_8bcf717fd1d37279939e.jpg"
     },
@@ -190,12 +190,31 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 115.8,
+      "score": 100.1,
       "story_size": 1
     },
     {
+      "title": "१२ बजे १२ समाचार : सैनिक मृत्यु घटनाबारे राष्ट्रसङ्घका महासचिवसँग टेलिफोन संवाद, माग सम्बाेधनमा शिक्षामन्त्रीको बेवास्ता",
+      "link": "https://www.ratopati.com/story/612728/12-news-at-1200-pm",
+      "description": "काठमाडौँ । आज मिति २०८३ साल पुस महिनाको ३ गते शुक्रबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुती ‘रातोपाटी ब्रिफिङ’मा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. प्रधानमन्त्री शाह र राष्ट्रसङ्घका महासचिवबिच टेलिफोन",
+      "published": "2026-12-18T18:14:00+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/cover-recovered_yF8TPe3173.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "25bbeaeb40cc17c8",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 98.9,
+      "story_size": 1,
+      "image_local": "images/news_8431f0f6b19afabc58c6.webp"
+    },
+    {
       "title": "बेसहारा दुई बालिकाको उद्धार",
-      "link": "https://www.gorkhapatraonline.com/news/233185",
+      "link": "https://gorkhapatraonline.com/news/233185",
       "description": "जनार्जन खत्रीसर्लाही, पुस ३ गते । सर्लाहीको लालबन्दी नगरपालिका–१, नवलपुर गोरु बजार नजिकबाट शुक्रबार दिउँसो दुई जना बेसहारा बालिका (दिदीबहिनी) को उद्धार गरिएको छ । बुवाको पहिचान नै...",
       "published": "2026-12-18T23:22:14+05:45",
       "source": "Gorkhapatra Online",
@@ -204,17 +223,17 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "1e959ea6b727222d",
+      "id": "c293cd3c9517c1e3",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.1,
+      "score": 96.4,
       "story_size": 1,
       "image_local": "images/news_79190e5693e468614c3e.jpg"
     },
     {
       "title": "ठेकेदार थकाली पक्राउ",
-      "link": "https://www.gorkhapatraonline.com/news/233184",
+      "link": "https://gorkhapatraonline.com/news/233184",
       "description": "राजु लामिछानेरुकुमपश्चिम, पुस ३ गते । निर्माण व्यवसायी एवम् द क्याराभान कन्स्ट्रक्सन प्रा.लि.का प्रोप्राइटर चन्द्रप्रकाश थकाली पक्राउ परेका छन् । जिल्ला प्रहरी कार्यालय रुकुमपश्चिम...",
       "published": "2026-12-18T23:11:14+05:45",
       "source": "Gorkhapatra Online",
@@ -223,17 +242,17 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "8705bdf70c532583",
+      "id": "f90de9c82fe559fd",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 111.3,
+      "score": 95.7,
       "story_size": 1,
       "image_local": "images/news_45167585bebacd3162ae.jpg"
     },
     {
       "title": "सम्पत्ति शुद्धीकरण कसुरमा ताप्लेजुङबाट गिरी पक्राउ",
-      "link": "https://www.gorkhapatraonline.com/news/233183",
+      "link": "https://gorkhapatraonline.com/news/233183",
       "description": "साहारा लिम्बूताप्लेजुङ, पुस ३ गते । आपराधिक लाभ लिइ संगठित अपराध गरेको तथा सम्पत्ति शुद्धीकरण (मनी लाउण्डरिङ) सम्बन्धी कसुरमा संलग्न रहेको आरोपमा एक जना ताप्लेजुङबाट पक्राउ परेका छ...",
       "published": "2026-12-18T22:52:11+05:45",
       "source": "Gorkhapatra Online",
@@ -242,11 +261,11 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "30f8fd459f78679c",
+      "id": "326b3a49436170d2",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.1,
+      "score": 94.4,
       "story_size": 1,
       "image_local": "images/news_e32bea47b3175921063d.jpg"
     },
@@ -265,13 +284,13 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.9,
+      "score": 94.2,
       "story_size": 1,
       "image_local": "images/news_3d10803c03de49f49c2a.webp"
     },
     {
       "title": "बिर्तामोडमा भीषण आगलागी, करोडौंको क्षति अनुमान",
-      "link": "https://www.gorkhapatraonline.com/news/233181",
+      "link": "https://gorkhapatraonline.com/news/233181",
       "description": "लीलाराज खड्का झापा, पुस ३ गते । झापाको बिर्तामोड –२ चारपाने चोकमा रहेको गरिमा मल्टिप्रपजमा भीषण आगलागी भएको छ । शुक्रवार साँझ करिब ६ः१५ देखि चारपानेमा अर्जुन मैनालीले सञ्चालन गरेको...",
       "published": "2026-12-18T22:30:45+05:45",
       "source": "Gorkhapatra Online",
@@ -280,11 +299,11 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "7602f8f9ab42818b",
+      "id": "16f553bd11259433",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.6,
+      "score": 93.0,
       "story_size": 1,
       "image_local": "images/news_1467464b9e5f4699350f.jpg"
     },
@@ -303,7 +322,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.7,
+      "score": 92.1,
       "story_size": 1
     },
     {
@@ -321,7 +340,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.7,
+      "score": 92.1,
       "story_size": 1,
       "image_local": "images/news_da2f4b0439038698335b.jpg"
     },
@@ -340,7 +359,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.7,
+      "score": 92.0,
       "story_size": 1,
       "image_local": "images/news_6d6f004d0ea03e1370bc.jpg"
     },
@@ -359,7 +378,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.5,
+      "score": 91.8,
       "story_size": 1
     },
     {
@@ -377,7 +396,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.2,
+      "score": 91.6,
       "story_size": 1,
       "image_local": "images/news_3f749b3cec2510252f28.jpg"
     },
@@ -396,7 +415,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.2,
+      "score": 91.5,
       "story_size": 1,
       "image_local": "images/news_ec2edb3e4c8a54c397d2.jpg"
     },
@@ -415,7 +434,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.1,
+      "score": 91.5,
       "story_size": 1,
       "image_local": "images/news_21ad8c0f0e73a9b885c5.jpg"
     },
@@ -434,7 +453,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.8,
+      "score": 91.1,
       "story_size": 1,
       "image_local": "images/news_78f8970bbfd2ed12cefa.jpg"
     },
@@ -453,7 +472,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.8,
+      "score": 91.1,
       "story_size": 1,
       "image_local": "images/news_99b3cb3d802cabe3ac49.jpg"
     },
@@ -472,7 +491,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.6,
+      "score": 91.0,
       "story_size": 1,
       "image_local": "images/news_b2e664bf493745f32612.webp"
     },
@@ -491,7 +510,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.6,
+      "score": 90.9,
       "story_size": 1,
       "image_local": "images/news_a6d61e679df5d150e7b5.webp"
     },
@@ -510,7 +529,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.4,
+      "score": 90.8,
       "story_size": 1,
       "image_local": "images/news_70b875cc471fff6059f8.jpg"
     },
@@ -529,7 +548,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.3,
+      "score": 90.6,
       "story_size": 1
     },
     {
@@ -547,7 +566,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.2,
+      "score": 90.5,
       "story_size": 1,
       "image_local": "images/news_02f89dd4040d158f0adc.jpg"
     },
@@ -566,7 +585,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.1,
+      "score": 90.4,
       "story_size": 1,
       "image_local": "images/news_a44805ceea74b03b55de.jpg"
     },
@@ -585,7 +604,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.9,
+      "score": 90.2,
       "story_size": 1,
       "image_local": "images/news_31088225b6e74eec8103.jpg"
     },
@@ -604,7 +623,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.9,
+      "score": 90.2,
       "story_size": 1,
       "image_local": "images/news_9d707a37d7780b6880f1.jpg"
     },
@@ -623,7 +642,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.8,
+      "score": 90.2,
       "story_size": 1,
       "image_local": "images/news_90aea58c5dac296fec45.jpg"
     },
@@ -642,25 +661,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.7,
-      "story_size": 1
-    },
-    {
-      "title": "रुसले किशोरी प्रयोग गरी आफ्ना सैनिकमाथि आक्रमण गरेको युक्रेनको दाबी",
-      "link": "https://baahrakhari.com/detail/510556",
-      "description": "",
-      "published": "2026-12-18T22:27:19+05:45",
-      "source": "Baahrakhari",
-      "category": "world",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "bcad61238834ffe3",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 105.4,
+      "score": 90.1,
       "story_size": 1
     },
     {
@@ -678,9 +679,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.4,
+      "score": 89.8,
       "story_size": 1,
       "image_local": "images/news_3dc1605d4f54ba27ffcf.webp"
+    },
+    {
+      "title": "रुसले किशोरी प्रयोग गरी आफ्ना सैनिकमाथि आक्रमण गरेको युक्रेनको दाबी",
+      "link": "https://baahrakhari.com/detail/510556",
+      "description": "",
+      "published": "2026-12-18T22:27:19+05:45",
+      "source": "Baahrakhari",
+      "category": "world",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "bcad61238834ffe3",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 89.7,
+      "story_size": 1
     },
     {
       "title": "पाल्पामा ५ लाख पुरस्कार राशिको फुटबल प्रतियोगिता भोलिदेखि",
@@ -697,7 +716,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.4,
+      "score": 89.7,
       "story_size": 1,
       "image_local": "images/news_48c39dd6dfee5b038602.jpg"
     },
@@ -716,7 +735,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.3,
+      "score": 89.7,
       "story_size": 1,
       "image_local": "images/news_bca347e184447233128d.jpg"
     },
@@ -735,7 +754,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.1,
+      "score": 89.4,
       "story_size": 1,
       "image_local": "images/news_fb2533b799cdcb75d3cd.webp"
     },
@@ -754,7 +773,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.8,
+      "score": 89.2,
       "story_size": 1,
       "image_local": "images/news_9aec864ab6a3f5d8ade1.webp"
     },
@@ -773,7 +792,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.5,
+      "score": 88.8,
       "story_size": 1,
       "image_local": "images/news_adc7c4a5d9a11e72622b.webp"
     },
@@ -792,7 +811,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.0,
+      "score": 88.3,
       "story_size": 1,
       "image_local": "images/news_87ab22fe85a46cfb41fb.jpg"
     },
@@ -811,7 +830,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.8,
+      "score": 88.1,
       "story_size": 1,
       "image_local": "images/news_232c0f9c2aaa23f0bbfd.png"
     },
@@ -830,7 +849,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.6,
+      "score": 87.9,
       "story_size": 1
     },
     {
@@ -848,7 +867,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.6,
+      "score": 87.9,
       "story_size": 1
     },
     {
@@ -866,7 +885,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.5,
+      "score": 87.8,
       "story_size": 1
     },
     {
@@ -884,7 +903,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.5,
+      "score": 87.8,
       "story_size": 1
     },
     {
@@ -902,7 +921,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.5,
+      "score": 87.8,
       "story_size": 1,
       "image_local": "images/news_e8c4f91d988f78207a38.webp"
     },
@@ -921,7 +940,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.4,
+      "score": 87.7,
       "story_size": 1
     },
     {
@@ -939,7 +958,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.4,
+      "score": 87.7,
       "story_size": 1,
       "image_local": "images/news_1874fa11168e28c92ae3.jpg"
     },
@@ -958,7 +977,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.3,
+      "score": 87.6,
       "story_size": 1
     },
     {
@@ -976,7 +995,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.2,
+      "score": 87.6,
       "story_size": 1
     },
     {
@@ -994,7 +1013,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.2,
+      "score": 87.5,
       "story_size": 1
     },
     {
@@ -1012,7 +1031,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.2,
+      "score": 87.5,
       "story_size": 1
     },
     {
@@ -1030,7 +1049,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.1,
+      "score": 87.4,
       "story_size": 1
     },
     {
@@ -1048,7 +1067,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.1,
+      "score": 87.4,
       "story_size": 1
     },
     {
@@ -1066,7 +1085,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.9,
+      "score": 87.2,
       "story_size": 1
     },
     {
@@ -1084,7 +1103,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.8,
+      "score": 87.1,
       "story_size": 1
     },
     {
@@ -1102,7 +1121,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.8,
+      "score": 87.1,
       "story_size": 1,
       "image_local": "images/news_0d32dfba3b2aa23bcd10.webp"
     },
@@ -1121,7 +1140,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.7,
+      "score": 87.0,
       "story_size": 1
     },
     {
@@ -1139,7 +1158,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.5,
+      "score": 86.8,
       "story_size": 1
     },
     {
@@ -1157,7 +1176,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.4,
+      "score": 86.7,
       "story_size": 1
     },
     {
@@ -1175,7 +1194,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.2,
+      "score": 86.6,
       "story_size": 1
     },
     {
@@ -1193,7 +1212,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.0,
+      "score": 86.3,
       "story_size": 1
     },
     {
@@ -1211,13 +1230,13 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.0,
+      "score": 86.3,
       "story_size": 1,
       "image_local": "images/news_ade944e75d750b8b10db.webp"
     },
     {
       "title": "राष्ट्रिय योग्यता प्रारूपलाई कानुनी मान्यता दिएर कार्यान्वयन गरिने",
-      "link": "https://www.gorkhapatraonline.com/news/233180",
+      "link": "https://gorkhapatraonline.com/news/233180",
       "description": "गोरखापत्र अनलाइनकाठमाडौं, पुस ३ गते। शिक्षा तथा खेलकुद मन्त्रालयले राष्ट्रिय योग्यता प्रारूप (नेसनल क्वालिफिकेसन फ्रेमवर्क) लाई छिट्टै कानुनी मान्यता प्रदान गरी कार्यान्वयनमा ल्याउ...",
       "published": "2026-12-18T20:50:05+05:45",
       "source": "Gorkhapatra Online",
@@ -1226,11 +1245,11 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "04603145f1bffef2",
+      "id": "c72a01c9d0dcd8cc",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.9,
+      "score": 86.3,
       "story_size": 1,
       "image_local": "images/news_5514a15ae412df821ec7.jpg"
     },
@@ -1249,7 +1268,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.5,
+      "score": 85.9,
       "story_size": 1,
       "image_local": "images/news_54cae1432587ad03f9cd.webp"
     },
@@ -1268,7 +1287,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.9,
+      "score": 85.2,
       "story_size": 1,
       "image_local": "images/news_8d2d710f9beb5b4dbe95.webp"
     },
@@ -1287,12 +1306,12 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.4,
+      "score": 84.7,
       "story_size": 1
     },
     {
       "title": "मधेश प्रदेशमा बहुसूक्ष्म पोषण कार्यक्रम सञ्चालन हुने",
-      "link": "https://www.gorkhapatraonline.com/news/233179",
+      "link": "https://gorkhapatraonline.com/news/233179",
       "description": "धर्बेन्द्र झा जनकपुरधाम, पुस ३ गते । नेपाल सरकारले कुपोषण, रक्तअल्पता तथा मातृशिशु मृत्युदरलाई नियन्त्रण गर्न मधेश प्रदेशमा मातृ बहुसूक्ष्म पोषण कार्यक्रम सञ्चालन गर्ने भएको छ । अम...",
       "published": "2026-12-18T20:21:43+05:45",
       "source": "Gorkhapatra Online",
@@ -1301,11 +1320,11 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "ed0cdbd659b07d67",
+      "id": "456fc74e8c353ff4",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.0,
+      "score": 84.4,
       "story_size": 1,
       "image_local": "images/news_1942e691f35d64312b11.jpg"
     },
@@ -1324,13 +1343,13 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.0,
+      "score": 83.3,
       "story_size": 1,
       "image_local": "images/news_f50bb8762fa18be6c3a0.webp"
     },
     {
       "title": "महोत्सवलाई रोजगारीसँग जोड्नुपर्छ : सभामुख अर्याल",
-      "link": "https://www.gorkhapatraonline.com/news/233178",
+      "link": "https://gorkhapatraonline.com/news/233178",
       "description": "भुवन कार्कीरुपन्देही, पुस ३ गते । प्रतिनिधि सभाका सभामुख डोलप्रसाद अर्यालले मेला तथा महोत्सवलाई मनोरञ्जन र व्यापारिक गतिविधिमा मात्र सीमित नराखी रोजगारी सिर्जना, सिप विकास र स्थानी...",
       "published": "2026-12-18T20:04:58+05:45",
       "source": "Gorkhapatra Online",
@@ -1339,11 +1358,11 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "032f24888fab92a9",
+      "id": "c025c849f9d43548",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.9,
+      "score": 83.2,
       "story_size": 1,
       "image_local": "images/news_495e1889a35cd6153af8.jpg"
     },
@@ -1362,28 +1381,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.6,
+      "score": 82.9,
       "story_size": 1,
       "image_local": "images/news_770c7e01b5a342d119fb.webp"
-    },
-    {
-      "title": "तनहुँको आँधिमुल वनमा अवैध दोहन रोकियो, छानबिन सुरु",
-      "link": "https://www.ratopati.com/story/612699/illegal-exploitation-stopped-in-tanahuns-andhimul-forest-investigation-begins",
-      "description": "तनहुँ। तनहुँको आँबुखैरेनी गाउँपालिका वडा नम्बर–१ स्थित आँधिमुलमा रहेको सरकारी स्वामित्वको वन क्षेत्रमा भइरहेको अवैध दोहन रोकिएको छ । जिल्ला प्रहरी कार्यालय तनहुँका एसपी नरेश राज सुवेदीले उत्खनन रोकेर छानबिन थालिएको बताए । सरकारी वन क्षेत्रमा",
-      "published": "2026-12-18T14:13:16+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/tanahun-aandhimul-93-2083_4e4dTjZ5Se.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "12787b53611105cb",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 98.5,
-      "story_size": 1,
-      "image_local": "images/news_439f336cdae9eb8723af.webp"
     },
     {
       "title": "कारागारभित्र शान्तिको खोजी : कैदीबन्दीका लागि विपश्यना ध्यान शिविर",
@@ -1400,7 +1400,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.7,
+      "score": 82.1,
       "story_size": 1
     },
     {
@@ -1418,7 +1418,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.5,
+      "score": 81.8,
       "story_size": 1
     },
     {
@@ -1436,12 +1436,12 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.8,
+      "score": 81.2,
       "story_size": 1
     },
     {
       "title": "सेयर बजारमा झिनो सुधार, कारोबार घट्यो",
-      "link": "https://www.gorkhapatraonline.com/news/233177",
+      "link": "https://gorkhapatraonline.com/news/233177",
       "description": "भेषराज वेल्वासेकाठमाडौं, पुस ३ गते । साताको अन्तिम कारोबार दिनको सेयर बजार झिनो अंकले सुधारिएर बन्द भएको छ । अघिल्लो दिन बिहीबार घटेको बजारले शुक्रबार भने अन्तिम समयमा झिनो अंकले स...",
       "published": "2026-12-18T19:28:17+05:45",
       "source": "Gorkhapatra Online",
@@ -1450,11 +1450,11 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "2608e79d795077fc",
+      "id": "60151a635092a3e2",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.5,
+      "score": 80.8,
       "story_size": 1,
       "image_local": "images/news_c2cac2f03091038f6b88.jpg"
     },
@@ -1473,7 +1473,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.8,
+      "score": 80.1,
       "story_size": 1
     },
     {
@@ -1491,12 +1491,12 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.4,
+      "score": 79.8,
       "story_size": 1
     },
     {
       "title": "विपद्पूर्व तयारीमा जुटौं : मन्त्री थारु",
-      "link": "https://www.gorkhapatraonline.com/news/233176",
+      "link": "https://gorkhapatraonline.com/news/233176",
       "description": "अविनाश चौधरीकैलाली, पुस ३ गते । सुदूरपश्चिम प्रदेशका आन्तरिक मामिला तथा कानुनमन्त्री खुसीराम डङ्गौरा थारुले विपद्बाट हुने क्षति न्यूनीकरणका लागि पूर्व तयारीमा जुट्न सरोकारवाला सबैल...",
       "published": "2026-12-18T19:10:55+05:45",
       "source": "Gorkhapatra Online",
@@ -1505,11 +1505,11 @@
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "be15a5f8a97d1a76",
+      "id": "633073affeacb29c",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.3,
+      "score": 79.6,
       "story_size": 1,
       "image_local": "images/news_c7f1f658c7303db06c70.jpg"
     },
@@ -1528,7 +1528,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.1,
+      "score": 79.5,
       "story_size": 1
     },
     {
@@ -1546,7 +1546,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.2,
+      "score": 78.5,
       "story_size": 1
     },
     {
@@ -1564,7 +1564,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.9,
+      "score": 78.2,
       "story_size": 1
     },
     {
@@ -1582,7 +1582,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.8,
+      "score": 78.1,
       "story_size": 1
     },
     {
@@ -1600,7 +1600,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.6,
+      "score": 78.0,
       "story_size": 1
     },
     {
@@ -1618,7 +1618,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.4,
+      "score": 77.7,
       "story_size": 1
     },
     {
@@ -1636,7 +1636,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.4,
+      "score": 77.7,
       "story_size": 1
     },
     {
@@ -1654,7 +1654,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.2,
+      "score": 77.5,
       "story_size": 1
     },
     {
@@ -1672,7 +1672,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.1,
+      "score": 77.5,
       "story_size": 1
     },
     {
@@ -1690,7 +1690,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.0,
+      "score": 77.3,
       "story_size": 1
     },
     {
@@ -1708,7 +1708,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.0,
+      "score": 77.3,
       "story_size": 1
     },
     {
@@ -1726,7 +1726,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.8,
+      "score": 77.2,
       "story_size": 1
     },
     {
@@ -1744,7 +1744,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.8,
+      "score": 77.1,
       "story_size": 1
     },
     {
@@ -1762,7 +1762,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.8,
+      "score": 77.1,
       "story_size": 1
     },
     {
@@ -1780,7 +1780,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.6,
+      "score": 76.9,
       "story_size": 1
     },
     {
@@ -1798,7 +1798,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.4,
+      "score": 76.7,
       "story_size": 1
     },
     {
@@ -1816,7 +1816,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.3,
+      "score": 76.6,
       "story_size": 1
     },
     {
@@ -1834,7 +1834,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.9,
+      "score": 76.2,
       "story_size": 1
     },
     {
@@ -1852,7 +1852,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.4,
+      "score": 75.8,
       "story_size": 1
     },
     {
@@ -1870,7 +1870,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.2,
+      "score": 75.5,
       "story_size": 1
     },
     {
@@ -1888,7 +1888,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.6,
+      "score": 74.9,
       "story_size": 1
     },
     {
@@ -1906,7 +1906,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.9,
+      "score": 74.2,
       "story_size": 1
     },
     {
@@ -1924,7 +1924,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.9,
+      "score": 74.2,
       "story_size": 1
     },
     {
@@ -1942,7 +1942,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.8,
+      "score": 74.1,
       "story_size": 1
     },
     {
@@ -1960,7 +1960,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.7,
+      "score": 74.1,
       "story_size": 1
     },
     {
@@ -1978,7 +1978,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.6,
+      "score": 74.0,
       "story_size": 1
     },
     {
@@ -1996,7 +1996,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.4,
+      "score": 73.7,
       "story_size": 1
     },
     {
@@ -2014,7 +2014,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.3,
+      "score": 73.7,
       "story_size": 1
     },
     {
@@ -2032,7 +2032,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.1,
+      "score": 73.4,
       "story_size": 1
     },
     {
@@ -2050,25 +2050,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.0,
-      "story_size": 1
-    },
-    {
-      "title": "मानव अधिकार संरक्षणमा चलचित्र सशक्त माध्यम : अध्यक्ष मगर",
-      "link": "https://www.onlinekhabar.com/2026/12/2080134/films-are-a-powerful-medium-for-protecting-human-rights-chairman-magar",
-      "description": "३ मंसिर, काठमाडौं । राष्ट्रिय मानव अधिकार आयोगका अध्यक्ष तपबहादुर मगरले मानव अधिकारको संरक्षण र प्रवर्द्धनका लागि चलचित्र सशक्त माध्यम भएको बताएका छन्। शुक्रबार काठमाडौंमा आयोजित १४औँ नेपाल मानव अधिकार अन्तर्राष्ट्रिय चलचित्र महोत्सवको उद्घाटन समारोहलाई सम्बोधन गर्दै अध्यक्ष मगरले चलचित्र तथा सञ्चारमाध्यममार्फत नागरिकलाई मानव अधिकारका विषयमा प्रभावकारी रूपमा सचेत बनाउन सकिने बताएका हुन्। उनले मानव [&#8230;]",
-      "published": "2026-12-18T12:27:07+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "e3ddb3620fa976d5",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 88.4,
+      "score": 73.4,
       "story_size": 1
     },
     {
@@ -2086,7 +2068,25 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.4,
+      "score": 72.8,
+      "story_size": 1
+    },
+    {
+      "title": "मानव अधिकार संरक्षणमा चलचित्र सशक्त माध्यम : अध्यक्ष मगर",
+      "link": "https://www.onlinekhabar.com/2026/12/2080134/films-are-a-powerful-medium-for-protecting-human-rights-chairman-magar",
+      "description": "३ मंसिर, काठमाडौं । राष्ट्रिय मानव अधिकार आयोगका अध्यक्ष तपबहादुर मगरले मानव अधिकारको संरक्षण र प्रवर्द्धनका लागि चलचित्र सशक्त माध्यम भएको बताएका छन्। शुक्रबार काठमाडौंमा आयोजित १४औँ नेपाल मानव अधिकार अन्तर्राष्ट्रिय चलचित्र महोत्सवको उद्घाटन समारोहलाई सम्बोधन गर्दै अध्यक्ष मगरले चलचित्र तथा सञ्चारमाध्यममार्फत नागरिकलाई मानव अधिकारका विषयमा प्रभावकारी रूपमा सचेत बनाउन सकिने बताएका हुन्। उनले मानव [&#8230;]",
+      "published": "2026-12-18T12:27:07+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "e3ddb3620fa976d5",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 72.7,
       "story_size": 1
     },
     {
@@ -2104,7 +2104,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.3,
+      "score": 72.6,
       "story_size": 1
     },
     {
@@ -2122,7 +2122,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.9,
+      "score": 72.2,
       "story_size": 1
     },
     {
@@ -2140,7 +2140,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.3,
+      "score": 71.6,
       "story_size": 1
     },
     {
@@ -2158,7 +2158,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.0,
+      "score": 71.3,
       "story_size": 1
     },
     {
@@ -2176,7 +2176,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.5,
+      "score": 70.8,
       "story_size": 1
     },
     {
@@ -2194,7 +2194,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.4,
+      "score": 70.7,
       "story_size": 1
     },
     {
@@ -2212,7 +2212,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.0,
+      "score": 70.3,
       "story_size": 1
     },
     {
@@ -2230,7 +2230,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.9,
+      "score": 70.3,
       "story_size": 1
     },
     {
@@ -2248,7 +2248,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.9,
+      "score": 70.2,
       "story_size": 1
     },
     {
@@ -2266,7 +2266,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.7,
+      "score": 70.0,
       "story_size": 1
     },
     {
@@ -2284,7 +2284,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.2,
+      "score": 69.6,
       "story_size": 1
     },
     {
@@ -2302,7 +2302,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.2,
+      "score": 69.5,
       "story_size": 1
     },
     {
@@ -2320,7 +2320,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.8,
+      "score": 69.2,
       "story_size": 1
     },
     {
@@ -2338,7 +2338,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.7,
+      "score": 69.0,
       "story_size": 1
     },
     {
@@ -2356,7 +2356,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 70.7,
+      "score": 55.1,
       "story_size": 1
     },
     {
@@ -2374,7 +2374,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 67.8,
+      "score": 52.1,
       "story_size": 1
     },
     {
@@ -2392,7 +2392,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 54.2,
+      "score": 38.5,
       "story_size": 1
     },
     {
@@ -2410,7 +2410,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 48.8,
+      "score": 33.1,
       "story_size": 1
     },
     {
@@ -2428,7 +2428,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 47.3,
+      "score": 31.6,
       "story_size": 1
     },
     {
