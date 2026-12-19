@@ -1,159 +1,162 @@
 {
   "date_np": "2026-12-19",
-  "generated_at": "2026-12-19T01:06:15.097021+00:00",
+  "generated_at": "2026-12-19T06:17:18.468114+00:00",
   "items": [
     {
-      "title": "काठमाडौँका यी क्षेत्रमा विद्युत सेवा अवरुद्ध हुने (तालिकासहित)",
-      "link": "https://www.ratopati.com/story/612736/electricity-service-to-be-disrupted-in-these-areas-of-kathmandu-with-table",
-      "description": "काठमाडौँ । काठमाडौँ उपत्यका मध्य तथा उत्तर वितरण प्रणाली सुदृढीकरण आयोजना र रत्नपार्क वितरण केन्द्रको कार्यक्षेत्रभित्र पर्ने विभिन्न स्थानमा पुस ४ देखि पुस १२ गतेसम्म विद्युत आपूर्ति प्रभावित हुने भएको छ। नेपाल विद्युत प्राधिकरणका अनुसार ११",
-      "published": "2026-12-19T01:04:51+00:00",
-      "source": "Ratopati",
+      "title": "धुलिखेल–खावा सडक पुस ६ देखि बन्द गरिँदै",
+      "link": "https://khabarhub.com/2026/19/1059709/",
+      "description": "काभ्रे– अरनिको राजमार्गअन्तर्गत निर्माणाधीन धुलिखेल–खावा सडक यही पुस ६ देखि २५ गतेसम्म पूर्ण रूपमा बन्द हुने भएको छ । सडक डिभिजन कार्यालय भक्तपुरले जिल्ला प्रशासन कार्यालयको निर्देशन र समन्वय बैठकको निर्णयअनुसार सडक निर्माणको कार्यतालिका सार्वजनिक गरेको हो । सडक डिभिजनका प्रमुख इञ्जिनियर अविमन दास मुल्मीका अनुसार निर्माण व्यवसायीको आग्रहअनुरुप तोकिएको निर्धारित समयमै काम पूरा गर्न [&#8230;]",
+      "published": "2026-12-19T06:08:20+00:00",
+      "source": "Khabarhub",
       "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/bijuli_S53FDkVoey.webp",
+      "image": "",
       "related_sources": [
-        "Ratopati"
+        "Khabarhub",
+        "Ratopati",
+        "Kendrabindu"
       ],
-      "id": "2882b8020fe1e979",
-      "source_count": 1,
-      "verified": false,
+      "id": "5acf59cb3becfa8b",
+      "source_count": 3,
+      "verified": true,
       "local": false,
-      "score": 112.9,
-      "story_size": 1,
-      "image_local": "images/news_b1da868e9fed5fab908d.webp"
+      "score": 143.4,
+      "story_size": 3
     },
     {
-      "title": "खप्तडका तपस्वी शिवनाथ",
-      "link": "https://gorkhapatraonline.com/news/233195",
-      "description": "नेपालको सुदूरपश्चिममा अवस्थित खप्तड प्राकृतिक सौन्दर्य, जैविक विविधता र धार्मिक महत्त्वका कारण परिचित छ । हरिया पाटन, घना वन, हिमाली भूदृश्य र शान्त वातावरणले भरिएको यस क्षेत्रलाई...",
-      "published": "2026-12-19T06:44:06+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/397115/conversions/Untitled-1-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "8ee7434fa06c4486",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.5,
-      "story_size": 1,
-      "image_local": "images/news_23757c5ec55a80950794.jpg"
-    },
-    {
-      "title": "पोखरामा आजदेखि ड्रागन बोट रेस",
-      "link": "https://www.ratopati.com/story/612735/dragon-boat-race-in-pokhara-from-today",
-      "description": "कास्की । पोखरामा आजदेखि तेस्रो ‘नेपाल–चीन मैत्री ड्रागन बोट रेस’ तथा पोखरा अन्तर्राष्ट्रिय पर्वतीय दौड प्रतियोगिता सुरु हुँदै छ । चीनमा लोकप्रिय जलखेल ‘ड्रागन बोट रेस’ र अन्तर्राष्ट्रिय पर्वतीय दौड मार्फत नेपाल–चीनबीचको मैत्रीपूर्ण सम्बन्धलाई जनस्तरसम्म",
-      "published": "2026-12-19T00:58:07+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/dragon-boat-festival-(19)_Clatnqqf1v.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "fb53a50e12229aa2",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.5,
-      "story_size": 1,
-      "image_local": "images/news_1925e8143de731e93aed.jpg"
-    },
-    {
-      "title": "प्रधानमन्त्री शाहद्वारा राष्ट्रसङ्घका महासचिवसँग नेपाली शान्ति सैनिकको मृत्युबारे टेलिफोन संवाद",
-      "link": "https://gorkhapatraonline.com/news/233194",
-      "description": "काठमाडौँ, पुस ४ गते । प्रधानमन्त्री वालेन्द्र शाहले इजरायलमा भएको आक्रमणमा परी नेपाली शान्ति सैनिकको मृत्यु भएको घटनालाई लिएर संयुक्त राष्ट्रसङ्घका महासचिव एन्टोनियो गुटेरेससँग शुक...",
-      "published": "2026-12-19T06:40:29+05:45",
-      "source": "Gorkhapatra Online",
+      "title": "विश्वमा शान्तिको सन्देश दिन नेपालको अग्रणी भूमिका आवश्यक : राष्ट्रपति पौडेल",
+      "link": "https://khabarhub.com/2026/19/1059706/",
+      "description": "ललितपुर– राष्ट्रपति रामचन्द्र पौडेलले विश्वमा हातहतियार र युद्धको होडबाजी चलिरहेको अवस्थामा बुद्धको जन्मस्थल नेपालले शान्तिको सन्देश प्रवाहमा अग्रणी भूमिका खेल्न सक्नुपर्ने बताएका छन् । लुम्बिनी विश्वविद्यालयबाट सम्बन्धन प्राप्त थेरवाद बुद्धिस्ट एकेडेमीद्वारा आज आयोजित नेपाल राष्ट्रिय थेरवाद बौद्ध सम्मेलनमा उनले विश्वमा शक्ति राष्ट्रले आफ्नो प्रभुत्व जमाउने प्रयास जारी रहेको अवस्थामा साना राष्ट्रले झेल्नुपरेको कठिनाइ अन्त्य गर्न [&#8230;]",
+      "published": "2026-12-19T06:00:50+00:00",
+      "source": "Khabarhub",
       "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/397112/conversions/PM-original.jpg",
+      "image": "",
       "related_sources": [
+        "Khabarhub",
+        "Ratopati",
         "Gorkhapatra Online"
       ],
-      "id": "30689e33b73a427b",
-      "source_count": 1,
-      "verified": false,
+      "id": "63d9b9d82226e0ed",
+      "source_count": 3,
+      "verified": true,
       "local": false,
-      "score": 112.3,
-      "story_size": 1,
-      "image_local": "images/news_b36378796252815a24b5.jpg"
+      "score": 142.9,
+      "story_size": 3
     },
     {
-      "title": "स्वास्थ्य बिमाको बढ्यो दायरा",
-      "link": "https://gorkhapatraonline.com/news/233193",
-      "description": "सरोज ढुङ्गेलकाठमाडौँ, पुस ४ गते । स्वास्थ्य बिमा कार्यक्रमको दायरा बढे पनि नयाँ सदस्य थपिने क्रम घट्दै गएको छ । स्वास्थ्य बिमा कार्यक्रममा सहभागी भएका नागरिकलाई नियमित नवीकरण गराएर...",
-      "published": "2026-12-19T06:36:51+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "business",
-      "image": "https://gorkhapatraonline.com/storage/media/397111/conversions/Health-insurance-kailali-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "af678c8752a590fe",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.1,
-      "story_size": 1,
-      "image_local": "images/news_e2e9b465f9bd204a676c.jpg"
-    },
-    {
-      "title": "तराईका धेरै स्थानमा हुस्सु लाग्ने, हिमाली क्षेत्रमा बादल",
-      "link": "https://www.thahakhabar.com/detail/313912",
+      "title": "फेवातालमा तेस्रो नेपाल–चीन मैत्री ड्रागन बोट रेस, विजेतालाई ९ लाख",
+      "link": "https://www.thahakhabar.com/detail/313925",
       "description": "",
-      "published": "2026-12-19T06:36:18+05:45",
+      "published": "2026-12-19T12:00:41+05:45",
       "source": "Thaha Khabar",
-      "category": "politics",
-      "image": "https://www.thahakhabar.com/uploads/posts/kathmandu-8-1769324432.jpg",
+      "category": "world",
+      "image": "https://www.thahakhabar.com/uploads/posts/fewa-boating-1797660072.jpg",
       "related_sources": [
-        "Thaha Khabar"
+        "Thaha Khabar",
+        "Ratopati"
       ],
-      "id": "9630f416c5a4ad4e",
-      "source_count": 1,
-      "verified": false,
+      "id": "b14e46daaf1a36da",
+      "source_count": 2,
+      "verified": true,
       "local": false,
-      "score": 112.0,
-      "story_size": 1,
-      "image_local": "images/news_1bbf0d3ba550fc287da7.jpg"
+      "score": 136.9,
+      "story_size": 2,
+      "image_local": "images/news_ea3c22cda41498997346.jpg"
     },
     {
-      "title": "स्वास्थ्य उत्पादनको गुणस्तर र प्रविधिबारे जानकारी दिन फार्मा एक्स्पो",
-      "link": "https://gorkhapatraonline.com/news/233190",
-      "description": "काठमाडौं, पुस ४ गते । औषधी तथा स्वास्थ्यसम्बन्धी उत्पादनको गुणस्तर, प्रविधि र उपयोगिताबारे उपभोक्तालाई प्रत्यक्ष जानकारी दिने उद्देश्यसहित पाँचौँ नेपाल फार्मा एन्ड हेल्थ इन्टरनेसनल...",
-      "published": "2026-12-19T06:30:02+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "tech",
-      "image": "https://gorkhapatraonline.com/storage/media/397108/conversions/1797603859126-original.jpg",
+      "title": "बीएफए शो–२०२६ : कलामा बोल्दैछन् नयाँ पुस्ताका कथा र पहिचान (तस्बिर)",
+      "link": "https://khabarhub.com/2026/19/1059688/",
+      "description": "काठमाडौँ– बुङ्गमतीको सांस्कृतिक सम्पदादेखि व्यक्तिगत स्मृति, समुदायको पहिचान र सामाजिक सम्बन्धसम्मका विषयलाई कलामा उतार्दै सिर्जना कलेज अफ फाइन आर्ट्सका विद्यार्थीले आफ्नो चारवर्षे सिर्जनात्मक यात्रालाई सार्वजनिक गरेका छन् । कुनै चित्रमा बाल्यकालको सम्झना छ, कुनै मूर्तिमा बाबुको निःस्वार्थ माया । कतै रातो मच्छिन्द्रनाथको जात्राका दृश्य अभिलेख गरिएका छन् त कतै पुस्तौँदेखि हस्तान्तरण हुँदै आएको सांस्कृतिक परम्परा [&#8230;]",
+      "published": "2026-12-19T05:47:29+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
       "related_sources": [
-        "Gorkhapatra Online"
+        "Khabarhub",
+        "Ratopati"
       ],
-      "id": "300ae4a93166f163",
-      "source_count": 1,
-      "verified": false,
+      "id": "2c1079b3d236f91e",
+      "source_count": 2,
+      "verified": true,
       "local": false,
-      "score": 111.6,
-      "story_size": 1,
-      "image_local": "images/news_65635c8446ac43dcf7c7.jpg"
+      "score": 132.0,
+      "story_size": 2
     },
     {
-      "title": "अलैँचीले भित्र्यायो चौँतिस करोड",
-      "link": "https://gorkhapatraonline.com/news/233189",
-      "description": "नवीनराज कुइँकेललमजुङ, पुस ४ गते । ‘कालो सुन’ भनेर चिनिने अलैँची बिक्रीबाट लमजुङका किसानले ३४ करोड २० लाख रुपैयाँ आम्दानी गरेका छन् । गत वर्षभन्दा १० करोड रुपैयाँभन्दा बढी आम्दानी भ...",
-      "published": "2026-12-19T06:27:39+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "business",
-      "image": "https://gorkhapatraonline.com/storage/media/397107/conversions/Untitled-1-original.jpg",
+      "title": "कञ्चनपुरमा साथीले चलाएको गोली लागेर एक जनाको मृत्यु",
+      "link": "https://kendrabindu.com/nigrani/585072/",
+      "description": "कञ्चनपुर । कञ्चनपुरमा साथीले चलाएको गोली लागेर एक जनाको मृत्यु भएको छ । जिल्लाको कृष्णपुर नगरपालिका–४ स्थित सिस्ने सामुदायिक वनमा शुक्रबार साँझ सिकार खेल्न गएका बेला सँगै गएका साथीले चलाएको गोली लागेर ४० वर्षीय बलबहादुर थापाको मृत्यु भएको जिल्ला प्रहरी कार्यालय कञ्चनपुरका प्रहरी प्रमुख नेत्रमणि गिरीले जानकारी दिए । गोली लागेर घाइते भएका थापाको शुक्रबार [&#8230;]",
+      "published": "2026-12-19T05:26:44+00:00",
+      "source": "Kendrabindu",
+      "category": "nepal",
+      "image": "",
       "related_sources": [
-        "Gorkhapatra Online"
+        "Kendrabindu",
+        "Khabarhub"
       ],
-      "id": "d63299c1c3714c66",
-      "source_count": 1,
-      "verified": false,
+      "id": "5135ce45298d0a2d",
+      "source_count": 2,
+      "verified": true,
       "local": false,
-      "score": 111.4,
-      "story_size": 1,
-      "image_local": "images/news_da6b7c4011a2e7607ed4.jpg"
+      "score": 130.6,
+      "story_size": 2
+    },
+    {
+      "title": "आईसीसी क्रिकेट वरीयतामा नेपालको स्थान सुधार",
+      "link": "https://baahrakhari.com/detail/510579",
+      "description": "",
+      "published": "2026-12-19T10:52:24+05:45",
+      "source": "Baahrakhari",
+      "category": "sports",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari",
+        "Khabarhub"
+      ],
+      "id": "9f32fe43982ee642",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 129.4,
+      "story_size": 2
+    },
+    {
+      "title": "टुरिजम सिस्टरहुड एसोसिएसन नेपालको अध्यक्षमा रञ्जित",
+      "link": "https://khabarhub.com/2026/19/1059678/",
+      "description": "काठमाडौँ- पर्यटन क्षेत्रमा कार्यरत महिला पर्यटन व्यवसायीको संस्था टुरिजम सिस्टरहुड नेपाल एसोसिएसन (टीएसएनए)को अध्यक्षमा रोजिना रञ्जित निर्वाचित भएकी छिन् । एसोसिएसनको आठौँ वार्षिक साधारणसभाले रञ्जितको अध्यक्षतामा नौ सदस्यीय नयाँ कार्यसमिति निर्वाचित गरेको हो । कार्यसमितिको उपाध्यक्षमा पावना श्रेष्ठ, महासचिवमा बेन्जु मुखिया, कोषाध्यक्षमा केबिना अधिकारी, सचिवमा प्रज्ञा शर्मा र सहकोषाध्यक्षमा हेमा श्रेष्ठ निर्वाचितभएको एसोसिएसनकी पूर्वअध्यक्ष अनुपा [&#8230;]",
+      "published": "2026-12-19T04:35:47+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "Ratopati"
+      ],
+      "id": "53e0e098968af0ab",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 127.3,
+      "story_size": 2
+    },
+    {
+      "title": "तिलौराकोटमा प्लास्टिक तथा सुर्तीजन्य पदार्थको प्रयोग र बिक्रीमा प्रतिबन्ध",
+      "link": "https://khabarhub.com/2026/19/1059669/",
+      "description": "कपिलवस्तु- प्राचीन कपिलवस्तु अर्थात् शाक्य गणराज्यको राजधानी सहर तिलौराकोट संरक्षित स्मारक क्षेत्रमा प्लास्टिकजन्य तथा सुर्तीजन्य पदार्थको प्रयोग र बिक्री वितरणमा प्रतिबन्ध लगाइएको छ । लुम्बिनी विकास कोषले सार्वजनिक सूचना जारी गर्दै सोमबारदेखि लागू हुने गरी तिलौराकोट संरक्षित स्मारक क्षेत्रभित्र प्लास्टिकजन्य तथा सुर्तीजन्य पदार्थको प्रयोग र बिक्री वितरणमा पूर्ण प्रतिबन्ध लगाएको हो । स्मारक क्षेत्रको संरक्षण [&#8230;]",
+      "published": "2026-12-19T04:25:00+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "Ratopati"
+      ],
+      "id": "2226c888a2c57787",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 126.5,
+      "story_size": 2
     }
   ],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. काठमाडौँका यी क्षेत्रमा विद्युत सेवा अवरुद्ध हुने (तालिकासहित)\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/612736/electricity-service-to-be-disrupted-in-these-areas-of-kathmandu-with-table\n\n2. खप्तडका तपस्वी शिवनाथ\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233195\n\n3. पोखरामा आजदेखि ड्रागन बोट रेस\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/612735/dragon-boat-race-in-pokhara-from-today\n\n4. प्रधानमन्त्री शाहद्वारा राष्ट्रसङ्घका महासचिवसँग नेपाली शान्ति सैनिकको मृत्युबारे टेलिफोन संवाद\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233194\n\n5. स्वास्थ्य बिमाको बढ्यो दायरा\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233193\n\n6. तराईका धेरै स्थानमा हुस्सु लाग्ने, हिमाली क्षेत्रमा बादल\nस्रोत: Thaha Khabar\nhttps://www.thahakhabar.com/detail/313912\n\n7. स्वास्थ्य उत्पादनको गुणस्तर र प्रविधिबारे जानकारी दिन फार्मा एक्स्पो\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233190\n\n8. अलैँचीले भित्र्यायो चौँतिस करोड\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233189\n\n— I Am From Hetauda"
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. धुलिखेल–खावा सडक पुस ६ देखि बन्द गरिँदै\nस्रोत: Khabarhub, Ratopati, Kendrabindu\nhttps://khabarhub.com/2026/19/1059709/\n\n2. विश्वमा शान्तिको सन्देश दिन नेपालको अग्रणी भूमिका आवश्यक : राष्ट्रपति पौडेल\nस्रोत: Khabarhub, Ratopati, Gorkhapatra Online\nhttps://khabarhub.com/2026/19/1059706/\n\n3. फेवातालमा तेस्रो नेपाल–चीन मैत्री ड्रागन बोट रेस, विजेतालाई ९ लाख\nस्रोत: Thaha Khabar, Ratopati\nhttps://www.thahakhabar.com/detail/313925\n\n4. बीएफए शो–२०२६ : कलामा बोल्दैछन् नयाँ पुस्ताका कथा र पहिचान (तस्बिर)\nस्रोत: Khabarhub, Ratopati\nhttps://khabarhub.com/2026/19/1059688/\n\n5. कञ्चनपुरमा साथीले चलाएको गोली लागेर एक जनाको मृत्यु\nस्रोत: Kendrabindu, Khabarhub\nhttps://kendrabindu.com/nigrani/585072/\n\n6. आईसीसी क्रिकेट वरीयतामा नेपालको स्थान सुधार\nस्रोत: Baahrakhari, Khabarhub\nhttps://baahrakhari.com/detail/510579\n\n7. टुरिजम सिस्टरहुड एसोसिएसन नेपालको अध्यक्षमा रञ्जित\nस्रोत: Khabarhub, Ratopati\nhttps://khabarhub.com/2026/19/1059678/\n\n8. तिलौराकोटमा प्लास्टिक तथा सुर्तीजन्य पदार्थको प्रयोग र बिक्रीमा प्रतिबन्ध\nस्रोत: Khabarhub, Ratopati\nhttps://khabarhub.com/2026/19/1059669/\n\n— I Am From Hetauda"
 }
