@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:19:25.759581+00:00",
+  "updated_at": "2026-12-19T20:27:23.478850+00:00",
   "sources": [
     "OnlineKhabar",
     "Setopati",
@@ -17,43 +17,25 @@
   "items": [
     {
       "title": "गृहमन्त्री गुरुङद्वारा बाढी प्रभावित क्षेत्रको अवलोकन",
-      "link": "https://khabarhub.com/2026/19/1059834/",
-      "description": "रसुवा &#8211; गृहमन्त्री सुधन गुरुङले भोटेकोशी बाढीबाट प्रभावित रसुवाका विभिन्न क्षेत्रको स्थलगत निरीक्षण गर्दै राहत, पुनर्वास तथा पुनर्निर्माणका कामलाई तीव्रता दिन निर्देशन दिएका छन् । बाढी प्रभावित क्षेत्रको भ्रमणपछि जिल्ला प्रशासन कार्यालयमा आयोजित छलफल कार्यक्रममा सहभागी हुँदै मन्त्री गुरुङले क्षतिग्रस्त भौतिक पूर्वाधारको पुनर्निर्माण र घरबारविहीन परिवारको पुनर्वासका लागि सरकारले आवश्यक सहयोग गर्ने प्रतिबद्धता जनाएका हुन् [&#8230;]",
-      "published": "2026-12-19T16:16:37+00:00",
-      "source": "Khabarhub",
+      "link": "https://gorkhapatraonline.com/news/233294",
+      "description": "रसुवा, पुस ४ गते । गृहमन्त्री सुदन गुरुङले भोटेकोशी बाढी प्रभावित रसुवा जिल्लाका विभिन्न स्थानको स्थलगत भ्रमण गरी राहत तथा पुनर्निर्माणका क्षेत्रमा भइरहेका कामको प्रगतिबारे जानकारी...",
+      "published": "2026-12-19T23:19:52+05:45",
+      "source": "Gorkhapatra Online",
       "category": "politics",
-      "image": "",
+      "image": "https://gorkhapatraonline.com/storage/media/397253/conversions/1000130598-original.jpg",
       "related_sources": [
+        "Gorkhapatra Online",
         "Khabarhub",
         "Ratopati",
         "Thaha Khabar"
       ],
-      "id": "6354e57d3dc9e404",
-      "source_count": 3,
+      "id": "c0a694bbcabc9bc8",
+      "source_count": 4,
       "verified": true,
       "local": false,
-      "score": 139.8,
-      "story_size": 3
-    },
-    {
-      "title": "प्राकृतिक स्रोतको उपयोगमा रहेका कानुनी जटिलता हटाउँछौँ : मन्त्री चौधरी",
-      "link": "https://www.thahakhabar.com/detail/313956",
-      "description": "",
-      "published": "2026-12-19T22:16:59+05:45",
-      "source": "Thaha Khabar",
-      "category": "politics",
-      "image": "https://www.thahakhabar.com/uploads/posts/Minister-chaudari-1797697597.jpg",
-      "related_sources": [
-        "Thaha Khabar",
-        "Gorkhapatra Online"
-      ],
-      "id": "9b55cc112e2b02ba",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 133.9,
-      "story_size": 2,
-      "image_local": "images/news_607531fdc0517ed5d4f6.jpg"
+      "score": 145.5,
+      "story_size": 4,
+      "image_local": "images/news_7d4589bc0416e0eb7f15.jpg"
     },
     {
       "title": "एमाले मकवानपुरका ६ पालिकामा सर्वसम्मत नेतृत्व",
@@ -70,7 +52,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 129.8,
+      "score": 117.3,
       "story_size": 1,
       "image_local": "images/news_162b01adecff56c94e44.webp"
     },
@@ -89,7 +71,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 127.8,
+      "score": 115.3,
       "story_size": 1,
       "image_local": "images/news_f21a3e073833ce931a67.webp"
     },
@@ -109,7 +91,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 124.4,
+      "score": 111.9,
       "story_size": 2,
       "image_local": "images/news_600495cc29baeefd8725.jpg"
     },
@@ -129,7 +111,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 123.5,
+      "score": 111.0,
       "story_size": 2,
       "image_local": "images/news_47f052a2696e4cfa43cb.jpg"
     },
@@ -148,7 +130,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 122.1,
+      "score": 109.5,
       "story_size": 1
     },
     {
@@ -166,9 +148,28 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 119.2,
+      "score": 106.7,
       "story_size": 1,
       "image_local": "images/news_d86cf797a11ee923723e.jpg"
+    },
+    {
+      "title": "१२ बजे १२ समाचार : खोकनाको १० वर्षे विवाद टुङ्गिने चरणमा, दूधको मूल्य वृद्धिले उपभोक्तालाई भार",
+      "link": "https://www.ratopati.com/story/612888/12-oclock-12-news-khokanas-10-year-dispute-nears-conclusion-milk-price-hike-burdens-consumers",
+      "description": "काठमाडौँ । आज मिति २०८३ साल पुस महिनाको ४ गते शनिबार । आज दिनभरका मुख्यमुख्य घटनाक्रमसहित रातोपाटीको रात्रिकालीन प्रस्तुती ‘रातोपाटी ब्रिफिङ’ मा १२ बजे १२ समाचार लिएर हाजिर भएका छौँ– १. रवि लामिछानेको मुद्दा फिर्ता विवाद राष्ट्रिय",
+      "published": "2026-12-19T18:14:00+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/cover-recovered-recovered_5LELETPpPD.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "243599ca81d61893",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 104.1,
+      "story_size": 1,
+      "image_local": "images/news_7881452f389b48390875.webp"
     },
     {
       "title": "भीमफेदी दुर्घटना अपडेट : एक जनाको मृत्यु, तीन घाइते",
@@ -185,7 +186,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 116.4,
+      "score": 103.9,
       "story_size": 1,
       "image_local": "images/news_0dac77b147eaf296715a.webp"
     },
@@ -204,8 +205,160 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 115.1,
+      "score": 102.5,
       "story_size": 1
+    },
+    {
+      "title": "कुरियर सेवालाई व्यवस्थित गर्न छुट्टै नियामक निकाय गठन गर्न माग [भिडियो]",
+      "link": "https://nepalsamaya.com/detail/148645",
+      "description": "",
+      "published": "2026-12-19T23:28:34+05:45",
+      "source": "Nepal Samaya",
+      "category": "nepal",
+      "image": "https://nepalsamaya.com/uploads/posts/photo-7_b1394688-1797702207.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "420c85a3d70fb503",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 102.1,
+      "story_size": 1,
+      "image_local": "images/news_15610ba89a438ece4fb8.jpg"
+    },
+    {
+      "title": "गैरदलीय स्थानीय तह निर्वाचनको माग, यही निर्वाचनबाट व्यवस्था गर्नुपर्ने [भिडियो]",
+      "link": "https://nepalsamaya.com/detail/148644",
+      "description": "",
+      "published": "2026-12-19T23:27:21+05:45",
+      "source": "Nepal Samaya",
+      "category": "politics",
+      "image": "https://nepalsamaya.com/uploads/posts/photo-13_54d3d333-1797702132.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "f7f34c7e57452f2b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 102.0,
+      "story_size": 1,
+      "image_local": "images/news_e9086c3b293f27f59867.jpg"
+    },
+    {
+      "title": "लेखापढी व्यवसाय विस्थापित गर्ने सरकारी योजना स्वीकार्य हुँदैन : बार अध्यक्ष मिश्र [भिडियो]",
+      "link": "https://nepalsamaya.com/detail/148643",
+      "description": "",
+      "published": "2026-12-19T23:26:20+05:45",
+      "source": "Nepal Samaya",
+      "category": "politics",
+      "image": "https://nepalsamaya.com/uploads/posts/photo-35_5c0d4073-1797702072.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "0e70f2da4aef9928",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 102.0,
+      "story_size": 1,
+      "image_local": "images/news_5753b9262dc624884829.jpg"
+    },
+    {
+      "title": "दुर्गा प्रसाईँको नयाँ भिडिओ सार्वजनिक, बालेनको राजनीतिक उदयमा अमेरिकी संलग्नता रहेको दाबी! [भिडियो]",
+      "link": "https://nepalsamaya.com/detail/148642",
+      "description": "",
+      "published": "2026-12-19T23:25:22+05:45",
+      "source": "Nepal Samaya",
+      "category": "politics",
+      "image": "https://nepalsamaya.com/uploads/posts/Durga_21779455962-1791284787.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "6731bfccbe3284c9",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.9,
+      "story_size": 1,
+      "image_local": "images/news_98ba76faa7b6bb591896.jpg"
+    },
+    {
+      "title": "मन्त्री मेहताद्वारा सघन उपचार कक्ष उद्घाटन",
+      "link": "https://gorkhapatraonline.com/news/233295",
+      "description": "कास्की, पुस ४ गते । स्वास्थ्य तथा खाद्य स्वच्छतामन्त्री निशा मेहताले पोखरा स्वास्थ्य विज्ञान प्रतिष्ठानअन्तर्गतको पश्चिमाञ्चल क्षेत्रीय अस्पतालको विस्तारित सघन उपचार कक्ष (आइसियु)...",
+      "published": "2026-12-19T23:24:47+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "politics",
+      "image": "https://gorkhapatraonline.com/storage/media/397254/conversions/963932968_1803850348411926_3129296928555228045_n-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "3db842e1a0fb8516",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.8,
+      "story_size": 1,
+      "image_local": "images/news_685d06020002ce326206.jpg"
+    },
+    {
+      "title": "तिब्बतसँग जोडिएको नाक्चेलाग्ना हाटबजार नखुल्दा स्थानीय मर्कामा, सडक निर्माण पनि सुस्त [भिडियो]",
+      "link": "https://nepalsamaya.com/detail/148641",
+      "description": "",
+      "published": "2026-12-19T23:24:34+05:45",
+      "source": "Nepal Samaya",
+      "category": "business",
+      "image": "https://nepalsamaya.com/uploads/posts/photo-30_34a89a6c-1797701967.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "58be9dad1379a896",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.8,
+      "story_size": 1,
+      "image_local": "images/news_5b25087580ca8dfa372e.jpg"
+    },
+    {
+      "title": "प्रहरीमा जागिर लगाइदिने भनी रकम ठगी गर्ने पक्राउ",
+      "link": "https://gorkhapatraonline.com/news/233293",
+      "description": "सिराज खानबाँके, पुस ४ गते । नेपाल प्रहरीमा जागिर लगाइदिने प्रलोभन देखाउँदै एक लाख ७५ हजार रुपैयाँ ठगी गरेको आरोपमा बाँकेको कोहलपुरबाट एक युवक पक्राउ परेका छन् ।पक्राउ पर्नेमा जिल्ल...",
+      "published": "2026-12-19T23:12:28+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "society",
+      "image": "https://gorkhapatraonline.com/storage/media/397252/conversions/police-jagir-lagaune-bhani-thagi-garne-pakaru-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "4dfbff052b19455b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.0,
+      "story_size": 1,
+      "image_local": "images/news_8eb99095a06f252950a0.jpg"
+    },
+    {
+      "title": "पाल्पा गोल्डकप : उद्घाटन खेलमा पुलिस क्लब विजयी",
+      "link": "https://gorkhapatraonline.com/news/233292",
+      "description": "इमान सिं रानारामपुर (पाल्पा), पुस ४ गते । दोस्रो संस्करणको कर्णेल उजिरसिंह ‘पाल्पा गोल्डकप’ फुटबल प्रतियोगितामा नेपाल पुलिस क्लबले विजयी यात्रा सुरुवात गरेक‍ो छ । तानसेनस्थित टुँडि...",
+      "published": "2026-12-19T23:05:31+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/397251/conversions/IMG-20261219-WA0015-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "a0387f357a9503fa",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 100.6,
+      "story_size": 1,
+      "image_local": "images/news_1c5cdb705c4e02c8ea49.jpg"
     },
     {
       "title": "थ्रीस्टारलाई हराउँदै सलहेश फाइनल प्रवेश",
@@ -222,7 +375,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.7,
+      "score": 100.2,
       "story_size": 1,
       "image_local": "images/news_ef2b5a8ba987b763d99a.jpg"
     },
@@ -241,7 +394,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.2,
+      "score": 99.7,
       "story_size": 1,
       "image_local": "images/news_21e091ce3d61b75a79ef.jpg"
     },
@@ -260,7 +413,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 111.4,
+      "score": 98.9,
       "story_size": 1,
       "image_local": "images/news_83c784d9bd7170f316e5.webp"
     },
@@ -279,7 +432,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 111.2,
+      "score": 98.7,
       "story_size": 1,
       "image_local": "images/news_e87fdcdb379e49a135c5.jpg"
     },
@@ -298,7 +451,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.8,
+      "score": 98.2,
       "story_size": 1,
       "image_local": "images/news_85b90b64b2c462276e0d.jpg"
     },
@@ -317,7 +470,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.5,
+      "score": 98.0,
       "story_size": 1,
       "image_local": "images/news_cb1592e0ddb462a68f35.jpg"
     },
@@ -336,9 +489,28 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.1,
+      "score": 97.6,
       "story_size": 1,
       "image_local": "images/news_96ceb22c631db8aff6ab.jpg"
+    },
+    {
+      "title": "प्राकृतिक स्रोतको उपयोगमा रहेका कानुनी जटिलता हटाउँछौँ : मन्त्री चौधरी",
+      "link": "https://www.thahakhabar.com/detail/313956",
+      "description": "",
+      "published": "2026-12-19T22:16:59+05:45",
+      "source": "Thaha Khabar",
+      "category": "politics",
+      "image": "https://www.thahakhabar.com/uploads/posts/Minister-chaudari-1797697597.jpg",
+      "related_sources": [
+        "Thaha Khabar"
+      ],
+      "id": "9b55cc112e2b02ba",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 97.3,
+      "story_size": 1,
+      "image_local": "images/news_607531fdc0517ed5d4f6.jpg"
     },
     {
       "title": "राष्ट्रसङ्घको नेतृत्वमा हुने स्वतन्त्र र निष्पक्ष अनुसन्धानमा सहयोग गर्न सिरियासँग आग्रह",
@@ -355,7 +527,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.6,
+      "score": 97.1,
       "story_size": 1,
       "image_local": "images/news_ea2b14ff015b1f1ab3eb.jpg"
     },
@@ -374,7 +546,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.1,
+      "score": 96.5,
       "story_size": 1
     },
     {
@@ -392,7 +564,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.1,
+      "score": 96.5,
       "story_size": 1,
       "image_local": "images/news_d42536f6cc4d94a85cdb.jpg"
     },
@@ -411,7 +583,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.0,
+      "score": 96.5,
       "story_size": 1,
       "image_local": "images/news_d41ce180e16f0472dc52.webp"
     },
@@ -430,27 +602,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.7,
+      "score": 96.2,
       "story_size": 1
-    },
-    {
-      "title": "हिमालयको जलवायु सङ्कट विश्वकै साझा चुनौती",
-      "link": "https://gorkhapatraonline.com/news/233284",
-      "description": "गोरखापत्र अनलाइनकाठमाडौं, पुस ४ गते । हिमाली क्षेत्रमा जलवायु परिवर्तनको प्रभाव, जलवायु न्याय तथा भोटेकोशी–त्रिशूली विपद्सम्बन्धी संसदीय विशेष समितिका सभापति गणेश पराजुलीले हिमालय...",
-      "published": "2026-12-19T21:53:25+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "world",
-      "image": "https://gorkhapatraonline.com/storage/media/397240/conversions/parajuli-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "9e42f580c75dd4d8",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 108.3,
-      "story_size": 1,
-      "image_local": "images/news_807d5232258eb57feaa0.jpg"
     },
     {
       "title": "ठेकेदारलाई उल्टो पार्न मन्त्रीको निर्देशन, सरकार छाडा भएको प्रचण्डको आरोप",
@@ -467,7 +620,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.7,
+      "score": 95.2,
       "story_size": 1,
       "image_local": "images/news_f5171dca00b8cda76a27.jpg"
     },
@@ -486,7 +639,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.9,
+      "score": 94.4,
       "story_size": 1
     },
     {
@@ -504,7 +657,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.9,
+      "score": 94.4,
       "story_size": 1,
       "image_local": "images/news_3676cc61db17ec1d4305.jpg"
     },
@@ -523,7 +676,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.7,
+      "score": 93.2,
       "story_size": 1,
       "image_local": "images/news_489f391b5792637c79e9.jpg"
     },
@@ -542,7 +695,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.6,
+      "score": 93.1,
       "story_size": 1
     },
     {
@@ -560,7 +713,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.3,
+      "score": 92.8,
       "story_size": 1,
       "image_local": "images/news_fc745aabb1d8bbf7d877.jpg"
     },
@@ -579,7 +732,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.1,
+      "score": 92.5,
       "story_size": 1
     },
     {
@@ -597,7 +750,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.9,
+      "score": 92.4,
       "story_size": 1
     },
     {
@@ -615,7 +768,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.1,
+      "score": 91.6,
       "story_size": 1
     },
     {
@@ -633,7 +786,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.0,
+      "score": 91.5,
       "story_size": 1
     },
     {
@@ -651,7 +804,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.9,
+      "score": 91.4,
       "story_size": 1
     },
     {
@@ -669,7 +822,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.9,
+      "score": 91.3,
       "story_size": 1
     },
     {
@@ -687,7 +840,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.8,
+      "score": 91.3,
       "story_size": 1
     },
     {
@@ -705,7 +858,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.7,
+      "score": 91.2,
       "story_size": 1
     },
     {
@@ -723,7 +876,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.7,
+      "score": 91.1,
       "story_size": 1
     },
     {
@@ -741,7 +894,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.6,
+      "score": 91.1,
       "story_size": 1
     },
     {
@@ -759,7 +912,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.6,
+      "score": 91.1,
       "story_size": 1
     },
     {
@@ -777,7 +930,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.6,
+      "score": 91.1,
       "story_size": 1
     },
     {
@@ -795,7 +948,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.5,
+      "score": 91.0,
       "story_size": 1
     },
     {
@@ -813,7 +966,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.7,
+      "score": 90.2,
       "story_size": 1,
       "image_local": "images/news_54c3dc58727ed32ebe1a.webp"
     },
@@ -832,27 +985,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.2,
+      "score": 89.7,
       "story_size": 1
-    },
-    {
-      "title": "इस्लामी सङ्घद्वारा ज्येष्ठ नागरिक सम्मान अभियान",
-      "link": "https://gorkhapatraonline.com/news/233283",
-      "description": "सिराज खानबाँके, पुस ४ गते । इस्लामी सङ्घ नेपालले ज्येष्ठ नागरिकप्रति सम्मान, सेवा र हेरचाहको भावना अभिवृद्धि गर्ने उद्देश्यले सात दिने देशव्यापी जनचेतनामूलक अभियान सञ्चालन गरेको छ...",
-      "published": "2026-12-19T20:14:06+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/397238/conversions/abhiyaan-bare-jankari-garaundai-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "d61745d34e13bb14",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 101.7,
-      "story_size": 1,
-      "image_local": "images/news_dec838c3b3e7ecc4ea43.jpg"
     },
     {
       "title": "लेखापढी व्यवसायीलाई विस्थापित गर्ने योजना बारलाई स्वीकार्य छैन : अध्यक्ष मिश्र",
@@ -869,7 +1003,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.6,
+      "score": 89.1,
       "story_size": 1,
       "image_local": "images/news_c328f6a48872a161cfc2.webp"
     },
@@ -888,28 +1022,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.4,
+      "score": 88.9,
       "story_size": 1,
       "image_local": "images/news_53119691479449f75457.webp"
-    },
-    {
-      "title": "क्यान्सर उपचार सेवा विस्तार गरिने",
-      "link": "https://gorkhapatraonline.com/news/233282",
-      "description": "काठमाडौं, पुस ४ गते । पोखरा र आसपासका जिल्लाका क्यान्सरपीडितले उपचारका लागि अन्यत्र धाउनुपर्ने बाध्यता कम गर्ने उद्देश्यले पोखरा स्वास्थ्य विज्ञान प्रतिष्ठानमा क्यान्सर उपचार सेवा...",
-      "published": "2026-12-19T20:06:54+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/397236/conversions/IMG-20261219-WA0065-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "d2f3c1f35b7385b3",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 101.2,
-      "story_size": 1,
-      "image_local": "images/news_751a8ec9c983736b37f6.jpg"
     },
     {
       "title": "सिरिया पुगेर परराष्ट्रमन्त्रीले गरे राष्ट्रपति र विदेशमन्त्रीसँग छुट्टाछुट्टै भेटवार्ता",
@@ -926,7 +1041,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.1,
+      "score": 88.6,
       "story_size": 1
     },
     {
@@ -944,7 +1059,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.1,
+      "score": 88.6,
       "story_size": 1
     },
     {
@@ -962,7 +1077,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.0,
+      "score": 88.5,
       "story_size": 1
     },
     {
@@ -980,7 +1095,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.8,
+      "score": 88.3,
       "story_size": 1
     },
     {
@@ -998,7 +1113,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.8,
+      "score": 88.3,
       "story_size": 1,
       "image_local": "images/news_34d8ce0f9ea6d10f08d3.webp"
     },
@@ -1017,7 +1132,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.7,
+      "score": 88.2,
       "story_size": 1,
       "image_local": "images/news_f6e299294035174e5d24.webp"
     },
@@ -1036,7 +1151,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.7,
+      "score": 88.1,
       "story_size": 1,
       "image_local": "images/news_56c96e800d37028a40b0.jpg"
     },
@@ -1055,7 +1170,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.6,
+      "score": 88.0,
       "story_size": 1,
       "image_local": "images/news_947ab1ad8aaa1653a1bd.webp"
     },
@@ -1074,7 +1189,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.4,
+      "score": 87.9,
       "story_size": 1
     },
     {
@@ -1092,7 +1207,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.3,
+      "score": 87.7,
       "story_size": 1
     },
     {
@@ -1110,7 +1225,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.3,
+      "score": 87.7,
       "story_size": 1,
       "image_local": "images/news_968e2f5456e5cf33b994.webp"
     },
@@ -1129,7 +1244,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.0,
+      "score": 87.5,
       "story_size": 1
     },
     {
@@ -1147,7 +1262,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.0,
+      "score": 87.5,
       "story_size": 1,
       "image_local": "images/news_d29273dff8d5627d0c1f.jpg"
     },
@@ -1166,7 +1281,25 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.9,
+      "score": 87.4,
+      "story_size": 1
+    },
+    {
+      "title": "रेलमार्ग प्रभावितलाई छिट्टै मुआब्जा वितरण गरिनेछ : मन्त्री लम्साल",
+      "link": "https://khabarhub.com/2026/19/1059824/",
+      "description": "झापा – पूर्वाधार विकासमन्त्री सुनिल लम्सालले प्रस्तावित पूर्व-पश्चिम विद्युतीय रेलमार्ग प्रभावित क्षेत्रको जग्गाको मुआब्जा निर्धारण गरी छिट्टै वितरण सुरु गरिने बताएका छन् । अधिग्रहणमा परेर लामो समयदेखि मुआब्जा नपाएका पीडित परिवारहरूसँग आज आयोजित छलफलमा मन्त्री लम्सालले कानुनले निर्धारण गरेबमोजिम मुआब्जा दिन सरकार प्रतिबद्ध रहेको स्पष्ट पारे । उनका अनुसार मुआब्जा वितरणका लागि सरकारले रु एक [&#8230;]",
+      "published": "2026-12-19T14:45:15+00:00",
+      "source": "Khabarhub",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "76b1170fa360294f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 87.2,
       "story_size": 1
     },
     {
@@ -1184,27 +1317,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.8,
+      "score": 87.2,
       "story_size": 1,
       "image_local": "images/news_e0a37454b6c34cc400c3.webp"
-    },
-    {
-      "title": "रेलमार्ग प्रभावितलाई छिट्टै मुआब्जा वितरण गरिनेछ : मन्त्री लम्साल",
-      "link": "https://khabarhub.com/2026/19/1059824/",
-      "description": "झापा – पूर्वाधार विकासमन्त्री सुनिल लम्सालले प्रस्तावित पूर्व-पश्चिम विद्युतीय रेलमार्ग प्रभावित क्षेत्रको जग्गाको मुआब्जा निर्धारण गरी छिट्टै वितरण सुरु गरिने बताएका छन् । अधिग्रहणमा परेर लामो समयदेखि मुआब्जा नपाएका पीडित परिवारहरूसँग आज आयोजित छलफलमा मन्त्री लम्सालले कानुनले निर्धारण गरेबमोजिम मुआब्जा दिन सरकार प्रतिबद्ध रहेको स्पष्ट पारे । उनका अनुसार मुआब्जा वितरणका लागि सरकारले रु एक [&#8230;]",
-      "published": "2026-12-19T14:45:15+00:00",
-      "source": "Khabarhub",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "76b1170fa360294f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 99.7,
-      "story_size": 1
     },
     {
       "title": "सिरिया पुगेर परराष्ट्रमन्त्रीले भने- नेपाली शान्ति मिसनमाथि भएको हमला सह्य छैन",
@@ -1221,7 +1336,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.6,
+      "score": 87.1,
       "story_size": 1
     },
     {
@@ -1239,7 +1354,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.3,
+      "score": 86.8,
       "story_size": 1,
       "image_local": "images/news_9d55d8efc74b2a360631.jpg"
     },
@@ -1258,7 +1373,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.2,
+      "score": 86.6,
       "story_size": 1,
       "image_local": "images/news_f9434c55f0e16082980d.webp"
     },
@@ -1277,7 +1392,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.8,
+      "score": 86.3,
       "story_size": 1,
       "image_local": "images/news_a9e694202c93f679ecbf.webp"
     },
@@ -1296,7 +1411,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.7,
+      "score": 86.2,
       "story_size": 1,
       "image_local": "images/news_9c89b616542a2bdb8269.webp"
     },
@@ -1315,7 +1430,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.5,
+      "score": 85.9,
       "story_size": 1
     },
     {
@@ -1333,7 +1448,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.1,
+      "score": 85.5,
       "story_size": 1,
       "image_local": "images/news_00eb746a4b436da2ada3.webp"
     },
@@ -1352,7 +1467,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.9,
+      "score": 85.4,
       "story_size": 1
     },
     {
@@ -1370,7 +1485,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.6,
+      "score": 85.0,
       "story_size": 1
     },
     {
@@ -1388,7 +1503,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.2,
+      "score": 84.7,
       "story_size": 1
     },
     {
@@ -1406,9 +1521,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.8,
-      "story_size": 1,
-      "image_local": "images/news_fa0d686f0554d995ece8.webp"
+      "score": 84.3,
+      "story_size": 1
     },
     {
       "title": "वडाध्यक्ष र सरकारी कर्मचारीसहित आठ जना जुवा खालबाट पक्राउ",
@@ -1425,28 +1539,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.8,
-      "story_size": 1,
-      "image_local": "images/news_a5de06c472a46f7bb414.webp"
-    },
-    {
-      "title": "लामो समयदेखि रोकिएको तीन केबलकार परियोजना अघि बढाउने बाटो खुल्यो",
-      "link": "https://www.ratopati.com/story/612831/the-way-has-been-cleared-for-the-long-stalled-three-cable-car-projects-to-move-forward",
-      "description": "काठमाडौँ । लामो समयदेखि कानुनी अड्चनका कारण वातावरणीय प्रभाव मूल्याङ्कन (ईआईए) र प्रारम्भिक वातावरणीय परीक्षण (आईईई) प्रक्रियामै रोकिएर बसेका तीन ठुला केबलकार परियोजना अघि बढाउने बाटो खुलेको छ । सरकारको सिफारिसमा राष्ट्रपतिबाट जारी ‘लगानी सहजीकरण तथा",
-      "published": "2026-12-19T13:15:00+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/muktinath-cable-car_TTBir0zvRp.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "5aa7b886e94c20e6",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 96.7,
-      "story_size": 1,
-      "image_local": "images/news_b898e5d9c5de6781fa3e.webp"
+      "score": 84.2,
+      "story_size": 1
     },
     {
       "title": "सरकार स्वेच्छाचारी हुँदा त्यसलाई रोक्नुपर्ने संसद र अदालत कहाँ छन्?",
@@ -1463,7 +1557,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.0,
+      "score": 83.5,
       "story_size": 1
     },
     {
@@ -1481,7 +1575,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.9,
+      "score": 83.4,
       "story_size": 1
     },
     {
@@ -1499,7 +1593,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.9,
+      "score": 83.3,
       "story_size": 1
     },
     {
@@ -1517,7 +1611,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.6,
+      "score": 83.1,
       "story_size": 1
     },
     {
@@ -1535,7 +1629,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.1,
+      "score": 82.5,
       "story_size": 1
     },
     {
@@ -1553,7 +1647,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.5,
+      "score": 81.9,
       "story_size": 1
     },
     {
@@ -1571,7 +1665,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.3,
+      "score": 81.8,
       "story_size": 1
     },
     {
@@ -1589,7 +1683,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.8,
+      "score": 81.3,
       "story_size": 1
     },
     {
@@ -1607,7 +1701,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.6,
+      "score": 81.1,
       "story_size": 1
     },
     {
@@ -1625,7 +1719,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.5,
+      "score": 81.0,
       "story_size": 1
     },
     {
@@ -1643,7 +1737,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.1,
+      "score": 80.6,
       "story_size": 1
     },
     {
@@ -1661,25 +1755,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.8,
-      "story_size": 1
-    },
-    {
-      "title": "सन्ततिलाई गुणस्तरीय शिक्षा र रोजगारीमूलक सीप प्रदान गर्नु नै सहिदप्रतिको सच्चा सम्मान हो : माधवकुमार नेपाल",
-      "link": "https://nepalsamaya.com/detail/148633",
-      "description": "",
-      "published": "2026-12-19T17:59:40+05:45",
-      "source": "Nepal Samaya",
-      "category": "society",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-20_890b17b0-1797682461.jpg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "7dfd17c830c282c0",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 92.7,
+      "score": 80.3,
       "story_size": 1
     },
     {
@@ -1697,25 +1773,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.6,
-      "story_size": 1
-    },
-    {
-      "title": "ज्येष्ठ नागरिकलाई चित्त नदुखाई सक्रिय र प्रसन्न जीवन बिताउन ओलीको सुझाव",
-      "link": "https://nepalsamaya.com/detail/148632",
-      "description": "",
-      "published": "2026-12-19T17:56:11+05:45",
-      "source": "Nepal Samaya",
-      "category": "nepal",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-1_a3dd7c97-1797682237.jpg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "4edb54a63e342e0c",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 92.5,
+      "score": 80.0,
       "story_size": 1
     },
     {
@@ -1733,7 +1791,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.4,
+      "score": 79.9,
       "story_size": 1
     },
     {
@@ -1751,25 +1809,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.2,
-      "story_size": 1
-    },
-    {
-      "title": "कांग्रेसलाई जनतामुखी र गतिशील बनाउन महरको जोड, सरकारको कार्यशैलीप्रति आलोचना",
-      "link": "https://nepalsamaya.com/detail/148631",
-      "description": "",
-      "published": "2026-12-19T17:52:01+05:45",
-      "source": "Nepal Samaya",
-      "category": "politics",
-      "image": "https://nepalsamaya.com/uploads/posts/WhatsApp-Image-2026-12-19-at-5.04.45-PM-1797682003.jpeg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "f26b70f037c333c9",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 92.2,
+      "score": 79.7,
       "story_size": 1
     },
     {
@@ -1787,25 +1827,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.1,
-      "story_size": 1
-    },
-    {
-      "title": "१३ वर्षदेखि अलपत्र भेरी पुल निर्माणका लागि फेरि ठेक्का आह्वान",
-      "link": "https://nepalsamaya.com/detail/148630",
-      "description": "",
-      "published": "2026-12-19T17:47:58+05:45",
-      "source": "Nepal Samaya",
-      "category": "nepal",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-1_3ecf87d5-(1)-1797681764.jpeg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "a6809ab162c88ce6",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 91.9,
+      "score": 79.6,
       "story_size": 1
     },
     {
@@ -1823,7 +1845,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.7,
+      "score": 79.2,
       "story_size": 1
     },
     {
@@ -1841,7 +1863,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.5,
+      "score": 79.0,
       "story_size": 1
     },
     {
@@ -1859,7 +1881,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.2,
+      "score": 78.6,
       "story_size": 1
     },
     {
@@ -1877,7 +1899,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.9,
+      "score": 78.4,
       "story_size": 1
     },
     {
@@ -1895,7 +1917,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.6,
+      "score": 78.1,
       "story_size": 1
     },
     {
@@ -1913,7 +1935,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.4,
+      "score": 77.9,
       "story_size": 1
     },
     {
@@ -1931,7 +1953,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.1,
+      "score": 77.5,
       "story_size": 1
     },
     {
@@ -1949,7 +1971,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.7,
+      "score": 77.1,
       "story_size": 1
     },
     {
@@ -1967,7 +1989,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.9,
+      "score": 76.4,
       "story_size": 1
     },
     {
@@ -1985,7 +2007,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.6,
+      "score": 76.0,
       "story_size": 1
     },
     {
@@ -2003,7 +2025,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.8,
+      "score": 75.3,
       "story_size": 1
     },
     {
@@ -2021,7 +2043,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.1,
+      "score": 74.5,
       "story_size": 1
     },
     {
@@ -2039,7 +2061,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.5,
+      "score": 74.0,
       "story_size": 1
     },
     {
@@ -2057,7 +2079,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.3,
+      "score": 73.7,
       "story_size": 1
     },
     {
@@ -2075,7 +2097,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.5,
+      "score": 72.9,
       "story_size": 1
     },
     {
@@ -2093,7 +2115,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.2,
+      "score": 72.7,
       "story_size": 1
     },
     {
@@ -2111,7 +2133,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.7,
+      "score": 72.1,
       "story_size": 1
     },
     {
@@ -2129,7 +2151,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.4,
+      "score": 70.8,
       "story_size": 1
     },
     {
@@ -2147,7 +2169,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.0,
+      "score": 70.4,
       "story_size": 1
     },
     {
@@ -2165,7 +2187,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.7,
+      "score": 70.2,
       "story_size": 1
     },
     {
@@ -2183,7 +2205,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.9,
+      "score": 69.4,
       "story_size": 1
     },
     {
@@ -2201,7 +2223,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.2,
+      "score": 68.7,
       "story_size": 1
     },
     {
@@ -2219,7 +2241,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.8,
+      "score": 66.3,
       "story_size": 1
     },
     {
@@ -2237,7 +2259,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.4,
+      "score": 65.9,
       "story_size": 1
     },
     {
@@ -2255,7 +2277,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.2,
+      "score": 65.7,
       "story_size": 1
     },
     {
@@ -2273,7 +2295,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.2,
+      "score": 65.6,
       "story_size": 1
     },
     {
@@ -2291,7 +2313,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.8,
+      "score": 65.3,
       "story_size": 1
     },
     {
@@ -2309,7 +2331,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.6,
+      "score": 65.1,
       "story_size": 1
     },
     {
@@ -2327,7 +2349,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.0,
+      "score": 64.5,
       "story_size": 1
     },
     {
@@ -2345,7 +2367,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.1,
+      "score": 63.6,
       "story_size": 1
     },
     {
@@ -2363,7 +2385,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.4,
+      "score": 61.9,
       "story_size": 1
     },
     {
@@ -2381,7 +2403,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 72.5,
+      "score": 59.9,
       "story_size": 1
     },
     {
@@ -2399,7 +2421,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 64.4,
+      "score": 51.9,
       "story_size": 1
     },
     {
@@ -2417,7 +2439,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 58.0,
+      "score": 45.5,
       "story_size": 1
     },
     {
@@ -2435,7 +2457,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 56.8,
+      "score": 44.3,
       "story_size": 1
     },
     {
@@ -2453,7 +2475,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 54.8,
+      "score": 42.3,
       "story_size": 1
     },
     {
@@ -2471,25 +2493,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 53.7,
-      "story_size": 1
-    },
-    {
-      "title": "नेताहरुको नजरमा महन्थ ठाकुर : लोकतान्त्रिक अधिकार र उत्पीडित समुदायका युद्धा [भिडियो]",
-      "link": "https://nepalsamaya.com/detail/148629",
-      "description": "",
-      "published": "2026-12-18T22:17:19+05:45",
-      "source": "Nepal Samaya",
-      "category": "nepal",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-1_57ab8c61-1797611524.png",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "d8fb18c9725b6096",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 13.9,
+      "score": 41.2,
       "story_size": 1
     },
     {
