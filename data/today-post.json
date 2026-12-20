@@ -1,61 +1,81 @@
 {
   "date_np": "2026-12-20",
-  "generated_at": "2026-12-20T02:13:52.700563+00:00",
+  "generated_at": "2026-12-20T08:23:28.172591+00:00",
   "items": [
     {
-      "title": "जुम्लाबाट ६६ करोड बराबरको स्याउ बिक्री",
-      "link": "https://baahrakhari.com/detail/510624",
-      "description": "",
-      "published": "2026-12-20T07:13:08+05:45",
-      "source": "Baahrakhari",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari",
-        "Ratopati",
-        "OnlineKhabar",
-        "Khabarhub"
-      ],
-      "id": "764483ff11eea064",
-      "source_count": 4,
-      "verified": true,
-      "local": false,
-      "score": 151.0,
-      "story_size": 4
-    },
-    {
-      "title": "कांग्रेसका १३ जिल्लाको अधिवेशन सम्पन्न",
-      "link": "https://nepalsamaya.com/detail/148651",
-      "description": "",
-      "published": "2026-12-20T07:50:21+05:45",
-      "source": "Nepal Samaya",
+      "title": "भौतिक पूर्वाधारसँगै खेलाडीको क्षमता विकास गर्नुपर्छः मुख्यमन्त्री थापामगर",
+      "link": "https://gorkhapatraonline.com/news/233359",
+      "description": "भक्तपुर, पुस ५ गते । बागमती प्रदेशका मुख्यमन्त्री किरण थापामगरले रङ्गशाला निर्माण तथा भौतिक पूर्वाधारको विकास मात्र नभई समग्र खेलकुद र खेलाडीको क्षमता विकासमा जोड दिनुपर्ने बताउनुभ...",
+      "published": "2026-12-20T12:50:14+05:45",
+      "source": "Gorkhapatra Online",
       "category": "politics",
-      "image": "https://nepalsamaya.com/uploads/posts/Nepali-Congress--1024x586-1768028517.jpg",
+      "image": "https://gorkhapatraonline.com/storage/media/397332/conversions/9351-original.jpg",
       "related_sources": [
-        "Nepal Samaya",
-        "Khabarhub"
-      ],
-      "id": "487078ee247a8d5a",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 136.5,
-      "story_size": 2,
-      "image_local": "images/news_53cbd12b8d7b0a17de65.jpg"
-    },
-    {
-      "title": "यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
-      "link": "https://nepalsamaya.com/detail/148649",
-      "description": "",
-      "published": "2026-12-20T07:28:12+05:45",
-      "source": "Nepal Samaya",
-      "category": "business",
-      "image": "https://nepalsamaya.com/uploads/posts/nepal-rastra-bank-1726141569.jpg",
-      "related_sources": [
-        "Nepal Samaya",
+        "Gorkhapatra Online",
+        "Khabarhub",
         "Ratopati"
       ],
-      "id": "dc6960de5c0ebcd1",
+      "id": "7320966c5b7e7618",
+      "source_count": 3,
+      "verified": true,
+      "local": true,
+      "score": 159.8,
+      "story_size": 3,
+      "image_local": "images/news_1371fcd6ea2494318f6c.jpg"
+    },
+    {
+      "title": "दुर्गमबस्तीका नागरिकलाई लक्षित गरी लेखर्कमा हेलिप्याड निर्माण",
+      "link": "https://khabarhub.com/2026/20/1059996/",
+      "description": "भोजपुर&#8211; भौगोलिक विकटताका कारण आपत्कालीन अवस्थामा बिरामी तथा विपद् परेका नागरिकको उद्धारमा समस्या हुँदै आएपछि टेम्केमैयुङ गाउँपालिका–९ लेखर्कमा सहिद स्मृति हेलिप्याड निर्माण गरिएको छ । दुर्गम बस्तीका नागरिकलाई आकस्मिक स्वास्थ्य सेवा तथा विपद्का बेला तत्काल उद्धारको व्यवस्था मिलाउने उद्देश्यले वडा कार्यालयको पहलमा हेलिप्याड निर्माण गरिएको हो । वैराङ, कपासे र मजुवालगायतका क्षेत्रका नागरिकलाई लक्षित गरेर [&#8230;]",
+      "published": "2026-12-20T07:38:10+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "Kendrabindu",
+        "Ratopati"
+      ],
+      "id": "658dc3b45806f5f9",
+      "source_count": 3,
+      "verified": true,
+      "local": false,
+      "score": 141.0,
+      "story_size": 3
+    },
+    {
+      "title": "आर्थिक वृद्धिमा चीनको फड्को, जीडीपी नयाँ उचाइमा पुग्ने प्रक्षेपण",
+      "link": "https://khabarhub.com/2026/20/1059971/",
+      "description": "बेइजिङ&#8211; चीनको कुल गार्हस्थ्य उत्पादन (जीडीपी) को आकार र प्रतिव्यक्ति जीडीपी सन् २०२६ मा नयाँ उचाइमा पुग्ने अनुमान गरिएको छ। चीनको १५औँ पञ्चवर्षीय योजना (२०२६–२०३०) को पहिलो वर्षमै अर्थतन्त्रले थप प्रगति हासिल गर्ने अपेक्षा गरिएको एक उच्च अधिकारीले बताएका छन्। चीनको केन्द्रीय वित्तीय तथा आर्थिक मामिला आयोगको कार्यालयका कार्यकारी उपनिर्देशक हान वेनसिउले आइतबार आयोजित चीनको [&#8230;]",
+      "published": "2026-12-20T06:58:08+00:00",
+      "source": "Khabarhub",
+      "category": "world",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "Gorkhapatra Online",
+        "Ratopati"
+      ],
+      "id": "14e98e61d9b24390",
+      "source_count": 3,
+      "verified": true,
+      "local": false,
+      "score": 138.3,
+      "story_size": 3
+    },
+    {
+      "title": "धुलिखेलमा सम्पन्न भयो नेपालकै पहिलो टीभीएस एनटर्क ‘हाइपर राइड एक्सपिरियन्स’",
+      "link": "https://www.ratopati.com/story/612962/nepals-first-tvs-ntorq-hyper-ride-experience-completed-in-dhulikhel",
+      "description": "काठमाडौं । टीभीएस मोटर कम्पनी र नेपालका लागि आधिकारिक वितरक जगदम्बा मोटर्सले धुलिखेलस्थित डर्ट टेम्पलमा नेपालकै पहिलो ‘टीभीएस एनटर्क हाइपर राइड एक्सपिरियन्स’ आयोजना गरेका छन् । परम्परागत स्कुटर राइडिङभन्दा फरक साहसिक यात्रा, नवीन प्रविधि र पर्फर्मेन्सको",
+      "published": "2026-12-20T07:53:27+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/tvs_3_kxmOZfwP6W.webp",
+      "related_sources": [
+        "Ratopati",
+        "Khabarhub"
+      ],
+      "id": "724f592a2b58c3e6",
       "source_count": 2,
       "verified": true,
       "local": false,
@@ -63,100 +83,80 @@
       "story_size": 2
     },
     {
-      "title": "हालान्डको दुई गोल, हाल सिटीलाई हराउँदै म्यानचेस्टर सिटी दोस्रो स्थानमा कायमै",
-      "link": "https://www.ratopati.com/story/612901/haaland-scores-twice-as-manchester-city-beat-city-to-stay-in-second-place",
-      "description": "एजेन्सी । एर्लिङ हालान्डले दुई गोल गरेपछि म्यानचेस्टर सिटीले इंग्लिस प्रिमियर लिग (ईपीएल) मा हाल सिटीलाई २–१ गोलले पराजित गरेको छ । शनिबार राति एतिहाद स्टेडियममा भएको खेलमा सिटीले कठिन जित निकाल्दै महत्त्वपूर्ण तीन अंक जोडेको",
-      "published": "2026-12-20T02:11:37+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/image-2_y4toMdLiMH.webp",
+      "title": "विपक्षी दलहरूको बैठक बस्दै",
+      "link": "https://kendrabindu.com/politics/585451/",
+      "description": "काठमाडौं । प्रतिनिधिसभाको अधिवेशन आह्वान भएपछि विपक्षी दलहरूले आज बैठक बोलाएका छन् । प्रमुख प्रतिपक्षी नेपाली कांग्रेस संसदीय दल नेता भीष्मराज आङ्देम्बेकाे आह्वानमा सिंहदरबारमा केहीबेरमा बस्ने बैठकमा अधिवेशनको विषयमा छलफल हुने भएकाे हाे । बैठकमा विपक्षी दलका नेता तथा प्रमुख सचेतकहरू सहभागी हुनेछन् । विपक्षी दलहरूको समावेदनपछि राष्ट्रपति रामचन्द्र पौडेलले आगामी पुस ८ गतेका लागि [&#8230;]",
+      "published": "2026-12-20T07:24:30+00:00",
+      "source": "Kendrabindu",
+      "category": "politics",
+      "image": "",
       "related_sources": [
-        "Ratopati"
-      ],
-      "id": "82b226d7390fd854",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.9,
-      "story_size": 1,
-      "image_local": "images/news_73bfa5b5f695c32319e1.webp"
-    },
-    {
-      "title": "राँगापालनबाट आत्मनिर्भर बन्दै तेजु कान्छा",
-      "link": "https://www.thahakhabar.com/detail/313962",
-      "description": "",
-      "published": "2026-12-20T07:54:45+05:45",
-      "source": "Thaha Khabar",
-      "category": "nepal",
-      "image": "https://www.thahakhabar.com/uploads/posts/bhaise-1797732574.jpg",
-      "related_sources": [
+        "Kendrabindu",
         "Thaha Khabar"
       ],
-      "id": "1bc164c6685837ef",
-      "source_count": 1,
-      "verified": false,
+      "id": "e2c0f03d5a39c7ff",
+      "source_count": 2,
+      "verified": true,
       "local": false,
-      "score": 112.8,
-      "story_size": 1,
-      "image_local": "images/news_69cb980717307d3d4b3c.jpg"
+      "score": 130.1,
+      "story_size": 2
     },
     {
-      "title": "इलाममा दुई हजार बढी मतदाताको नाम सूचीबाट हटाइयो",
-      "link": "https://gorkhapatraonline.com/news/233314",
-      "description": "इलाम, पुस ५ गते । इलाममा मतदाता नामावली अद्यावधिक गर्ने क्रममा २ हजार बढीको नाम मतदाता सूचीबाट हटाइएको छ । मृत्यु भएका, दोहोरो नाम समावेश भएका तथा नागरिकता त्याग गरेका व्यक्तिको ना...",
-      "published": "2026-12-20T07:53:38+05:45",
+      "title": "बागमती प्रज्ञा प्रतिष्ठानको अध्यक्षमा सञ्जेल नियुक्त",
+      "link": "https://gorkhapatraonline.com/news/233362",
+      "description": "नगेन्द्र सापकोटाललितपुर, पुस ५ गते । ललितपुरको बागमती गाउँपालिकाले बागमती प्रज्ञा प्रतिष्ठानको अध्यक्षमा साहित्यकार तथा शिक्षाकर्मी नवराज सञ्जेललाई नियुक्त गरेको छ । गजल, गीत, कला,...",
+      "published": "2026-12-20T13:33:43+05:45",
       "source": "Gorkhapatra Online",
       "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/397274/conversions/nirwachan--(1)-original.jpg",
+      "image": "https://gorkhapatraonline.com/storage/media/397336/conversions/bagmati-pragya-patistna-photo-(1)-original.jpg",
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "85f4b9537343ab02",
+      "id": "76289142853b68e4",
       "source_count": 1,
       "verified": false,
-      "local": false,
-      "score": 112.7,
+      "local": true,
+      "score": 128.7,
       "story_size": 1,
-      "image_local": "images/news_65acc04e4676251e4db6.jpg"
+      "image_local": "images/news_359041b9d8bccfe3fed9.jpg"
     },
     {
-      "title": "लिड्सको शानदार जित, फुलहममाथि ३–० को विजय",
-      "link": "https://www.ratopati.com/story/612900/leeds-impressive-win-3-0-victory-over-fulham",
-      "description": "एजेन्सी । डोमिनिक काल्भर्ट लेविनले दुई गोल गरेपछि लिड्स युनाइटेडले इंग्लिस प्रिमियर लिग (ईपीएल) मा फुलहमलाई ३–० गोलले पराजित गरेको छ । शनिबार लिड्सको घरेलु मैदान एल्यान्ड रोडमा भएको खेलमा तीनवटै गोल दोस्रो हाफको अन्तिम समयमा",
-      "published": "2026-12-20T02:07:09+00:00",
+      "title": "बागमतीको ४ स्थानीय तहमा संकटासन्नता अध्ययनसहित योजना निर्माण गरिँदै",
+      "link": "https://www.ratopati.com/story/612951/plans-being-prepared-including-a-vulnerability-study-at-4-local-levels-in-bagmati",
+      "description": "हेटौँडा । बागमती प्रदेश सरकारको जलवायु जोखिम न्यूनीकरणका लागि ४ स्थानीय तहमा अध्ययन तथा योजना निर्माण प्रक्रिया थालेको छ । प्रदेशको कृषि, पशुपन्छी, वन तथा वातावरण मन्त्रालयले स्थानीय तहहरूमा जलवायुजन्य तथा विपद् जोखिम न्यूनीकरण र",
+      "published": "2026-12-20T07:01:31+00:00",
       "source": "Ratopati",
       "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/image-1_ancClmzhE4.webp",
+      "image": "https://npcdn.ratopati.com/media/news/bagmati-forest-ministriy_Nc2kBFjdNL.jpg",
       "related_sources": [
         "Ratopati"
       ],
-      "id": "3567dcde78db266d",
+      "id": "c07b8bae0f3eb123",
       "source_count": 1,
       "verified": false,
-      "local": false,
-      "score": 112.6,
-      "story_size": 1,
-      "image_local": "images/news_ad82d8b9ca6730287535.webp"
+      "local": true,
+      "score": 125.6,
+      "story_size": 1
     },
     {
-      "title": "उपत्यका रूपान्तरणको मार्गचित्र",
-      "link": "https://gorkhapatraonline.com/news/233313",
-      "description": "सङ्घीय राजधानी काठमाडौँ उपत्यका (काठमाडौँ, ललितपुर र भक्तपुर) देशभरका नागरिकको आशा, अवसर र भविष्यको साझा केन्द्र हो । मुलुकका ७७ वटै जिल्लाबाट शिक्षा, रोजगारी, स्वास्थ्य उपचार र उद...",
-      "published": "2026-12-20T07:50:56+05:45",
-      "source": "Gorkhapatra Online",
+      "title": "पाँचथरको सुदूरउत्तरी बस्ती बर्मेमा पुग्यो मोटरबाटो",
+      "link": "https://www.onlinekhabar.com/2026/12/2080730/motorway-reaches-far-northern-settlement-of-panchthar-to-burma",
+      "description": "५ पुस, पाँचथर । पाँचथरको अन्तिम बस्ती मानिने सुदूरउत्तरी बस्ती बर्मेमा मोटरबाटो पहुँच पुगेको छ । ताप्लेजुङको सिदिङ्वा गाउँपालिका–१ स्यामटार हुँदै बर्मेसम्म सडकको पहुँच विस्तार भएको वडाध्यक्ष देउकुमार योङहाङले बताए । पूर्वाधार विकास कार्यालयको रु १५ लाख बजेटमा ओढारदेखि बर्मे गाउँसम्म मोटरबाटो निर्माण भएको हो । मोटरबाटो निर्माण कार्य अहिले बर्मे बस्तीको पुच्छारसम्म पुगेको छ [&#8230;]",
+      "published": "2026-12-20T06:09:27+00:00",
+      "source": "OnlineKhabar",
       "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/397273/conversions/rrr-original.jpg",
+      "image": "",
       "related_sources": [
-        "Gorkhapatra Online"
+        "OnlineKhabar",
+        "Ratopati"
       ],
-      "id": "cfdb9d286a87fee5",
-      "source_count": 1,
-      "verified": false,
+      "id": "c2d0a430f21da503",
+      "source_count": 2,
+      "verified": true,
       "local": false,
-      "score": 112.5,
-      "story_size": 1,
-      "image_local": "images/news_95c1105fc587222e191f.jpg"
+      "score": 125.1,
+      "story_size": 2
     }
   ],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. जुम्लाबाट ६६ करोड बराबरको स्याउ बिक्री\nस्रोत: Baahrakhari, Ratopati, OnlineKhabar\nhttps://baahrakhari.com/detail/510624\n\n2. कांग्रेसका १३ जिल्लाको अधिवेशन सम्पन्न\nस्रोत: Nepal Samaya, Khabarhub\nhttps://nepalsamaya.com/detail/148651\n\n3. यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर\nस्रोत: Nepal Samaya, Ratopati\nhttps://nepalsamaya.com/detail/148649\n\n4. हालान्डको दुई गोल, हाल सिटीलाई हराउँदै म्यानचेस्टर सिटी दोस्रो स्थानमा कायमै\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/612901/haaland-scores-twice-as-manchester-city-beat-city-to-stay-in-second-place\n\n5. राँगापालनबाट आत्मनिर्भर बन्दै तेजु कान्छा\nस्रोत: Thaha Khabar\nhttps://www.thahakhabar.com/detail/313962\n\n6. इलाममा दुई हजार बढी मतदाताको नाम सूचीबाट हटाइयो\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233314\n\n7. लिड्सको शानदार जित, फुलहममाथि ३–० को विजय\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/612900/leeds-impressive-win-3-0-victory-over-fulham\n\n8. उपत्यका रूपान्तरणको मार्गचित्र\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233313\n\n— I Am From Hetauda"
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. भौतिक पूर्वाधारसँगै खेलाडीको क्षमता विकास गर्नुपर्छः मुख्यमन्त्री थापामगर\nस्रोत: Gorkhapatra Online, Khabarhub, Ratopati\nhttps://gorkhapatraonline.com/news/233359\n\n2. दुर्गमबस्तीका नागरिकलाई लक्षित गरी लेखर्कमा हेलिप्याड निर्माण\nस्रोत: Khabarhub, Kendrabindu, Ratopati\nhttps://khabarhub.com/2026/20/1059996/\n\n3. आर्थिक वृद्धिमा चीनको फड्को, जीडीपी नयाँ उचाइमा पुग्ने प्रक्षेपण\nस्रोत: Khabarhub, Gorkhapatra Online, Ratopati\nhttps://khabarhub.com/2026/20/1059971/\n\n4. धुलिखेलमा सम्पन्न भयो नेपालकै पहिलो टीभीएस एनटर्क ‘हाइपर राइड एक्सपिरियन्स’\nस्रोत: Ratopati, Khabarhub\nhttps://www.ratopati.com/story/612962/nepals-first-tvs-ntorq-hyper-ride-experience-completed-in-dhulikhel\n\n5. विपक्षी दलहरूको बैठक बस्दै\nस्रोत: Kendrabindu, Thaha Khabar\nhttps://kendrabindu.com/politics/585451/\n\n6. बागमती प्रज्ञा प्रतिष्ठानको अध्यक्षमा सञ्जेल नियुक्त\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233362\n\n7. बागमतीको ४ स्थानीय तहमा संकटासन्नता अध्ययनसहित योजना निर्माण गरिँदै\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/612951/plans-being-prepared-including-a-vulnerability-study-at-4-local-levels-in-bagmati\n\n8. पाँचथरको सुदूरउत्तरी बस्ती बर्मेमा पुग्यो मोटरबाटो\nस्रोत: OnlineKhabar, Ratopati\nhttps://www.onlinekhabar.com/2026/12/2080730/motorway-reaches-far-northern-settlement-of-panchthar-to-burma\n\n— I Am From Hetauda"
 }
