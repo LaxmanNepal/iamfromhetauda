@@ -1,6 +1,162 @@
 {
   "date_np": "2026-12-20",
-  "generated_at": "2026-12-19T23:23:26.804664+00:00",
-  "items": [],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n\n\n— I Am From Hetauda"
+  "generated_at": "2026-12-20T02:13:52.700563+00:00",
+  "items": [
+    {
+      "title": "जुम्लाबाट ६६ करोड बराबरको स्याउ बिक्री",
+      "link": "https://baahrakhari.com/detail/510624",
+      "description": "",
+      "published": "2026-12-20T07:13:08+05:45",
+      "source": "Baahrakhari",
+      "category": "business",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari",
+        "Ratopati",
+        "OnlineKhabar",
+        "Khabarhub"
+      ],
+      "id": "764483ff11eea064",
+      "source_count": 4,
+      "verified": true,
+      "local": false,
+      "score": 151.0,
+      "story_size": 4
+    },
+    {
+      "title": "कांग्रेसका १३ जिल्लाको अधिवेशन सम्पन्न",
+      "link": "https://nepalsamaya.com/detail/148651",
+      "description": "",
+      "published": "2026-12-20T07:50:21+05:45",
+      "source": "Nepal Samaya",
+      "category": "politics",
+      "image": "https://nepalsamaya.com/uploads/posts/Nepali-Congress--1024x586-1768028517.jpg",
+      "related_sources": [
+        "Nepal Samaya",
+        "Khabarhub"
+      ],
+      "id": "487078ee247a8d5a",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 136.5,
+      "story_size": 2,
+      "image_local": "images/news_53cbd12b8d7b0a17de65.jpg"
+    },
+    {
+      "title": "यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "link": "https://nepalsamaya.com/detail/148649",
+      "description": "",
+      "published": "2026-12-20T07:28:12+05:45",
+      "source": "Nepal Samaya",
+      "category": "business",
+      "image": "https://nepalsamaya.com/uploads/posts/nepal-rastra-bank-1726141569.jpg",
+      "related_sources": [
+        "Nepal Samaya",
+        "Ratopati"
+      ],
+      "id": "dc6960de5c0ebcd1",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 135.0,
+      "story_size": 2
+    },
+    {
+      "title": "हालान्डको दुई गोल, हाल सिटीलाई हराउँदै म्यानचेस्टर सिटी दोस्रो स्थानमा कायमै",
+      "link": "https://www.ratopati.com/story/612901/haaland-scores-twice-as-manchester-city-beat-city-to-stay-in-second-place",
+      "description": "एजेन्सी । एर्लिङ हालान्डले दुई गोल गरेपछि म्यानचेस्टर सिटीले इंग्लिस प्रिमियर लिग (ईपीएल) मा हाल सिटीलाई २–१ गोलले पराजित गरेको छ । शनिबार राति एतिहाद स्टेडियममा भएको खेलमा सिटीले कठिन जित निकाल्दै महत्त्वपूर्ण तीन अंक जोडेको",
+      "published": "2026-12-20T02:11:37+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/image-2_y4toMdLiMH.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "82b226d7390fd854",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.9,
+      "story_size": 1,
+      "image_local": "images/news_73bfa5b5f695c32319e1.webp"
+    },
+    {
+      "title": "राँगापालनबाट आत्मनिर्भर बन्दै तेजु कान्छा",
+      "link": "https://www.thahakhabar.com/detail/313962",
+      "description": "",
+      "published": "2026-12-20T07:54:45+05:45",
+      "source": "Thaha Khabar",
+      "category": "nepal",
+      "image": "https://www.thahakhabar.com/uploads/posts/bhaise-1797732574.jpg",
+      "related_sources": [
+        "Thaha Khabar"
+      ],
+      "id": "1bc164c6685837ef",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.8,
+      "story_size": 1,
+      "image_local": "images/news_69cb980717307d3d4b3c.jpg"
+    },
+    {
+      "title": "इलाममा दुई हजार बढी मतदाताको नाम सूचीबाट हटाइयो",
+      "link": "https://gorkhapatraonline.com/news/233314",
+      "description": "इलाम, पुस ५ गते । इलाममा मतदाता नामावली अद्यावधिक गर्ने क्रममा २ हजार बढीको नाम मतदाता सूचीबाट हटाइएको छ । मृत्यु भएका, दोहोरो नाम समावेश भएका तथा नागरिकता त्याग गरेका व्यक्तिको ना...",
+      "published": "2026-12-20T07:53:38+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/397274/conversions/nirwachan--(1)-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "85f4b9537343ab02",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.7,
+      "story_size": 1,
+      "image_local": "images/news_65acc04e4676251e4db6.jpg"
+    },
+    {
+      "title": "लिड्सको शानदार जित, फुलहममाथि ३–० को विजय",
+      "link": "https://www.ratopati.com/story/612900/leeds-impressive-win-3-0-victory-over-fulham",
+      "description": "एजेन्सी । डोमिनिक काल्भर्ट लेविनले दुई गोल गरेपछि लिड्स युनाइटेडले इंग्लिस प्रिमियर लिग (ईपीएल) मा फुलहमलाई ३–० गोलले पराजित गरेको छ । शनिबार लिड्सको घरेलु मैदान एल्यान्ड रोडमा भएको खेलमा तीनवटै गोल दोस्रो हाफको अन्तिम समयमा",
+      "published": "2026-12-20T02:07:09+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/image-1_ancClmzhE4.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "3567dcde78db266d",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.6,
+      "story_size": 1,
+      "image_local": "images/news_ad82d8b9ca6730287535.webp"
+    },
+    {
+      "title": "उपत्यका रूपान्तरणको मार्गचित्र",
+      "link": "https://gorkhapatraonline.com/news/233313",
+      "description": "सङ्घीय राजधानी काठमाडौँ उपत्यका (काठमाडौँ, ललितपुर र भक्तपुर) देशभरका नागरिकको आशा, अवसर र भविष्यको साझा केन्द्र हो । मुलुकका ७७ वटै जिल्लाबाट शिक्षा, रोजगारी, स्वास्थ्य उपचार र उद...",
+      "published": "2026-12-20T07:50:56+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/397273/conversions/rrr-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "cfdb9d286a87fee5",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.5,
+      "story_size": 1,
+      "image_local": "images/news_95c1105fc587222e191f.jpg"
+    }
+  ],
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. जुम्लाबाट ६६ करोड बराबरको स्याउ बिक्री\nस्रोत: Baahrakhari, Ratopati, OnlineKhabar\nhttps://baahrakhari.com/detail/510624\n\n2. कांग्रेसका १३ जिल्लाको अधिवेशन सम्पन्न\nस्रोत: Nepal Samaya, Khabarhub\nhttps://nepalsamaya.com/detail/148651\n\n3. यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर\nस्रोत: Nepal Samaya, Ratopati\nhttps://nepalsamaya.com/detail/148649\n\n4. हालान्डको दुई गोल, हाल सिटीलाई हराउँदै म्यानचेस्टर सिटी दोस्रो स्थानमा कायमै\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/612901/haaland-scores-twice-as-manchester-city-beat-city-to-stay-in-second-place\n\n5. राँगापालनबाट आत्मनिर्भर बन्दै तेजु कान्छा\nस्रोत: Thaha Khabar\nhttps://www.thahakhabar.com/detail/313962\n\n6. इलाममा दुई हजार बढी मतदाताको नाम सूचीबाट हटाइयो\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233314\n\n7. लिड्सको शानदार जित, फुलहममाथि ३–० को विजय\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/612900/leeds-impressive-win-3-0-victory-over-fulham\n\n8. उपत्यका रूपान्तरणको मार्गचित्र\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233313\n\n— I Am From Hetauda"
 }
