@@ -1,157 +1,61 @@
 {
-  "date_np": "2026-12-21",
-  "generated_at": "2026-12-21T17:17:35.312774+00:00",
+  "date_np": "2026-12-22",
+  "generated_at": "2026-12-21T23:46:07.569787+00:00",
   "items": [
     {
-      "title": "सर्बियाका पूर्वप्रधानमन्त्री भ्रष्टाचारको आरोपमा पक्राउ",
-      "link": "https://baahrakhari.com/detail/510838",
-      "description": "",
-      "published": "2026-12-21T22:16:56+05:45",
-      "source": "Baahrakhari",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari",
-        "Kendrabindu"
-      ],
-      "id": "3dc6c8b5726e9e22",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 131.0,
-      "story_size": 2
-    },
-    {
-      "title": "गण्डकीका मुख्यमन्त्रीलाई ३० दिनभित्र विश्वासको मत लिन आदेश",
-      "link": "https://khabarhub.com/2026/21/1060553/",
-      "description": "काठमाडौं – सर्वोच्च अदालतले गण्डकी प्रदेशका मुख्यमन्त्री सुरेन्द्रराज पाण्डेलाई ३० दिनभित्र प्रदेशसभाबाट विश्वासको मत लिन आदेश दिएको छ । सर्वोच्च अदालतका न्यायाधीश नहकुल सुवेदी र रत्नबहादुर बागचन्दको संयुक्त इजलासले आज मुख्यमन्त्री पाण्डेका नाममा परमादेश जारी गर्दै संविधानको धारा १८८ को उपधारा (२) बमोजिम विश्वासको मत लिन आदेश गरेको हो । नेकपा (एमाले) गण्डकी प्रदेशसभा संसदीय [&#8230;]",
-      "published": "2026-12-21T15:35:27+00:00",
-      "source": "Khabarhub",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Khabarhub",
-        "OnlineKhabar"
-      ],
-      "id": "38ad0b1ae7241768",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 127.2,
-      "story_size": 2
-    },
-    {
-      "title": "अडियो प्रकरण : सुनारलाई केन्द्रीय सदस्यको रुपमा काम गर्न रास्वपाले लगायो रोक",
-      "link": "https://khabarhub.com/2026/21/1060551/",
-      "description": "काठमाडौं – राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)ले सांसद खगेन्द्र सुनारलाई पार्टीको केन्द्रीय सदस्यको हैसियतमा काम गर्न रोक लगाएको छ । सोमबार दिउँसो बसेको पार्टीको केन्द्रीय सचिवालय बैठकले सुनारलाई अर्को निर्णय नभएसम्म पार्टीको केन्द्रीय सदस्यका रूपमा काम गर्न नदिने निर्णय गरेको हो । रास्वपाका प्रवक्ता जगदीश खरेलले बैठकको निर्णयबारे जानकारी दिँदै सुनारको विवादित अडियो प्रकरणमा फरेन्सिक परीक्षणको [&#8230;]",
-      "published": "2026-12-21T14:47:03+00:00",
-      "source": "Khabarhub",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Khabarhub",
-        "OnlineKhabar"
-      ],
-      "id": "72791253e64f57a3",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 124.0,
-      "story_size": 2
-    },
-    {
-      "title": "बागमतीको बर्खे अधिवेशन : २० बैठक, ३ विधेयक पारित",
-      "link": "https://www.ratopati.com/story/613304/bagmati-rainy-session-20-meetings-3-bills-passed",
-      "description": "मकवानपुर। बागमती सरकारले प्रदेश सभाको बर्खे अधिवेशन अन्त्य गर्न प्रदेश प्रमुख दीपक प्रसाद देवकोटा समक्ष सिफारिस गरेको छ । गत जेठ १२ गतेदेखि सुरु भएको संसदको बर्खे अधिवेशन पुस ६ गतेसम्म चलेको थियो । उक्त अवधिमा",
-      "published": "2026-12-21T14:24:36+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/bagmati-pradesh-sabha-(1)_7btS6XzP8k.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "b07ec91abc14a191",
-      "source_count": 1,
-      "verified": false,
-      "local": true,
-      "score": 119.5,
-      "story_size": 1,
-      "image_local": "images/news_735c3acccda8ad8e6208.jpg"
-    },
-    {
-      "title": "३३ दिनको मेची–महाकाली पैदल यात्रामा देशको वास्तविक अवस्था नजिकबाट बुझ्ने अवसर पाएँ : अमरेश सिंह [भिडियो]",
-      "link": "https://nepalsamaya.com/detail/148731",
-      "description": "",
-      "published": "2026-12-21T22:53:06+05:45",
-      "source": "Nepal Samaya",
-      "category": "politics",
-      "image": "https://nepalsamaya.com/uploads/posts/photo_82b1705b-1797872880.jpg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "e1f555713e0677f9",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.4,
-      "story_size": 1,
-      "image_local": "images/news_64f1ece43197f0584d8b.jpg"
-    },
-    {
-      "title": "गुरुबाट दीक्षा लिएर गरिने ध्यान नै वास्तविक ध्यान हो : महात्मा चमेली बाईजी [भिडियो]",
-      "link": "https://nepalsamaya.com/detail/148730",
-      "description": "",
-      "published": "2026-12-21T22:52:00+05:45",
-      "source": "Nepal Samaya",
+      "title": "विमानस्थलमा धनी सुदूरपश्चिम : अधिकांशमा उड्दैनन् जहाज",
+      "link": "https://www.onlinekhabar.com/2026/12/2081930/airport-rich-far-west-most-planes-dont-fly",
+      "description": "७ पुस, महेन्द्रनगर । सुदूरपश्चिम प्रदेशका आठ जिल्लामा १० वटा विमानस्थल रहे पनि अधिकांश सञ्चालनमा आउन सकेका छैनन् । द्वन्द्वकालमा सुरक्षाका कारण बन्द गरिएका पहाडी जिल्लाका साथै तराईको महेन्द्रनगरस्थित मझगाउँ र कैलालीको टीकापुर विमानस्थल बन्द अवस्थामा छन् । सुदूरपश्चिम प्रदेशमा डडेल्धुराबाहेक सबै जिल्लामा विमानस्थल रहे पनि हवाई सेवा नियमित हुन सकेको छैन । कैलालीको धनगढी [&#8230;]",
+      "published": "2026-12-21T23:25:44+00:00",
+      "source": "OnlineKhabar",
       "category": "nepal",
-      "image": "https://nepalsamaya.com/uploads/posts/mahatma-chameli-baiji-photo-2_c8b64155-1797863031.jpg",
+      "image": "",
       "related_sources": [
-        "Nepal Samaya"
+        "OnlineKhabar"
       ],
-      "id": "1db0f5cc660f12b2",
+      "id": "7290aa5146fed120",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.3,
+      "score": 108.6,
       "story_size": 1
     },
     {
-      "title": "रास्वपा सचिवालय बैठकका निर्णयहरु [भिडियो]",
-      "link": "https://nepalsamaya.com/detail/148729",
-      "description": "",
-      "published": "2026-12-21T22:51:27+05:45",
-      "source": "Nepal Samaya",
-      "category": "politics",
-      "image": "https://nepalsamaya.com/uploads/posts/photo_bacffaa9-1797872780.png",
+      "title": "डलर, युरो, पाउन्ड र स्वीस फ्रयाङ्कको भाउ बढ्यो",
+      "link": "https://www.onlinekhabar.com/2026/12/2081925/the-dollar-euro-pound-and-swiss-franc-rose-in-value-4",
+      "description": "७ पुस, काठमाडौं । राष्ट्र बैंकले निर्धारण गरेको विदेशी मुद्राको विनिमयदर अनुसार आज अमेरिकी डलरको भाउ बढेको छ । आज अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ५० पैसा र बिक्रीदर १४८ रुपैयाँ १० पैसा निर्धारण गरिएको छ । हिजो अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ४० पैसा र बिक्रीदर १४८ रुपैयाँ थियो । नेपाली रुपैयाँको [&#8230;]",
+      "published": "2026-12-21T23:16:46+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
       "related_sources": [
-        "Nepal Samaya"
+        "OnlineKhabar"
       ],
-      "id": "ef065e9b8b662712",
+      "id": "50f2dadc0f3f05aa",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.3,
+      "score": 108.0,
       "story_size": 1
     },
     {
-      "title": "नेपाल–चीन ऐतिहासिक सम्बन्धलाई आर्थिक साझेदारीमा रूपान्तरण गर्नुपर्छ : सभामुख अर्याल [भिडियो]",
-      "link": "https://nepalsamaya.com/detail/148728",
-      "description": "",
-      "published": "2026-12-21T22:50:43+05:45",
-      "source": "Nepal Samaya",
+      "title": "नेपाली शान्ति सैनिकमाथिको आक्रमणमा इजरायलले स्वीकार्‍यो ‘ठूलो भूल’",
+      "link": "https://www.onlinekhabar.com/2026/12/2081934/israel-admits-big-mistake-in-attack-on-nepali-peacekeepers",
+      "description": "परराष्ट्रमन्त्री शिशिर खनालसँग जेरुसेलममा भएको छुट्टाछुट्टै भेटवार्तामा इजरायली राष्ट्रपति र रक्षामन्त्रीले नेपाली शान्ति सैनिकमाथि भएको आक्रमणको घटनामा गल्ती स्वीकार्दै छानबिन भइरहेको जानकारी दिएका हुन् ।",
+      "published": "2026-12-21T22:57:26+00:00",
+      "source": "OnlineKhabar",
       "category": "world",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-1_3d4b9b51-1797866074.jpg",
+      "image": "",
       "related_sources": [
-        "Nepal Samaya"
+        "OnlineKhabar"
       ],
-      "id": "4675a96ad0b2413f",
+      "id": "48677c54428ec033",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 112.2,
-      "story_size": 1,
-      "image_local": "images/news_00b676207d7915956d78.jpg"
+      "score": 106.8,
+      "story_size": 1
     }
   ],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. सर्बियाका पूर्वप्रधानमन्त्री भ्रष्टाचारको आरोपमा पक्राउ\nस्रोत: Baahrakhari, Kendrabindu\nhttps://baahrakhari.com/detail/510838\n\n2. गण्डकीका मुख्यमन्त्रीलाई ३० दिनभित्र विश्वासको मत लिन आदेश\nस्रोत: Khabarhub, OnlineKhabar\nhttps://khabarhub.com/2026/21/1060553/\n\n3. अडियो प्रकरण : सुनारलाई केन्द्रीय सदस्यको रुपमा काम गर्न रास्वपाले लगायो रोक\nस्रोत: Khabarhub, OnlineKhabar\nhttps://khabarhub.com/2026/21/1060551/\n\n4. बागमतीको बर्खे अधिवेशन : २० बैठक, ३ विधेयक पारित\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613304/bagmati-rainy-session-20-meetings-3-bills-passed\n\n5. ३३ दिनको मेची–महाकाली पैदल यात्रामा देशको वास्तविक अवस्था नजिकबाट बुझ्ने अवसर पाएँ : अमरेश सिंह [भिडियो]\nस्रोत: Nepal Samaya\nhttps://nepalsamaya.com/detail/148731\n\n6. गुरुबाट दीक्षा लिएर गरिने ध्यान नै वास्तविक ध्यान हो : महात्मा चमेली बाईजी [भिडियो]\nस्रोत: Nepal Samaya\nhttps://nepalsamaya.com/detail/148730\n\n7. रास्वपा सचिवालय बैठकका निर्णयहरु [भिडियो]\nस्रोत: Nepal Samaya\nhttps://nepalsamaya.com/detail/148729\n\n8. नेपाल–चीन ऐतिहासिक सम्बन्धलाई आर्थिक साझेदारीमा रूपान्तरण गर्नुपर्छ : सभामुख अर्याल [भिडियो]\nस्रोत: Nepal Samaya\nhttps://nepalsamaya.com/detail/148728\n\n— I Am From Hetauda"
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. विमानस्थलमा धनी सुदूरपश्चिम : अधिकांशमा उड्दैनन् जहाज\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2026/12/2081930/airport-rich-far-west-most-planes-dont-fly\n\n2. डलर, युरो, पाउन्ड र स्वीस फ्रयाङ्कको भाउ बढ्यो\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2026/12/2081925/the-dollar-euro-pound-and-swiss-franc-rose-in-value-4\n\n3. नेपाली शान्ति सैनिकमाथिको आक्रमणमा इजरायलले स्वीकार्‍यो ‘ठूलो भूल’\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2026/12/2081934/israel-admits-big-mistake-in-attack-on-nepali-peacekeepers\n\n— I Am From Hetauda"
 }
