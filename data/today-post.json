@@ -1,159 +1,165 @@
 {
   "date_np": "2026-12-24",
-  "generated_at": "2026-12-24T00:25:23.635673+00:00",
+  "generated_at": "2026-12-24T06:36:22.798838+00:00",
   "items": [
     {
-      "title": "पश्चिमी न्यूनचापीय प्रणालीको आंशिक प्रभाव : आज यी चार प्रदेशमा वर्षा र हिमपातको सम्भावना",
-      "link": "https://www.ratopati.com/story/613836/partial-impact-of-western-low-pressure-system-chance-of-rain-and-snowfall-in-these-four-provinces-today",
-      "description": "काठमाडौँ । हाल नेपालमा पश्चिमी न्यूनचापीय प्रणालीको आंशिक प्रभाव रहेको मौसम पूर्वानुमान महाशाखाले जनाएको छ । जसको प्रभावले बागमती र गण्डकी प्रदेशको हिमाली भूभागमा साधरणतया बादल लागेको छ भने कोशी, मधेश, लुम्बिनी प्रदेश तथा बागमती र",
-      "published": "2026-12-24T00:20:59+00:00",
+      "title": "सबै समुदायको पहिचान र सम्मानले राष्ट्रिय एकता बलियो हुन्छ : सभापति लामिछाने",
+      "link": "https://www.ratopati.com/story/613889/national-unity-is-strengthened-through-the-recognition-and-respect-of-all-communities-chairman-lamichhane",
+      "description": "काठमाडौँ । राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछानेले उधौली पर्व, यमरी पुन्ही, ज्यापु दिवस तथा धान्य पूर्णिमाका अवसरमा शुभकामना व्यक्त गरेका छन् । सामाजिक सञ्जालमार्फत शुभकामना सन्देश जारी गर्दै उनले किरात समुदाय, नेवार",
+      "published": "2026-12-24T05:47:19+00:00",
       "source": "Ratopati",
       "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/himpat-mustang-1_yFdLjlyqe1.webp",
+      "image": "https://npcdn.ratopati.com/media/news/rabi-lamichhane_-1281_mEDxshF8Jy.jpg",
+      "related_sources": [
+        "Ratopati",
+        "Gorkhapatra Online",
+        "Khabarhub"
+      ],
+      "id": "95ad2fd246b8dbf0",
+      "source_count": 3,
+      "verified": true,
+      "local": false,
+      "score": 143.8,
+      "story_size": 3,
+      "image_local": "images/news_f4c66e71eb5d7ac4a5e4.jpg"
+    },
+    {
+      "title": "मोटरसाइकल र स्कुटर ठोक्किँदा नगरप्रहरीको मृत्यु",
+      "link": "https://www.thahakhabar.com/detail/314239",
+      "description": "",
+      "published": "2026-12-24T11:53:39+05:45",
+      "source": "Thaha Khabar",
+      "category": "society",
+      "image": "https://www.thahakhabar.com/uploads/posts/death-1779520981.jpg",
+      "related_sources": [
+        "Thaha Khabar",
+        "OnlineKhabar"
+      ],
+      "id": "05698a347c027e5e",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 135.2,
+      "story_size": 2,
+      "image_local": "images/news_1497bdf0c1cd63284552.jpg"
+    },
+    {
+      "title": "निक्षेप, कर्जा र डिजिटल बैंकिङमा राष्ट्रिय वाणिज्य बैंक अग्रणी स्थानमा छ : प्रमुख कार्यकारी अधिकृत खनाल",
+      "link": "https://www.ratopati.com/story/613890/rastriya-banijya-bank-is-at-the-forefront-in-deposits-loans-and-digital-banking-ceo-khanal",
+      "description": "काठमाडौँ । राष्ट्रिय वाणिज्य बैंकले निक्षेप सङ्कलन, कर्जा विस्तार, नाफा आर्जन तथा डिजिटल बैंकिङ सेवामा उल्लेखनीय प्रगति गर्दै मुलुकको बैंकिङ क्षेत्रमा अग्रणी स्थान कायम गरेको जनाएको छ । बैंकका प्रमुख कार्यकारी अधिकृत देवेन्द्र रमण खनालले ६",
+      "published": "2026-12-24T05:55:07+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/fveTFArykh.jpg",
+      "related_sources": [
+        "Ratopati",
+        "Kendrabindu"
+      ],
+      "id": "8609dae505125ded",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 134.3,
+      "story_size": 2,
+      "image_local": "images/news_27ba97291c21fa9cc9f4.jpg"
+    },
+    {
+      "title": "कङ्गोमा हेलिकप्टर दुर्घटना, तीन जनाको मृत्यु",
+      "link": "https://gorkhapatraonline.com/news/233836",
+      "description": "ब्राजाभिल, पुस ९ गते ।कङ्गो गणतन्त्रमा एउटा निजी हेलिकोप्टर दुर्घटना हुँदा चालकसहित तीन जनाको मृत्यु भएको छ भने अन्य केही गम्भीर घाइते भएका छन् ।ब्राजाभिलको उत्तरमा पर्ने इनोनी फला...",
+      "published": "2026-12-24T11:39:11+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "society",
+      "image": "https://gorkhapatraonline.com/storage/media/397988/conversions/images-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online",
+        "Ratopati"
+      ],
+      "id": "241442e92bf87cca",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 134.2,
+      "story_size": 2,
+      "image_local": "images/news_6579fc57fda732f206e5.jpg"
+    },
+    {
+      "title": "कर्णालीलाई प्राथमिकतामा राखेर सरकारले काम गरिरहेको छ: सञ्चारमन्त्री डा. तिमिल्सिना",
+      "link": "https://gorkhapatraonline.com/news/233832",
+      "description": "कर्णाली, पुस ९ गते । सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिनाले कर्णाली प्रदेशलाई प्राथमिकतामा राखेर सरकारले काम गरिरहेको बताउनुभएको छ ।नेपाल टेलिकमको परियोजनासँग सम्बन्धित का...",
+      "published": "2026-12-24T11:15:40+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "politics",
+      "image": "https://gorkhapatraonline.com/storage/media/397979/conversions/3-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online",
+        "Ratopati"
+      ],
+      "id": "e634ea6ebd4d3b04",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 132.6,
+      "story_size": 2,
+      "image_local": "images/news_b1cff0c74bbd8477b42c.jpg"
+    },
+    {
+      "title": "नेचर गाइड पेसामा युवाको आकर्षण बढ्दै",
+      "link": "https://khabarhub.com/2026/24/1061391/",
+      "description": "बर्दिया– प्रकृति, वन्यजन्तु तथा चराचुरुङ्गी अवलोकनका लागि आउने पर्यटकलाई घुमाउने र तिनका बारेमा जानकारी दिने नेचर गाइड (प्रकृति पथप्रदर्शक) पेसाप्रति युवाको आकर्षण बढ्दै गएको छ । आफ्नै ठाउँमा बसेर रोजगारीसँगै राम्रो आम्दानी गर्न सकिने भएकाले पछिल्लो समय स्थानीय युवा यस पेसातर्फ आकर्षित हुन थालेका हुन् । राष्ट्रिय प्रकृति संरक्षण कोष, बर्दिया संरक्षण कार्यक्रमका प्रमुख अजित [&#8230;]",
+      "published": "2026-12-24T05:21:37+00:00",
+      "source": "Khabarhub",
+      "category": "business",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "OnlineKhabar"
+      ],
+      "id": "0f4f62a2cb774ace",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 129.0,
+      "story_size": 2
+    },
+    {
+      "title": "बागमतीको आन्तरिक राजस्व सङ्कलन ४० प्रतिशत बढ्यो",
+      "link": "https://www.ratopati.com/story/613861/bagmatis-internal-revenue-collection-increases-by-40-percent",
+      "description": "मकवानपुर । बागमती प्रदेश सरकारको चालु आर्थिक वर्ष (२०८३/०८४) को पहिलो चौमासिकको आन्तरिक राजस्व सङ्कलनमा वृद्धि देखिएको छ । सङ्घीय अनुदान र राजस्व बाँडफाँटमा निर्भर रहँदै आएको प्रदेश सरकारको आफ्नै आन्तरिक स्रोत परिचालनमा सुधार गर्दै",
+      "published": "2026-12-24T04:15:00+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/bagmati-province-money_9iZgBYEx7K.webp",
       "related_sources": [
         "Ratopati"
       ],
-      "id": "aff614a256fa705e",
+      "id": "719163a0eb3b6d2c",
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 130.7,
+      "score": 121.6,
       "story_size": 1,
-      "image_local": "images/news_07d3c033a4f8f348d1de.webp"
+      "image_local": "images/news_31f8dbd66031fd474b8f.webp"
     },
     {
-      "title": "एकीकृत आमसञ्चार कानुन ल्याउने तयारी",
-      "link": "https://gorkhapatraonline.com/news/233769",
-      "description": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस ९ गते । सरकारले आमसञ्चार क्षेत्रको समग्र व्यवस्थापनका लागि नयाँ एकीकृत कानुन ल्याउने तयारी गरेको छ । छापाखाना तथा प्रकाशनसम्बन्धी ऐन, २०४८; राष्ट्...",
-      "published": "2026-12-24T06:09:14+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/397912/conversions/suchana-tatha-sanchar-mantralaya-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "0ce5583a5413dd35",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.9,
-      "story_size": 1,
-      "image_local": "images/news_b3dca9befbca55853ceb.jpg"
-    },
-    {
-      "title": "नेपालको बहुजातीय र बहुसांस्कृतिक पहिचान अमूल्य सम्पत्ति : अध्यक्ष दाहाल",
-      "link": "https://www.ratopati.com/story/613835/nepals-multi-ethnic-and-multicultural-identity-is-a-priceless-asset-chairman-dahal",
-      "description": "काठमाडौँ। राष्ट्रियसभा अध्यक्ष नारायणप्रसाद दाहालले किराँत समुदायको सांस्कृतिक पर्व उधौली, धान्य पूर्णिमा तथा नेवार समुदायको यःमरिपुन्हीं र ज्यापू दिवसका अवसरमा स्वदेश तथा विदेशमा रहेका नेपाली दिदीबहिनी तथा दाजुभाइमा सुख, शान्ति, समृद्धि, सुस्वास्थ्य एवम् दीर्घायुको शुभकामना",
-      "published": "2026-12-24T00:19:24+00:00",
+      "title": "हेटौँडामा २४० स्मार्ट सडक लाइट सञ्चालनमा, अनलाइन प्रणालीबाट नियन्त्रण गरिने",
+      "link": "https://www.ratopati.com/story/613877/240-smart-street-lights-in-operation-in-hetauda-to-be-controlled-through-online-system",
+      "description": "मकवानपुर । हेटौँडामा २४० स्मार्ट सडक लाइट सञ्चालनमा ल्याइएको छ । उज्यालो हेटौँडा कार्यक्रम मार्फत हेटौँडा उपमहानगरपालिकाले २४० स्मार्ट सडक बत्ती सञ्चालनमा ल्याएको हो । नगरका सडकलाई उज्यालो, सुरक्षित तथा व्यवस्थित बनाउने उद्देश्यले जडान गरिएका बत्ती",
+      "published": "2026-12-24T03:52:04+00:00",
       "source": "Ratopati",
       "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/narayan-dahal_xS8pONRZ1D.jpg",
+      "image": "https://npcdn.ratopati.com/media/news/24478_IbshVT8Evr.webp",
       "related_sources": [
         "Ratopati"
       ],
-      "id": "8cdf3671e6981e45",
+      "id": "0056bc37916c7e1c",
       "source_count": 1,
       "verified": false,
-      "local": false,
-      "score": 112.6,
+      "local": true,
+      "score": 120.1,
       "story_size": 1,
-      "image_local": "images/news_5075aa7e6ecf766a83d1.jpg"
-    },
-    {
-      "title": "उधौली, यमरीपुन्हीं र ज्यापू दिवस सामाजिक उत्तरदायित्व र साझा भविष्य निर्माणका माध्यम : उपराष्ट्रपति",
-      "link": "https://www.ratopati.com/story/613834/udhauli-yamaripunhi-and-jyapu-days-are-means-of-social-responsibility-and-building-a-common-future-vice-president",
-      "description": "काठमाडौँ । उपराष्ट्रपति रामसहाय प्रसाद यादवले उधौली पर्व, यमरीपुन्हीं (धान्य पूर्णिमा) र ज्यापू दिवस उत्सव मात्र नभई सामाजिक उत्तरदायित्व, आपसी सम्मान र साझा भविष्य निर्माणका माध्यम भएको बताएका छन् । उधौली पर्व, यमरीपुन्हीं (धान्यपूर्णिमा) तथा ज्यापू",
-      "published": "2026-12-24T00:16:46+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/ram-sahaya-prasad-yadav_AsQTy7lBZn.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "d10f4cbdc25303f7",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.4,
-      "story_size": 1,
-      "image_local": "images/news_b1e93cc45ee938ba6584.jpg"
-    },
-    {
-      "title": "सरकारभन्दा ठेकदार बलियो : म्याद सकिएको ३ वर्ष बित्यो, ४ करोडको पुल पिलरमा सीमित",
-      "link": "https://www.ratopati.com/story/613728/contractors-are-stronger-than-the-government-3-years-have-passed-since-the-deadline-the-bridge-worth-rs-40-million-is-limited-to-pillars",
-      "description": "सुर्खेत । म्याद सकिएको तीन वर्ष बितिसक्दा पनि जाजरकोटको छेडागाड नगरपालिका–१ र वडा नम्बर ४ जोड्ने साल्मा खोला पक्की पुल अलपत्र अवस्थामा छ । निर्माणको जिम्मा लिएको ठेकदार कम्पनी नेपाल मेघा सिस्ने जेभी, नेपालगन्जले फिल्डमा",
-      "published": "2026-12-24T00:15:00+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/bridge-alapatra_3t887NCG4e.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "e346ed6820a5c808",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.3,
-      "story_size": 1,
-      "image_local": "images/news_1f5e5cae6524768b84ad.webp"
-    },
-    {
-      "title": "मौलिक पर्वको संरक्षण र पुस्तान्तरणमा युवा पुस्ताको सक्रियता आवश्यक : राष्ट्रपति पौडेल",
-      "link": "https://www.ratopati.com/story/613833/young-generations-activism-is-essential-in-preserving-and-passing-on-traditional-festivals-president-poudel",
-      "description": "काठमाडौँ । राष्ट्रपति रामचन्द्र पौडेलले उधौली पर्वले सांस्कृतिक, जातीय र भाषिक विविधतालाई एक सूत्रमा गाँसेर सामाजिक सद्भाव, राष्ट्रिय एकता र साझा नेपाली पहिचान कायम गर्न महत्वपूर्ण भूमिका निर्वाह गरेको बताएका छन् । उधौली पर्व २०८३ का",
-      "published": "2026-12-24T00:13:18+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/ram-chandra-poudel_53AjVvTzIE.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "4b9a3113e074fa5f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.2,
-      "story_size": 1,
-      "image_local": "images/news_4478e7d6064444878c62.jpg"
-    },
-    {
-      "title": "युवा समेट्न दलहरू लचक",
-      "link": "https://gorkhapatraonline.com/news/233768",
-      "description": "काठमाडौँ, पुस ९ गते । गत वर्ष भदौ २३ र २४ गते भ्रष्टाचार, नातावाद र सामाजिक सञ्जाल प्रतिबन्धविरुद्ध सडकमा उत्रिएका युवापुस्ताको दबाबका कारण तत्कालीन सरकार ढल्यो । अन्तरिम सरकारमार्...",
-      "published": "2026-12-24T05:54:08+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/397911/conversions/abd070d5-f2ac-4b8b-be26-8f1c179ab2a4-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "0d96e86d48874ba1",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 111.9,
-      "story_size": 1,
-      "image_local": "images/news_93ba30cae9031209748e.jpg"
-    },
-    {
-      "title": "कति पुग्यो डलरको मूल्य ?",
-      "link": "https://www.ratopati.com/story/613832/how-much-has-the-dollar-value-reached",
-      "description": "काठमाडौँ, ९ पुसः नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ २६ पैसा र बिक्रीदर १४८ रुपैयाँ ८६ पैसा निर्धारण गरिएको छ",
-      "published": "2026-12-24T00:07:26+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://rpcdn.ratopati.com/media/albums/forex_3HNlavACP4.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "c6a398387b7643bc",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 111.8,
-      "story_size": 1,
-      "image_local": "images/news_172e31f280004e3751b5.jpg"
+      "image_local": "images/news_930d5369ba218443a145.webp"
     }
   ],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. पश्चिमी न्यूनचापीय प्रणालीको आंशिक प्रभाव : आज यी चार प्रदेशमा वर्षा र हिमपातको सम्भावना\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613836/partial-impact-of-western-low-pressure-system-chance-of-rain-and-snowfall-in-these-four-provinces-today\n\n2. एकीकृत आमसञ्चार कानुन ल्याउने तयारी\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233769\n\n3. नेपालको बहुजातीय र बहुसांस्कृतिक पहिचान अमूल्य सम्पत्ति : अध्यक्ष दाहाल\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613835/nepals-multi-ethnic-and-multicultural-identity-is-a-priceless-asset-chairman-dahal\n\n4. उधौली, यमरीपुन्हीं र ज्यापू दिवस सामाजिक उत्तरदायित्व र साझा भविष्य निर्माणका माध्यम : उपराष्ट्रपति\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613834/udhauli-yamaripunhi-and-jyapu-days-are-means-of-social-responsibility-and-building-a-common-future-vice-president\n\n5. सरकारभन्दा ठेकदार बलियो : म्याद सकिएको ३ वर्ष बित्यो, ४ करोडको पुल पिलरमा सीमित\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613728/contractors-are-stronger-than-the-government-3-years-have-passed-since-the-deadline-the-bridge-worth-rs-40-million-is-limited-to-pillars\n\n6. मौलिक पर्वको संरक्षण र पुस्तान्तरणमा युवा पुस्ताको सक्रियता आवश्यक : राष्ट्रपति पौडेल\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613833/young-generations-activism-is-essential-in-preserving-and-passing-on-traditional-festivals-president-poudel\n\n7. युवा समेट्न दलहरू लचक\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233768\n\n8. कति पुग्यो डलरको मूल्य ?\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613832/how-much-has-the-dollar-value-reached\n\n— I Am From Hetauda"
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. सबै समुदायको पहिचान र सम्मानले राष्ट्रिय एकता बलियो हुन्छ : सभापति लामिछाने\nस्रोत: Ratopati, Gorkhapatra Online, Khabarhub\nhttps://www.ratopati.com/story/613889/national-unity-is-strengthened-through-the-recognition-and-respect-of-all-communities-chairman-lamichhane\n\n2. मोटरसाइकल र स्कुटर ठोक्किँदा नगरप्रहरीको मृत्यु\nस्रोत: Thaha Khabar, OnlineKhabar\nhttps://www.thahakhabar.com/detail/314239\n\n3. निक्षेप, कर्जा र डिजिटल बैंकिङमा राष्ट्रिय वाणिज्य बैंक अग्रणी स्थानमा छ : प्रमुख कार्यकारी अधिकृत खनाल\nस्रोत: Ratopati, Kendrabindu\nhttps://www.ratopati.com/story/613890/rastriya-banijya-bank-is-at-the-forefront-in-deposits-loans-and-digital-banking-ceo-khanal\n\n4. कङ्गोमा हेलिकप्टर दुर्घटना, तीन जनाको मृत्यु\nस्रोत: Gorkhapatra Online, Ratopati\nhttps://gorkhapatraonline.com/news/233836\n\n5. कर्णालीलाई प्राथमिकतामा राखेर सरकारले काम गरिरहेको छ: सञ्चारमन्त्री डा. तिमिल्सिना\nस्रोत: Gorkhapatra Online, Ratopati\nhttps://gorkhapatraonline.com/news/233832\n\n6. नेचर गाइड पेसामा युवाको आकर्षण बढ्दै\nस्रोत: Khabarhub, OnlineKhabar\nhttps://khabarhub.com/2026/24/1061391/\n\n7. बागमतीको आन्तरिक राजस्व सङ्कलन ४० प्रतिशत बढ्यो\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613861/bagmatis-internal-revenue-collection-increases-by-40-percent\n\n8. हेटौँडामा २४० स्मार्ट सडक लाइट सञ्चालनमा, अनलाइन प्रणालीबाट नियन्त्रण गरिने\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/613877/240-smart-street-lights-in-operation-in-hetauda-to-be-controlled-through-online-system\n\n— I Am From Hetauda"
 }
