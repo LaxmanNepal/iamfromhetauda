@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:07:04.402205+00:00",
+  "updated_at": "2026-12-24T00:25:23.634058+00:00",
   "sources": [
     "OnlineKhabar",
     "Setopati",
@@ -15,6 +15,25 @@
     "Gorkhapatra Online"
   ],
   "items": [
+    {
+      "title": "पश्चिमी न्यूनचापीय प्रणालीको आंशिक प्रभाव : आज यी चार प्रदेशमा वर्षा र हिमपातको सम्भावना",
+      "link": "https://www.ratopati.com/story/613836/partial-impact-of-western-low-pressure-system-chance-of-rain-and-snowfall-in-these-four-provinces-today",
+      "description": "काठमाडौँ । हाल नेपालमा पश्चिमी न्यूनचापीय प्रणालीको आंशिक प्रभाव रहेको मौसम पूर्वानुमान महाशाखाले जनाएको छ । जसको प्रभावले बागमती र गण्डकी प्रदेशको हिमाली भूभागमा साधरणतया बादल लागेको छ भने कोशी, मधेश, लुम्बिनी प्रदेश तथा बागमती र",
+      "published": "2026-12-24T00:20:59+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/himpat-mustang-1_yFdLjlyqe1.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "aff614a256fa705e",
+      "source_count": 1,
+      "verified": false,
+      "local": true,
+      "score": 130.7,
+      "story_size": 1,
+      "image_local": "images/news_07d3c033a4f8f348d1de.webp"
+    },
     {
       "title": "एनएफएल नेपाली फुटबलको नयाँ युगको सुरुआत हो : मन्त्री पोखरेल",
       "link": "https://gorkhapatraonline.com/news/233765",
@@ -32,9 +51,197 @@
       "source_count": 3,
       "verified": true,
       "local": false,
-      "score": 134.4,
+      "score": 117.1,
       "story_size": 3,
       "image_local": "images/news_c8fd828b24e100a0e105.jpg"
+    },
+    {
+      "title": "एकीकृत आमसञ्चार कानुन ल्याउने तयारी",
+      "link": "https://gorkhapatraonline.com/news/233769",
+      "description": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस ९ गते । सरकारले आमसञ्चार क्षेत्रको समग्र व्यवस्थापनका लागि नयाँ एकीकृत कानुन ल्याउने तयारी गरेको छ । छापाखाना तथा प्रकाशनसम्बन्धी ऐन, २०४८; राष्ट्...",
+      "published": "2026-12-24T06:09:14+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/397912/conversions/suchana-tatha-sanchar-mantralaya-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "0ce5583a5413dd35",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.9,
+      "story_size": 1,
+      "image_local": "images/news_b3dca9befbca55853ceb.jpg"
+    },
+    {
+      "title": "नेपालको बहुजातीय र बहुसांस्कृतिक पहिचान अमूल्य सम्पत्ति : अध्यक्ष दाहाल",
+      "link": "https://www.ratopati.com/story/613835/nepals-multi-ethnic-and-multicultural-identity-is-a-priceless-asset-chairman-dahal",
+      "description": "काठमाडौँ। राष्ट्रियसभा अध्यक्ष नारायणप्रसाद दाहालले किराँत समुदायको सांस्कृतिक पर्व उधौली, धान्य पूर्णिमा तथा नेवार समुदायको यःमरिपुन्हीं र ज्यापू दिवसका अवसरमा स्वदेश तथा विदेशमा रहेका नेपाली दिदीबहिनी तथा दाजुभाइमा सुख, शान्ति, समृद्धि, सुस्वास्थ्य एवम् दीर्घायुको शुभकामना",
+      "published": "2026-12-24T00:19:24+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/narayan-dahal_xS8pONRZ1D.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "8cdf3671e6981e45",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.6,
+      "story_size": 1,
+      "image_local": "images/news_5075aa7e6ecf766a83d1.jpg"
+    },
+    {
+      "title": "उधौली, यमरीपुन्हीं र ज्यापू दिवस सामाजिक उत्तरदायित्व र साझा भविष्य निर्माणका माध्यम : उपराष्ट्रपति",
+      "link": "https://www.ratopati.com/story/613834/udhauli-yamaripunhi-and-jyapu-days-are-means-of-social-responsibility-and-building-a-common-future-vice-president",
+      "description": "काठमाडौँ । उपराष्ट्रपति रामसहाय प्रसाद यादवले उधौली पर्व, यमरीपुन्हीं (धान्य पूर्णिमा) र ज्यापू दिवस उत्सव मात्र नभई सामाजिक उत्तरदायित्व, आपसी सम्मान र साझा भविष्य निर्माणका माध्यम भएको बताएका छन् । उधौली पर्व, यमरीपुन्हीं (धान्यपूर्णिमा) तथा ज्यापू",
+      "published": "2026-12-24T00:16:46+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/ram-sahaya-prasad-yadav_AsQTy7lBZn.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "d10f4cbdc25303f7",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.4,
+      "story_size": 1,
+      "image_local": "images/news_b1e93cc45ee938ba6584.jpg"
+    },
+    {
+      "title": "सरकारभन्दा ठेकदार बलियो : म्याद सकिएको ३ वर्ष बित्यो, ४ करोडको पुल पिलरमा सीमित",
+      "link": "https://www.ratopati.com/story/613728/contractors-are-stronger-than-the-government-3-years-have-passed-since-the-deadline-the-bridge-worth-rs-40-million-is-limited-to-pillars",
+      "description": "सुर्खेत । म्याद सकिएको तीन वर्ष बितिसक्दा पनि जाजरकोटको छेडागाड नगरपालिका–१ र वडा नम्बर ४ जोड्ने साल्मा खोला पक्की पुल अलपत्र अवस्थामा छ । निर्माणको जिम्मा लिएको ठेकदार कम्पनी नेपाल मेघा सिस्ने जेभी, नेपालगन्जले फिल्डमा",
+      "published": "2026-12-24T00:15:00+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/bridge-alapatra_3t887NCG4e.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "e346ed6820a5c808",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.3,
+      "story_size": 1,
+      "image_local": "images/news_1f5e5cae6524768b84ad.webp"
+    },
+    {
+      "title": "मौलिक पर्वको संरक्षण र पुस्तान्तरणमा युवा पुस्ताको सक्रियता आवश्यक : राष्ट्रपति पौडेल",
+      "link": "https://www.ratopati.com/story/613833/young-generations-activism-is-essential-in-preserving-and-passing-on-traditional-festivals-president-poudel",
+      "description": "काठमाडौँ । राष्ट्रपति रामचन्द्र पौडेलले उधौली पर्वले सांस्कृतिक, जातीय र भाषिक विविधतालाई एक सूत्रमा गाँसेर सामाजिक सद्भाव, राष्ट्रिय एकता र साझा नेपाली पहिचान कायम गर्न महत्वपूर्ण भूमिका निर्वाह गरेको बताएका छन् । उधौली पर्व २०८३ का",
+      "published": "2026-12-24T00:13:18+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/ram-chandra-poudel_53AjVvTzIE.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "4b9a3113e074fa5f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.2,
+      "story_size": 1,
+      "image_local": "images/news_4478e7d6064444878c62.jpg"
+    },
+    {
+      "title": "युवा समेट्न दलहरू लचक",
+      "link": "https://gorkhapatraonline.com/news/233768",
+      "description": "काठमाडौँ, पुस ९ गते । गत वर्ष भदौ २३ र २४ गते भ्रष्टाचार, नातावाद र सामाजिक सञ्जाल प्रतिबन्धविरुद्ध सडकमा उत्रिएका युवापुस्ताको दबाबका कारण तत्कालीन सरकार ढल्यो । अन्तरिम सरकारमार्...",
+      "published": "2026-12-24T05:54:08+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "politics",
+      "image": "https://gorkhapatraonline.com/storage/media/397911/conversions/abd070d5-f2ac-4b8b-be26-8f1c179ab2a4-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "0d96e86d48874ba1",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.9,
+      "story_size": 1,
+      "image_local": "images/news_93ba30cae9031209748e.jpg"
+    },
+    {
+      "title": "कति पुग्यो डलरको मूल्य ?",
+      "link": "https://www.ratopati.com/story/613832/how-much-has-the-dollar-value-reached",
+      "description": "काठमाडौँ, ९ पुसः नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ २६ पैसा र बिक्रीदर १४८ रुपैयाँ ८६ पैसा निर्धारण गरिएको छ",
+      "published": "2026-12-24T00:07:26+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://rpcdn.ratopati.com/media/albums/forex_3HNlavACP4.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "c6a398387b7643bc",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.8,
+      "story_size": 1,
+      "image_local": "images/news_172e31f280004e3751b5.jpg"
+    },
+    {
+      "title": "आजको पञ्चाङ्ग तथा राशिफल : जान्नुहोस् तपाईंको भाग्य",
+      "link": "https://www.ratopati.com/story/613831/todays-almanack-and-horoscope-know-your-destiny",
+      "description": "आजको पञ्चाङ्ग वि.सं. २०८३ साल पौष ९ गते, बिहीबार । ईस्वी सन् २०२६ डिसेम्बर २४ तारिख । नेपाल संवत् ११४७ । रौद्र संवत्सर । दक्षिणायन । हेमन्त ऋतु । श्रीशाके १९४८ । मङ्सिर शुक्लपक्ष । तिथि–पूर्णिमा, बिहान",
+      "published": "2026-12-24T00:02:57+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/horoscope_XkWmpVM1yU.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "2a3bfa149db5d63d",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.5,
+      "story_size": 1,
+      "image_local": "images/news_3f09ac2e5e6c89788b01.jpg"
+    },
+    {
+      "title": "नेटफ्लिक्स फिल्ममा १२ दिन काम गरेर फर्किएका किरण",
+      "link": "https://www.setopati.com/art/interview/405539",
+      "description": "त्यो फोन म्याडक फिल्मस्को ब्यानरमा नेटफ्लिक्सका लागि बन्न लागेको सिनेमामा काम गर्ने प्रस्ताव थियो। अझ फिल्ममा जयदीप अहलावत र विजय वर्माजस्ता कलाकार थिए।",
+      "published": "2026-12-24T06:07:26+05:45",
+      "source": "Setopati",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Setopati"
+      ],
+      "id": "366c6178f3659cdc",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.8,
+      "story_size": 1
+    },
+    {
+      "title": "यी प्रदेश र स्थानमा हुनेछ आज वर्षा र हिमपात",
+      "link": "https://baahrakhari.com/detail/511087",
+      "description": "गण्डकी र कर्णाली प्रदेशका हिमाली भूभागका थोरै स्थानमा तथा वाग्मती र सुदूरपश्चिम प्रदेशका हिमाली भूभागका एक–दुई स्थानमा हल्का वर्षा र हिमपातको सम्भावना छ ।",
+      "published": "2026-12-24T05:58:17+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "9512478754513dc7",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.2,
+      "story_size": 1
     },
     {
       "title": "सुनकोशीका तीन ठाउँमा अस्थायी बेलिब्रिज जडान सुरु, पुसभित्रै सञ्चालनमा ल्याइने",
@@ -52,9 +259,99 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 125.9,
+      "score": 108.6,
       "story_size": 2,
       "image_local": "images/news_d0ffefb49b662cc8b28e.jpg"
+    },
+    {
+      "title": "अमेरिकी डलरको मूल्य कति छ ?",
+      "link": "https://baahrakhari.com/detail/511086",
+      "description": "",
+      "published": "2026-12-24T05:45:47+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "12ff24a7fc8eee6b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.4,
+      "story_size": 1
+    },
+    {
+      "title": "बिहीबारका लागि विदेशी मुद्राको विनिमयदर तोकियो",
+      "link": "https://khabarhub.com/2026/24/1061320/",
+      "description": "काठमाडौँ– नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ २६ पैसा र बिक्रीदर १४८ रुपैयाँ ८६ पैसा निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५८ रुपैयाँ ४२ पैसा र बिक्रीदर १५९ रुपैयाँ ०६ पैसा, युके पाउण्ड स्ट्रलिङ एकको खरिददर १८९ रुपैयाँ [&#8230;]",
+      "published": "2026-12-23T23:57:25+00:00",
+      "source": "Khabarhub",
+      "category": "business",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "44caeac144117fea",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.1,
+      "story_size": 1
+    },
+    {
+      "title": "बिहीबार भगवान विष्णुको पूजा गर्नुहोस्",
+      "link": "https://khabarhub.com/2026/24/1061318/",
+      "description": "काठमाडौँ– आज २०८३ साल पुस ९ गते बिहीबार । सन् २०२६ डिसेम्बर २४ तारिख । मङ्सिर शुक्ल पक्षको पूर्णिमा तिथि। बिहीबार देवताका गुरु वृहस्पति तथा भगवान श्री हरि विष्णुको पूजा गरिन्छ। आजको दिन व्रत बस्नाले धन, पुत्र तथा विद्या प्राप्ति हुने विश्वास छ। नारायण स्वरूपमा पूजा गरिँदा सुख, समृद्धि, ज्ञान र पारिवारिक सौहार्दता मिल्ने विश्वास [&#8230;]",
+      "published": "2026-12-23T23:55:04+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "f8293ac6ffd70db3",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.0,
+      "story_size": 1
+    },
+    {
+      "title": "आज २०८३ साल पुस ९ गते बिहीबारको राशिफल",
+      "link": "https://khabarhub.com/2026/24/1061314/",
+      "description": "काठमाडौँ – २०८३ साल पुस ९ गते बिहीबार सन् २०२६ डिसेम्बर २४ तारिख। मङ्सिर शुक्ल पक्षको पूर्णिमा तिथि। उधौली पर्व । यःमरि पुन्हि । ज्यापु दिवस आजै परेका छन् । नक्षत्र अनुसार १२ वटा राशि हुन्छन्। चन्द्रमा अनुसार राशि र नक्षत्रका पद अनुसार नाम राखिन्छ। त्यही आधारमा व्यक्तिको दैनिकीको विषयमा भविष्यवाणी हुन्छ। खबरहबका लागि ज्योतिष [&#8230;]",
+      "published": "2026-12-23T23:41:22+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "4257c6d003f0c68d",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.1,
+      "story_size": 1
+    },
+    {
+      "title": "खगेन्द्र सुनारलक्षित क्रान्तिशिखाको टिप्पणी- ‘हामीलाई लाज लाग्नुपर्ने हो, सभ्य समाजको कुरा गर्न’",
+      "link": "https://www.onlinekhabar.com/2026/12/2083392/khagendra-sunarakshit-krantishikhas-comment-we-should-be-ashamed-to-talk-about-a-civilized-society",
+      "description": "'अपराधलाई ग्ल्यामराइज गरेर, अपराधसँग जोडिएका जनप्रतिनिधिलाई सेलिब्रिटी बनाएर सभ्य समाज बन्दैन,' क्रान्तिशिखाले लेखेकी छन् ।",
+      "published": "2026-12-23T23:38:16+00:00",
+      "source": "OnlineKhabar",
+      "category": "society",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "5ec99245ef9b8111",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 106.9,
+      "story_size": 1
     },
     {
       "title": "फौजदारी न्याय प्रणालीलाई प्रभावकारी र विश्वसनीय बनाउनुपर्छः प्रधान न्यायाधीश शर्मा",
@@ -72,9 +369,27 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 123.4,
+      "score": 106.2,
       "story_size": 2,
       "image_local": "images/news_e95d00a29ba25d2a119b.jpg"
+    },
+    {
+      "title": "अमेरिकी र क्यानेडियन डलरको भाउ बढ्यो, युरो र पाउण्डको भाउ घट्यो",
+      "link": "https://www.onlinekhabar.com/2026/12/2083387/%e0%a4%85%e0%a4%ae%e0%a5%87%e0%a4%b0%e0%a4%bf%e0%a4%95%e0%a5%80-%e0%a4%b0-%e0%a4%95%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%a8%e0%a5%87%e0%a4%a1%e0%a4%bf%e0%a4%af%e0%a4%a8-%e0%a4%a1%e0%a4%b2%e0%a4%b0",
+      "description": "९ पुस, काठमाडौं । राष्ट्र बैंकले आजका लागि निर्धारण गरेको विदेशी मुद्राको विनिमयदर अनुसार अमेरिकी र क्यानेडियन डलरको भाउ बढेको छ । युरो, पाउण्ड स्टर्लिङ, स्वीस फ्र्यांक र अष्ट्रेलियन डलरको भाउ भने हिजोको तुलनामा आज केही घटेको छ । सिंगापुर डलरको भाउ भने आज स्थीर छ । राष्ट्र बैंकका अनुसार आज अमेरिकी डलर एकको खरिददर [&#8230;]",
+      "published": "2026-12-23T23:16:54+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "7d404487c1c697da",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 105.4,
+      "story_size": 1
     },
     {
       "title": "हेटौँडा अवैध तास कारखानाबाट को- को पक्राउ परे ?",
@@ -91,7 +406,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 117.7,
+      "score": 100.5,
       "story_size": 1,
       "image_local": "images/news_597d53045d897a29e8bc.webp"
     },
@@ -111,47 +426,9 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 116.5,
+      "score": 99.2,
       "story_size": 2,
       "image_local": "images/news_16e4ce3fa3efd2f368ba.jpg"
-    },
-    {
-      "title": "ठेक्का तोड्ने चेतावनीपछि तित्याङ–भकुण्डे सडक निर्माणले गति लियो",
-      "link": "https://khabarhub.com/2026/23/1061290/",
-      "description": "बागलुङ &#8211; ठेक्का रद्द गर्ने चेतावनीपछि बागलुङको अदालतचौपारी–तित्याङ–भकुण्डे सडक निर्माणले गति लिएको छ। निर्माण व्यवसायीको ढिलासुस्तीका कारण तीन वर्षदेखि अलपत्र रहेको सडकमा अहिले ग्राभेलका लागि सबबेस बिछ्याउने काम भइरहेको छ। निर्माणमा लामो समयसम्म प्रगति नभएपछि दुई साताअघि जिल्ला प्रशासन कार्यालयले ठेक्का रद्द गर्ने चेतावनी दिएको थियो। प्रमुख जिल्ला अधिकारी कृष्णप्रसाद आचार्यको रोहबरमा निर्माण व्यवसायी, आयोजना [&#8230;]",
-      "published": "2026-12-23T15:30:00+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub",
-        "Ratopati"
-      ],
-      "id": "61836fe8203c319e",
-      "source_count": 2,
-      "verified": true,
-      "local": false,
-      "score": 115.6,
-      "story_size": 2
-    },
-    {
-      "title": "तास कारखानामा छापा, एक चिनियाँसहित पाँच जना पक्राउ",
-      "link": "https://gorkhapatraonline.com/news/233759",
-      "description": "सरिता दाहालहेटौंडा, पुस ८ गते । मकवानपुर प्रशासन र प्रहरी कार्यालयले तास बनाउने कारखानामा छापा हानेको छ । छापा गर्दा अवैध उत्पादन भइरहेको पाइएपछि पाँच जनालाई प्रहरीले नियन्त्रणमा ल...",
-      "published": "2026-12-23T19:59:49+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/397892/conversions/Arrest1-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "f9e1759c80a8e647",
-      "source_count": 1,
-      "verified": false,
-      "local": true,
-      "score": 107.5,
-      "story_size": 1,
-      "image_local": "images/news_cdf9f47bfe14b9977d6d.jpg"
     },
     {
       "title": "ऋण असुलीबाट समस्याग्रस्त तीन सहकारीका ६५९ जनाले पाए बचत फिर्ता",
@@ -169,7 +446,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 107.3,
+      "score": 90.0,
       "story_size": 2
     },
     {
@@ -187,7 +464,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.5,
+      "score": 88.2,
       "story_size": 1,
       "image_local": "images/news_9df3d824e4f94de3f5fc.webp"
     },
@@ -206,7 +483,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.4,
+      "score": 85.2,
       "story_size": 1,
       "image_local": "images/news_870cbb0868aa0fafa220.jpg"
     },
@@ -225,7 +502,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.7,
+      "score": 83.4,
       "story_size": 1
     },
     {
@@ -243,7 +520,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.4,
+      "score": 83.2,
       "story_size": 1
     },
     {
@@ -261,7 +538,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 100.3,
+      "score": 83.1,
       "story_size": 1
     },
     {
@@ -279,7 +556,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.2,
+      "score": 82.9,
       "story_size": 1
     },
     {
@@ -297,7 +574,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.2,
+      "score": 82.9,
       "story_size": 1,
       "image_local": "images/news_822b6c4968142fa0295b.jpg"
     },
@@ -316,7 +593,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.8,
+      "score": 82.6,
       "story_size": 1
     },
     {
@@ -334,7 +611,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 99.8,
+      "score": 82.5,
       "story_size": 1
     },
     {
@@ -352,7 +629,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.6,
+      "score": 82.3,
       "story_size": 1,
       "image_local": "images/news_224dfbf32ebb4430e2ee.jpg"
     },
@@ -371,7 +648,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.5,
+      "score": 82.3,
       "story_size": 1,
       "image_local": "images/news_cddd256b9dd962c66b66.jpg"
     },
@@ -390,7 +667,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.4,
+      "score": 82.2,
       "story_size": 1,
       "image_local": "images/news_8fd86ee19d9592a558df.jpg"
     },
@@ -409,7 +686,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.4,
+      "score": 82.1,
       "story_size": 1,
       "image_local": "images/news_de3626a5746bb2299c93.jpg"
     },
@@ -428,25 +705,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.4,
-      "story_size": 1
-    },
-    {
-      "title": "पोखरा–दुबई नियमित उडानको तीन महिनामा करिब २१ हजार यात्रुले गरे हवाई यात्रा",
-      "link": "https://baahrakhari.com/detail/511082",
-      "description": "",
-      "published": "2026-12-23T23:10:41+05:45",
-      "source": "Baahrakhari",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "6fc49413bec6c6fa",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 99.3,
+      "score": 82.1,
       "story_size": 1
     },
     {
@@ -464,7 +723,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.2,
+      "score": 81.9,
       "story_size": 1,
       "image_local": "images/news_99b3cb3d802cabe3ac49.jpg"
     },
@@ -483,27 +742,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.1,
+      "score": 81.9,
       "story_size": 1,
       "image_local": "images/news_3f3f88f2f60e2547151e.png"
-    },
-    {
-      "title": "इटालीमा कोरोना संक्रमणमा वृद्धि, ज्येष्ठ नागरिकलाई सतर्क रहन आग्रह",
-      "link": "https://baahrakhari.com/detail/511081",
-      "description": "",
-      "published": "2026-12-23T23:04:09+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "81a85e39838fed1d",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 98.8,
-      "story_size": 1
     },
     {
       "title": "धकेलियो नाउर र झारल गणना",
@@ -520,7 +761,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.6,
+      "score": 81.4,
       "story_size": 1,
       "image_local": "images/news_2e12cab781d3fb5e8bbe.jpg"
     },
@@ -539,7 +780,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.3,
+      "score": 81.0,
       "story_size": 1,
       "image_local": "images/news_7fcc4c27ab9ac6dc7c30.webp"
     },
@@ -558,7 +799,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.1,
+      "score": 80.8,
       "story_size": 1,
       "image_local": "images/news_514054c2c06c594d29ff.webp"
     },
@@ -577,7 +818,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.9,
+      "score": 80.6,
       "story_size": 1,
       "image_local": "images/news_5f7a48517659db0b7ccc.jpg"
     },
@@ -596,7 +837,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.6,
+      "score": 80.4,
       "story_size": 1,
       "image_local": "images/news_c537499ddb9c7110ef2b.webp"
     },
@@ -615,7 +856,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.6,
+      "score": 80.3,
       "story_size": 1,
       "image_local": "images/news_32bf5d13b2bed1473e79.webp"
     },
@@ -634,7 +875,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.5,
+      "score": 80.3,
       "story_size": 1,
       "image_local": "images/news_a0fb27df789bf33c4d57.webp"
     },
@@ -653,7 +894,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.6,
+      "score": 79.4,
       "story_size": 1,
       "image_local": "images/news_c183b17e6aba8ff55784.jpg"
     },
@@ -672,7 +913,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.5,
+      "score": 79.2,
       "story_size": 1
     },
     {
@@ -690,7 +931,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.5,
+      "score": 79.2,
       "story_size": 1,
       "image_local": "images/news_b81ba5c85e7cff77ebf8.jpg"
     },
@@ -709,7 +950,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.4,
+      "score": 79.1,
       "story_size": 1,
       "image_local": "images/news_7aad21274c898c19422b.png"
     },
@@ -728,7 +969,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.1,
+      "score": 78.8,
       "story_size": 1
     },
     {
@@ -746,7 +987,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.9,
+      "score": 78.6,
       "story_size": 1
     },
     {
@@ -764,7 +1005,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.6,
+      "score": 78.4,
       "story_size": 1,
       "image_local": "images/news_c62f5bc945190ff24d48.jpg"
     },
@@ -783,7 +1024,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.5,
+      "score": 78.3,
       "story_size": 1,
       "image_local": "images/news_53f83e16491a5af0b435.jpg"
     },
@@ -802,7 +1043,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.4,
+      "score": 78.1,
       "story_size": 1,
       "image_local": "images/news_9aec864ab6a3f5d8ade1.webp"
     },
@@ -821,28 +1062,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.1,
+      "score": 77.8,
       "story_size": 1,
       "image_local": "images/news_8dd428b703bd0637f012.png"
-    },
-    {
-      "title": "कान्तिपुर, लालीगुराँस र कृषि विकास सहकारीका ६५९ बचतकर्ताले पाए बचत फिर्ता",
-      "link": "https://www.ratopati.com/story/613814/659-savers-of-kantipur-laligurans-and-agricultural-development-cooperatives-received-their-savings-back",
-      "description": "काठमाडौँ। समस्याग्रस्त सहकारी व्यवस्थापन समितिको कार्यालयले पछिल्लो दुई हप्ताको अवधिमा तीनवटा समस्याग्रस्त सहकारीका ६५९ जना बचतकर्तालाई बचत रकम फिर्ता गरेको छ। समितिले मिति २०८१ मंसिर २५ देखि पुस ८ गतेसम्म कृषि विकास, कान्तिपुर र श्री लालीगुराँस",
-      "published": "2026-12-23T15:35:55+00:00",
-      "source": "Ratopati",
-      "category": "business",
-      "image": "https://npcdn.ratopati.com/media/news/sahakari_aKSC0rzqns.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "aa6810ce49d9ae4c",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 95.0,
-      "story_size": 1,
-      "image_local": "images/news_e4a506e92f8f0ac55647.jpg"
     },
     {
       "title": "रास्वपा छानबिन समिति संयोजकलाई प्रश्न- खगेन्द्र सुनारको अडियो प्राविधिक परीक्षण किन गर्नुभएन ?",
@@ -859,7 +1081,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.9,
+      "score": 77.7,
       "story_size": 1
     },
     {
@@ -877,7 +1099,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.9,
+      "score": 77.7,
       "story_size": 1
     },
     {
@@ -895,8 +1117,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.9,
+      "score": 77.7,
       "story_size": 1
+    },
+    {
+      "title": "कान्तिपुर, लालीगुराँस र कृषि विकास सहकारीका ६५९ बचतकर्ताले पाए बचत फिर्ता",
+      "link": "https://www.ratopati.com/story/613814/659-savers-of-kantipur-laligurans-and-agricultural-development-cooperatives-received-their-savings-back",
+      "description": "काठमाडौँ। समस्याग्रस्त सहकारी व्यवस्थापन समितिको कार्यालयले पछिल्लो दुई हप्ताको अवधिमा तीनवटा समस्याग्रस्त सहकारीका ६५९ जना बचतकर्तालाई बचत रकम फिर्ता गरेको छ। समितिले मिति २०८१ मंसिर २५ देखि पुस ८ गतेसम्म कृषि विकास, कान्तिपुर र श्री लालीगुराँस",
+      "published": "2026-12-23T15:35:55+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/sahakari_aKSC0rzqns.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "aa6810ce49d9ae4c",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 77.7,
+      "story_size": 1,
+      "image_local": "images/news_e4a506e92f8f0ac55647.jpg"
     },
     {
       "title": "इनम र चोलेन्द्र जोडिएको ठगी प्रकरणमा ९ जनाविरुद्ध मुद्दा चलाउने राय, प्रहरीले बुझायो प्रतिवेदन",
@@ -913,7 +1154,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.9,
+      "score": 77.7,
       "story_size": 1,
       "image_local": "images/news_e5071c755489b46c0f3a.jpg"
     },
@@ -932,7 +1173,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.8,
+      "score": 77.6,
       "story_size": 1
     },
     {
@@ -950,7 +1191,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.8,
+      "score": 77.5,
       "story_size": 1
     },
     {
@@ -968,43 +1209,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.8,
-      "story_size": 1
-    },
-    {
-      "title": "‘बालेन सरकारबाट दुई पटक धोका खाएँ, अब नयाँ सहमति गर्दिनँ’",
-      "link": "https://www.onlinekhabar.com/2026/12/2083188/i-was-betrayed-twice-by-the-balen-government-i-will-not-make-a-new-agreement-now",
-      "description": "सहमति त यही सरकारसँग दुई–दुई पटक भइसकेको छ । तर दुवै पटक धोका भएको छ । अब फेरि के सहमति गर्ने ? पहिले भएका सहमति नै कार्यान्वयन हुनुपर्छ ।",
-      "published": "2026-12-23T16:16:50+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "d6c77b14b0d7d5b8",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 94.7,
-      "story_size": 1
-    },
-    {
-      "title": "चारपटक विश्वकप खेलेको क्यानडा, ओडीआई मान्यता जोगाउन किन असफल ?",
-      "link": "https://www.onlinekhabar.com/2026/12/2082988/why-has-canada-which-has-played-in-the-world-cup-four-times-failed-to-maintain-its-odi-status",
-      "description": "चारपटक ओडीआई विश्वकप खेलेको क्यानडाले सन् २०१४ मा ओडीआई मान्यता गुमाएको थियो। ९ वर्षपछि पुनः त्यो हैसियत प्राप्त गरेको भएपनि ३ वर्षमै फेरि मान्यता गुमाउनु क्यानडाको क्रिकेट यात्रामा अर्को ठूलो धक्का हो।",
-      "published": "2026-12-23T16:16:39+00:00",
-      "source": "OnlineKhabar",
-      "category": "world",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "3840ec4cf57e6332",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 94.7,
+      "score": 77.5,
       "story_size": 1
     },
     {
@@ -1022,9 +1227,45 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.7,
+      "score": 77.5,
       "story_size": 1,
       "image_local": "images/news_8de750f32e13ada2db1f.png"
+    },
+    {
+      "title": "‘बालेन सरकारबाट दुई पटक धोका खाएँ, अब नयाँ सहमति गर्दिनँ’",
+      "link": "https://www.onlinekhabar.com/2026/12/2083188/i-was-betrayed-twice-by-the-balen-government-i-will-not-make-a-new-agreement-now",
+      "description": "सहमति त यही सरकारसँग दुई–दुई पटक भइसकेको छ । तर दुवै पटक धोका भएको छ । अब फेरि के सहमति गर्ने ? पहिले भएका सहमति नै कार्यान्वयन हुनुपर्छ ।",
+      "published": "2026-12-23T16:16:50+00:00",
+      "source": "OnlineKhabar",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "d6c77b14b0d7d5b8",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 77.4,
+      "story_size": 1
+    },
+    {
+      "title": "चारपटक विश्वकप खेलेको क्यानडा, ओडीआई मान्यता जोगाउन किन असफल ?",
+      "link": "https://www.onlinekhabar.com/2026/12/2082988/why-has-canada-which-has-played-in-the-world-cup-four-times-failed-to-maintain-its-odi-status",
+      "description": "चारपटक ओडीआई विश्वकप खेलेको क्यानडाले सन् २०१४ मा ओडीआई मान्यता गुमाएको थियो। ९ वर्षपछि पुनः त्यो हैसियत प्राप्त गरेको भएपनि ३ वर्षमै फेरि मान्यता गुमाउनु क्यानडाको क्रिकेट यात्रामा अर्को ठूलो धक्का हो।",
+      "published": "2026-12-23T16:16:39+00:00",
+      "source": "OnlineKhabar",
+      "category": "world",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "3840ec4cf57e6332",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 77.4,
+      "story_size": 1
     },
     {
       "title": "लगानीमा बन्देजात्मक व्यवस्था सहित नयाँ आमसञ्चार विधेयक",
@@ -1041,7 +1282,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.6,
+      "score": 77.4,
       "story_size": 1
     },
     {
@@ -1059,7 +1300,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.6,
+      "score": 77.4,
       "story_size": 1
     },
     {
@@ -1077,7 +1318,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.4,
+      "score": 77.2,
       "story_size": 1
     },
     {
@@ -1095,7 +1336,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.3,
+      "score": 77.1,
       "story_size": 1
     },
     {
@@ -1113,7 +1354,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.3,
+      "score": 77.0,
       "story_size": 1,
       "image_local": "images/news_a8196aa5a6a7d73aaf4b.jpg"
     },
@@ -1132,7 +1373,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.1,
+      "score": 76.9,
       "story_size": 1
     },
     {
@@ -1150,7 +1391,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.1,
+      "score": 76.8,
       "story_size": 1,
       "image_local": "images/news_e61b032baa588fc5245a.jpg"
     },
@@ -1169,7 +1410,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.9,
+      "score": 76.7,
       "story_size": 1
     },
     {
@@ -1187,7 +1428,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.7,
+      "score": 76.5,
       "story_size": 1,
       "image_local": "images/news_cb69430cfb171fb1288d.jpg"
     },
@@ -1206,7 +1447,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.6,
+      "score": 76.3,
       "story_size": 1
     },
     {
@@ -1224,7 +1465,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.5,
+      "score": 76.2,
       "story_size": 1,
       "image_local": "images/news_e3ed6644423582fb1289.jpg"
     },
@@ -1243,27 +1484,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.9,
+      "score": 75.7,
       "story_size": 1
-    },
-    {
-      "title": "क्रिसमस युद्धविरामको पूर्वसन्ध्यामा रुसको आक्रमण, युक्रेनमा कम्तीमा १४ जनाको मृत्यु",
-      "link": "https://www.ratopati.com/story/613807/russia-attacks-ukraine-on-eve-of-christmas-ceasefire-killing-at-least-14",
-      "description": "काठमाडाैँ। युक्रेनमा क्रिसमसका अवसरमा अस्थायी युद्धविराम लागू हुनुअघि रुसले गरेको हवाई आक्रमणमा कम्तीमा १४ जनाको मृत्यु भएको छ भने दुई दर्जनभन्दा बढी घाइते भएका छन्। युक्रेनी अधिकारीहरूका अनुसार राजधानी किभ, जापोरिजिया र निप्रो सहरमा रुसले ड्रोन",
-      "published": "2026-12-23T14:59:51+00:00",
-      "source": "Ratopati",
-      "category": "world",
-      "image": "https://npcdn.ratopati.com/media/news/p_geLkIf1dWr.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "f23557622e272d8d",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 92.5,
-      "story_size": 1,
-      "image_local": "images/news_06d5f165c03b55658866.webp"
     },
     {
       "title": "नाइजेरियामा दाउरा सङ्कलन गर्न गएकामाथि गोली चल्यो, २५ जनाको मृत्यु",
@@ -1280,46 +1502,26 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.3,
+      "score": 75.0,
       "story_size": 1
     },
     {
-      "title": "कांग्रेस दैलेखको सभापतिमा भुपेन्द्रबहादुर शाही निर्वाचित",
-      "link": "https://www.ratopati.com/story/613806/bhupendra-bahadur-shahi-elected-as-president-of-congress-dailekh",
-      "description": "‎सुर्खेत। नेपाली कांग्रेस दैलेखको सभापतिमा भूपेन्द्रबहादुर शाही निर्वाचित भएका छन्। ‎सभापतिका लागि भएको निर्वाचनमा शाहीले आफ्ना प्रतिस्पर्धी गणेशप्रसाद उपाध्यायलाई ४३ मतान्तरले पराजित गर्दै निर्वाचित भएका हुन्। ‎बुधबार भएको निर्वाचनमा कुल १४१८ मत खसेका थिए। जसमा शाहीले ७२८",
-      "published": "2026-12-23T14:56:30+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/bhadra_e34LihP0ad.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "c86aa48db745c5be",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 92.3,
-      "story_size": 1,
-      "image_local": "images/news_0eb5176e5febb45e8fb6.webp"
-    },
-    {
-      "title": "घरमा विक्रमको शव पुग्दा परिवार र छिमेकीसमेत भक्कानिए",
-      "link": "https://www.ratopati.com/story/613804/when-vikrams-body-arrived-at-the-house-the-family-and-neighbors-were-shocked",
-      "description": "धनगढी। संयुक्त राष्ट्रसङ्घीय शान्ति मिसनअन्तर्गत सिरियामा तैनाथ नेपाली सेनाका अमलदार विक्रमसिंह कार्कीको शव बुधबार उनको परिवारलाई हस्तान्तरण गरिएको छ। शान्ति सेनामा तैनाथ रहेकै समयमा इजरायली आक्रमणमा ज्यान गुमाएका उनको शव बुधबार नै काठमाडौँ ल्याइएको थियो। काठमाडौँबाट",
-      "published": "2026-12-23T14:45:00+00:00",
-      "source": "Ratopati",
+      "title": "ठेक्का तोड्ने चेतावनीपछि तित्याङ–भकुण्डे सडक निर्माणले गति लियो",
+      "link": "https://khabarhub.com/2026/23/1061290/",
+      "description": "बागलुङ &#8211; ठेक्का रद्द गर्ने चेतावनीपछि बागलुङको अदालतचौपारी–तित्याङ–भकुण्डे सडक निर्माणले गति लिएको छ। निर्माण व्यवसायीको ढिलासुस्तीका कारण तीन वर्षदेखि अलपत्र रहेको सडकमा अहिले ग्राभेलका लागि सबबेस बिछ्याउने काम भइरहेको छ। निर्माणमा लामो समयसम्म प्रगति नभएपछि दुई साताअघि जिल्ला प्रशासन कार्यालयले ठेक्का रद्द गर्ने चेतावनी दिएको थियो। प्रमुख जिल्ला अधिकारी कृष्णप्रसाद आचार्यको रोहबरमा निर्माण व्यवसायी, आयोजना [&#8230;]",
+      "published": "2026-12-23T15:30:00+00:00",
+      "source": "Khabarhub",
       "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/bikram_Hv2jX5hMND.webp",
+      "image": "",
       "related_sources": [
-        "Ratopati"
+        "Khabarhub"
       ],
-      "id": "61ac473b370390be",
+      "id": "61836fe8203c319e",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.6,
-      "story_size": 1,
-      "image_local": "images/news_569c6301d0f56cebc769.webp"
+      "score": 74.3,
+      "story_size": 1
     },
     {
       "title": "इजरायली आक्रमणबाट गाजामा मृत्यु हुनेको संख्या ७४ हजार ९६२ पुग्यो",
@@ -1336,7 +1538,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.3,
+      "score": 74.1,
       "story_size": 1
     },
     {
@@ -1354,7 +1556,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.1,
+      "score": 73.9,
       "story_size": 1
     },
     {
@@ -1372,7 +1574,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.1,
+      "score": 73.9,
       "story_size": 1
     },
     {
@@ -1390,7 +1592,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.7,
+      "score": 73.4,
       "story_size": 1
     },
     {
@@ -1408,27 +1610,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.6,
+      "score": 73.3,
       "story_size": 1
-    },
-    {
-      "title": "इनम प्रकरणमा चोलेन्द्रसहित ९ जनाविरूद्ध मुद्दा चलाउन प्रहरीको राय",
-      "link": "https://www.ratopati.com/story/613805/polices-opinion-on-filing-a-case-against-9-people-including-cholendra-in-the-inam-case",
-      "description": "काठमाडौँ। ठगी, सम्पत्ति शुद्धीकरण र राष्ट्र बैंक ऐन विपरीतको कसुरमा इनम सापकोटा, पूर्वप्रधान न्यायाधीश चोलेन्द्र शमशेर जबरासहित ९ जनाविरूद्ध मुद्दा चलाउन प्रहरीले राय दिएको छ। बुधबार करिब तीन महिनादेखिको अनुसन्धान सकेर सरकारी वकिलको कार्यालय काठमाडौँलाई अनुसन्धान",
-      "published": "2026-12-23T14:30:00+00:00",
-      "source": "Ratopati",
-      "category": "business",
-      "image": "https://npcdn.ratopati.com/media/news/inam-cholendra_JiODvr7dlU.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "0a5589047f4668e0",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 90.6,
-      "story_size": 1,
-      "image_local": "images/news_d7ae4c0df94aa93e028d.webp"
     },
     {
       "title": "इनम सापकोटा प्रकरण : नौ जनाविरुद्ध तीन कसुरमा मुद्दा चलाउन सिफारिस",
@@ -1445,9 +1628,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.0,
-      "story_size": 1,
-      "image_local": "images/news_9b7d58a454be0e558e7b.jpg"
+      "score": 72.7,
+      "story_size": 1
     },
     {
       "title": "इनम प्रकरण : प्रहरीले बुझायो अनुसन्धान प्रतिवेदन, १० जनालाई प्रतिवादी बनाउन सिफारिस",
@@ -1464,7 +1646,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.6,
+      "score": 72.4,
       "story_size": 1
     },
     {
@@ -1482,62 +1664,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.6,
-      "story_size": 1
-    },
-    {
-      "title": "चारपांग्रेमा ईभीको वर्चस्व, मोटरसाइकलमा ९२ प्रतिशत अनएसेम्बल्ड",
-      "link": "https://www.ratopati.com/story/613711/evs-dominate-in-four-wheelers-92-percent-of-motorcycles-are-unassembled",
-      "description": "काठमाडौँ । चालु आर्थिक वर्ष २०८३/८४ को पहिलो पाँच महिना (साउनदेखि मङ्सिरसम्म) मा नेपालको अटोमोबाइल आयात बजारमा ठुलो संरचनात्मक परिवर्तन देखिएको छ। भन्सार विभागले सार्वजनिक गरेको पछिल्लो तथ्यांकअनुसार चारपांग्रे यात्रुवाहक सवारीसाधनको कुल आयातमा विद्युतीय गाडी (ईभी) को",
-      "published": "2026-12-23T14:15:00+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/ev-car_tv7KUrYO7Z.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "799738f51b7721cc",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 89.6,
-      "story_size": 1,
-      "image_local": "images/news_f25befad28c125db716c.jpg"
-    },
-    {
-      "title": "मेरिङदेनमा ३८ भूमिहीनलाई निस्सा वितरण",
-      "link": "https://gorkhapatraonline.com/news/233758",
-      "description": "साहारा लिम्बूताप्लेजुङ, पुस ८ गते । ताप्लेजुङको मेरिङदेन गाउँपालिकाले भूमिहीन दलित, भूमिहीन सुकुम्बासी तथा अव्यवस्थित बसोबासी गरी ३८ जनालाई निस्सा वितरण गरेको छ ।गाउँपालिकाको आयोजन...",
-      "published": "2026-12-23T19:54:27+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/397890/conversions/Bhumihin-(1)-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "0806a12db0a51950",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 89.2,
-      "story_size": 1
-    },
-    {
-      "title": "पूर्वप्रधान न्यायाधीश चोलेन्द्र शमशेर जबरा हाजिर जमानीमा रिहा",
-      "link": "https://www.ratopati.com/story/613803/former-chief-justice-cholendra-shamsher-jabra-released-on-bail",
-      "description": "काठमाडाैँ । पूर्वप्रधान न्यायाधीश चोलेन्द्र शमशेर जबरा हाजिर जमानीमा रिहा भएका छन्। ठगी, सम्पत्ति शुद्धीकरण र नेपाल राष्ट्र बैंक, २०५८ विरूद्धको कसुरमा बयान सकेर बुधबार साँझ सरकारी वकिलको कार्यालय काठमाडौँले पूर्वप्रधान न्यायाधीश जबरालाई हाजिर जमानीमा",
-      "published": "2026-12-23T14:02:19+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://rpcdn.ratopati.com/media/albums/cholendra_xOqW5ZA2Um.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "8c2b49f6bf205527",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 88.7,
+      "score": 72.3,
       "story_size": 1
     },
     {
@@ -1555,7 +1682,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.6,
+      "score": 71.3,
       "story_size": 1
     },
     {
@@ -1573,7 +1700,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.5,
+      "score": 71.3,
       "story_size": 1
     },
     {
@@ -1591,7 +1718,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.3,
+      "score": 71.1,
       "story_size": 1
     },
     {
@@ -1609,7 +1736,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.7,
+      "score": 70.4,
       "story_size": 1
     },
     {
@@ -1627,7 +1754,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.6,
+      "score": 70.3,
       "story_size": 1
     },
     {
@@ -1645,7 +1772,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.4,
+      "score": 70.2,
       "story_size": 1
     },
     {
@@ -1663,7 +1790,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.4,
+      "score": 70.1,
       "story_size": 1
     },
     {
@@ -1681,7 +1808,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.7,
+      "score": 69.4,
       "story_size": 1
     },
     {
@@ -1699,7 +1826,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.5,
+      "score": 69.2,
       "story_size": 1
     },
     {
@@ -1717,7 +1844,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.4,
+      "score": 69.2,
       "story_size": 1
     },
     {
@@ -1735,25 +1862,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.4,
-      "story_size": 1
-    },
-    {
-      "title": "एनएफएलको लोगो र फेन्टासी लिग सार्वजनिक",
-      "link": "https://www.setopati.com/sports/football/405541",
-      "description": "पहिलो संस्करणको नेपाल फुटबल लिग (एनएफएल) को आधिकारिक लोगो, वेब पोर्टल र फेन्टासी लिग सार्वजनिक गरिएको छ।",
-      "published": "2026-12-23T19:57:00+05:45",
-      "source": "Setopati",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Setopati"
-      ],
-      "id": "36b44d8cee94d70c",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 86.4,
+      "score": 69.2,
       "story_size": 1
     },
     {
@@ -1771,7 +1880,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.2,
+      "score": 69.0,
       "story_size": 1
     },
     {
@@ -1789,7 +1898,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.0,
+      "score": 68.8,
       "story_size": 1
     },
     {
@@ -1807,7 +1916,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.9,
+      "score": 68.7,
       "story_size": 1
     },
     {
@@ -1825,7 +1934,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.8,
+      "score": 68.6,
       "story_size": 1
     },
     {
@@ -1843,7 +1952,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.8,
+      "score": 68.5,
       "story_size": 1
     },
     {
@@ -1861,7 +1970,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.6,
+      "score": 68.4,
       "story_size": 1
     },
     {
@@ -1879,7 +1988,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.5,
+      "score": 68.3,
       "story_size": 1
     },
     {
@@ -1897,7 +2006,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.3,
+      "score": 68.0,
       "story_size": 1
     },
     {
@@ -1915,7 +2024,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.2,
+      "score": 68.0,
       "story_size": 1
     },
     {
@@ -1933,25 +2042,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 85.0,
-      "story_size": 1
-    },
-    {
-      "title": "सिरियामा ज्यान गुमाएका शान्ति सैनिक कार्कीको शव परिवारलाई बुझाइयो",
-      "link": "https://khabarhub.com/2026/23/1061297/",
-      "description": "सुदूरपश्चिम– संयुक्त राष्ट्रसङ्घीय शान्ति मिसनअन्तर्गत सिरियामा इजरायली आक्रमणबाट वीरगति प्राप्त गरेका नेपाली शान्ति सैनिक विक्रमसिंह कार्कीको पार्थिव शरीर परिवारको जिम्मा लगाइएको छ । उनको पार्थिव शरिर आज नेपाली सेनाको हेलिकोप्टरमार्फत धनगढी विमानस्थल पुर्‍याएको थियो । त्यहाँबाट गाडीमा पार्थिव शरीर कैलालीको गोदावरी नगरपालिका–१, अनामनगरमा परिवारलाई बुझाइएको हो । गोदावरी नगरपालिका १ का वडाध्यक्ष गोपालदत्त भट्टले आज ढिला गरी [&#8230;]",
-      "published": "2026-12-23T13:48:24+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "b5252a188d4c17ad",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 84.8,
+      "score": 67.7,
       "story_size": 1
     },
     {
@@ -1969,7 +2060,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.7,
+      "score": 67.5,
       "story_size": 1
     },
     {
@@ -1987,25 +2078,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.6,
-      "story_size": 1
-    },
-    {
-      "title": "पाङ्मा कपको फाइनलमा मकालु फ्रेन्ड्स क्लब",
-      "link": "https://khabarhub.com/2026/23/1061294/",
-      "description": "सङ्खुवासभा &#8211; सङ्खुवासभाको खाँदबारी नगरपालिका–४ स्थित पाङ्मामा जारी दसौँ संस्करणको अन्तर्राष्ट्रिय आमन्त्रित पाङ्मा कप फुटबल प्रतियोगितामा मकालु फ्रेन्ड्स क्लब फाइनलमा प्रवेश गरेको छ। बुधबार भएको पहिलो सेमिफाइनलमा घरेलु टोली सामुदायिक विकास क्लब सेकाहालाई १–० गोलले पराजित गर्दै मकालुले फाइनल यात्रा तय गरेको हो। पहिलो हाफ गोलरहित बराबरीमा सकिएको खेलको दोस्रो हाफमा मकालुका जर्सी नम्बर ६ [&#8230;]",
-      "published": "2026-12-23T13:42:50+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "72607b00c1cfcfd3",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 84.4,
+      "score": 67.4,
       "story_size": 1
     },
     {
@@ -2023,7 +2096,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.3,
+      "score": 67.0,
       "story_size": 1
     },
     {
@@ -2041,7 +2114,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.3,
+      "score": 67.0,
       "story_size": 1
     },
     {
@@ -2059,7 +2132,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.1,
+      "score": 66.9,
       "story_size": 1
     },
     {
@@ -2077,25 +2150,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.9,
-      "story_size": 1
-    },
-    {
-      "title": "भोटेकोशी–त्रिशूली बाढी प्रभावित क्षेत्रमा पुनर्निर्माण तीव्र पार्न गृहमन्त्रीको निर्देशन",
-      "link": "https://khabarhub.com/2026/23/1061287/",
-      "description": "काठमाडौँ &#8211; रसुवा–भोटेकोशी–त्रिशूली बाढीबाट प्रभावित क्षेत्रमा पुनर्निर्माण तथा पुनर्स्थापनाको काम तीव्र पार्न गृहमन्त्रीले सम्बन्धित मन्त्रालय तथा निकायलाई निर्देशन दिएका छन्। बाढी प्रभावित क्षेत्रको स्थलगत भ्रमणपछि आयोजित मन्त्रालयगत जिम्मेवारीसम्बन्धी छलफलमा गृहमन्त्रीले पुनर्निर्माणका क्रममा देखिएका अवरोध आपसी समन्वय र सहकार्यबाट तत्काल समाधान गर्न निर्देशन दिएका हुन्। छलफलमा बाढीपछिको पुनर्निर्माण तथा पुनर्स्थापनाका क्रममा देखिएका समस्या, चुनौती र विभिन्न [&#8230;]",
-      "published": "2026-12-23T13:32:18+00:00",
-      "source": "Khabarhub",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "7d7e43536e292d2d",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 83.7,
+      "score": 66.7,
       "story_size": 1
     },
     {
@@ -2113,7 +2168,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.7,
+      "score": 66.5,
       "story_size": 1
     },
     {
@@ -2131,7 +2186,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.1,
+      "score": 65.8,
       "story_size": 1
     },
     {
@@ -2149,7 +2204,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.6,
+      "score": 65.4,
       "story_size": 1
     },
     {
@@ -2167,7 +2222,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.4,
+      "score": 65.1,
       "story_size": 1
     },
     {
@@ -2185,7 +2240,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.7,
+      "score": 64.4,
       "story_size": 1
     },
     {
@@ -2203,7 +2258,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.6,
+      "score": 64.4,
       "story_size": 1
     },
     {
@@ -2221,7 +2276,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.4,
+      "score": 64.2,
       "story_size": 1
     },
     {
@@ -2239,7 +2294,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.3,
+      "score": 64.0,
       "story_size": 1
     },
     {
@@ -2257,7 +2312,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.2,
+      "score": 63.9,
       "story_size": 1
     },
     {
@@ -2275,7 +2330,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.0,
+      "score": 63.7,
       "story_size": 1
     },
     {
@@ -2293,7 +2348,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.7,
+      "score": 63.5,
       "story_size": 1
     },
     {
@@ -2311,7 +2366,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.6,
+      "score": 63.4,
       "story_size": 1
     },
     {
@@ -2329,43 +2384,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.8,
-      "story_size": 1
-    },
-    {
-      "title": "स्टार्टअप उद्यमीलाई २० लाखसम्म विनाधितो कर्जा कार्यान्वयन गर्न त्रिपक्षीय समझदारी",
-      "link": "https://www.onlinekhabar.com/2026/12/2083222/unsecured-loans-of-up-to-rs-2-million-at-3-percent-interest-rate-for-startup-entrepreneurs",
-      "description": "यस कार्यक्रमबाट नवीनतम व्यावसायिक सोच भएका युवालाई उद्यम सञ्चालन तथा विस्तारका लागि वित्तीय पहुँच अभिवृद्धि हुने अपेक्षा गरिएको छ ।",
-      "published": "2026-12-23T12:28:07+00:00",
-      "source": "OnlineKhabar",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "b165a97c00adcd17",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 79.4,
-      "story_size": 1
-    },
-    {
-      "title": "ट्रम्प र आइजेनकोटबीच पहिलो भेटवार्ता : के-के विषयमा भयो कुराकानी ?",
-      "link": "https://www.onlinekhabar.com/2026/12/2083224/first-meeting-between-trump-and-eisenkot-what-was-discussed",
-      "description": "भेटवार्तामा हमास, इरान, सिरियाली भूभाग र साउदी अरबसँगको सम्बन्धबारे छलफल भएको छ । भेटमा अमेरिकी राष्ट्रपति ट्रम्पले हमासले हतियार त्याग्न अस्वीकार गरेमा इजरायलले गर्ने सैन्य कारबाहीलाई अमेरिकाले समर्थन गर्ने बताएका छन् ।",
-      "published": "2026-12-23T12:26:37+00:00",
-      "source": "OnlineKhabar",
-      "category": "world",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "a5d055a1dfe56c20",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 79.3,
+      "score": 62.6,
       "story_size": 1
     },
     {
@@ -2383,7 +2402,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.1,
+      "score": 61.8,
       "story_size": 1
     },
     {
@@ -2401,7 +2420,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.1,
+      "score": 59.8,
       "story_size": 1
     },
     {
@@ -2419,7 +2438,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.1,
+      "score": 57.8,
       "story_size": 1
     },
     {
@@ -2437,7 +2456,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 71.7,
+      "score": 54.5,
       "story_size": 1
     },
     {
@@ -2455,7 +2474,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 51.4,
+      "score": 34.2,
       "story_size": 1
     },
     {
@@ -2473,7 +2492,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 39.6,
+      "score": 22.3,
       "story_size": 1
     },
     {
@@ -2491,7 +2510,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 37.5,
+      "score": 20.3,
       "story_size": 1
     },
     {
