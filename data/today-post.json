@@ -1,134 +1,165 @@
 {
   "date_np": "2026-12-25",
-  "generated_at": "2026-12-25T00:17:51.344804+00:00",
+  "generated_at": "2026-12-25T06:50:03.652747+00:00",
   "items": [
     {
-      "title": "काभ्रेसहितका जिल्लामा यस वर्ष सात सय पर्यटन पूर्वाधार निर्माणका कार्यक्रम",
-      "link": "https://www.onlinekhabar.com/2026/12/2084141/700-tourism-infrastructure-construction-programs-planned-in-kavre-this-year",
-      "description": "१० पुस, काभ्रेपलाञ्चोक । बागमती प्रदेश सरकारले चालु आर्थिक वर्षमा काभ्रेपलाञ्चोकसहित प्रदेशका चार जिल्लामा करिब सात सय पर्यटन प्रवर्द्धन तथा पूर्वाधार विकासका कार्यक्रम सञ्चालन गर्ने भएको छ । यसका लागि जिल्लागत रूपमा पूर्वाधार विकासका कार्यक्रम तय भइसकेका छन् । प्रदेश सरकारले उद्योग, वाणिज्य तथा पर्यटन कार्यालय काभ्रेपलाञ्चोकमार्फत काभ्रेपलाञ्चोक, सिन्धुपाल्चोक, दोलखा र रामेछापमा पर्यटन प्रवर्द्धन तथा [&#8230;]",
-      "published": "2026-12-24T23:20:40+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "7b6ddb81e64290b6",
-      "source_count": 1,
-      "verified": false,
-      "local": true,
-      "score": 124.2,
-      "story_size": 1
-    },
-    {
-      "title": "सर्वप्रिय योमरी",
-      "link": "https://gorkhapatraonline.com/news/233889",
-      "description": "काठमाडौँ, पुस १० गते । सिफलबाट श्रीमती र छोराछोरीसहित न्युरोड आउनुभएका सुशील अधिकारी योमरीको स्वाद लिन सडककिनारमा राखिएको स्टलमा रोकिनुभयो । परिवारका सदस्यलाई योमरी खुवाउनुका साथै...",
-      "published": "2026-12-25T05:49:16+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/398057/conversions/DSC_7833-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "bfe3f48595070174",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.1,
-      "story_size": 1,
-      "image_local": "images/news_0607d720f87a353d3350.jpg"
-    },
-    {
-      "title": "चीनको आर्थिक छलाङको रहस्य!",
-      "link": "https://www.setopati.com/opinion/405617",
-      "description": "यस अवधिमा चीनको अर्थतन्त्र, व्यापार र विदेशी लगानीमा उल्लेखनीय विस्तार भएको छ। तर सफलताको यो यात्रामा चीनले कस्ता चुनौती सामना गरिरहेको छ र अब अर्थतन्त्रलाई गति दिन के गर्दैछ?",
-      "published": "2026-12-25T06:01:52+05:45",
-      "source": "Setopati",
+      "title": "विश्वमा शान्ति फैलाउने सैनिकको घरमा छाएको अशान्ति",
+      "link": "https://www.ratopati.com/story/614116/unrest-in-the-home-of-a-soldier-who-spread-peace-in-the-world",
+      "description": "स्याङ्जा । विश्वमा शान्तिको सन्देश प्रवाहमा खटिएका बेला प्रोजेक्टाइल विस्फोटमा परी ज्यान गुमाएका स्याङ्जाका धनबहादुर क्षेत्रीको घरमा अहिले अशान्ति छाएको छ । विश्व शान्तिका लागि खटिरहेका बेला अस्ताएका उनको शवलाई बुधबार पोखरास्थित शान्तिघाटमा राष्ट्रिय सम्मानसहित",
+      "published": "2026-12-25T06:43:54+00:00",
+      "source": "Ratopati",
       "category": "world",
-      "image": "",
+      "image": "https://npcdn.ratopati.com/media/news/Yk5cACWYwU.jpg",
       "related_sources": [
+        "Ratopati",
+        "Thaha Khabar",
+        "Kendrabindu"
+      ],
+      "id": "d3e377227f799e4c",
+      "source_count": 3,
+      "verified": true,
+      "local": false,
+      "score": 146.6,
+      "story_size": 3,
+      "image_local": "images/news_70975204feacfbcab409.jpg"
+    },
+    {
+      "title": "भोटेकोशी बाढीमा बेपत्ता झापाका ११ जना मृत घोषित",
+      "link": "https://www.thahakhabar.com/detail/314310",
+      "description": "",
+      "published": "2026-12-25T12:31:50+05:45",
+      "source": "Thaha Khabar",
+      "category": "tech",
+      "image": "https://www.thahakhabar.com/uploads/posts/bhotekoshi-1798181176.png",
+      "related_sources": [
+        "Thaha Khabar",
+        "Ratopati"
+      ],
+      "id": "cc51bc0e0801daa0",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 136.8,
+      "story_size": 2
+    },
+    {
+      "title": "कर्णाली स्वास्थ्य विज्ञान प्रतिष्ठानको ‘ओपीडी’ सेवा सार्वजनिक बिदामा पनि सञ्चालन",
+      "link": "https://www.ratopati.com/story/614107/karnali-institute-of-health-sciences-opd-service-to-operate-even-on-public-holidays",
+      "description": "जुम्ला । यहाँस्थित कर्णाली स्वास्थ्य विज्ञान प्रतिष्ठान शिक्षण अस्पतालले सार्वजनिक बिदाको दिनमा पनि अस्पतालको बहिरङ्ग सेवा (ओपीडी) नियमित रुपमा सञ्चालन गरेको छ । प्रतिष्ठानका रजिस्ट्रार प्रकाशचन्द्र खत्रीका अनुसार सेवाग्राहीलाई पर्ने असरलाई मध्यजनर गर्दे सार्वजनिक सूचनामार्फत सार्वजनिक",
+      "published": "2026-12-25T06:12:32+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://rpcdn.ratopati.com/media/albums/karnali_swasthya_gLsPd9e1o3.jpg",
+      "related_sources": [
+        "Ratopati",
+        "Kendrabindu"
+      ],
+      "id": "a2467fef6a524089",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 134.5,
+      "story_size": 2,
+      "image_local": "images/news_0741f108b1cdc739cc37.jpg"
+    },
+    {
+      "title": "एक्सट्रिम एनएफएलका उत्कृष्ट नेपाली र लिजेन्डरी खेलाडीले बीवाईडी कार पाउने",
+      "link": "https://www.ratopati.com/story/614105/the-best-nepali-and-legendary-players-of-extreme-nfl-will-receive-byd-cars",
+      "description": "काठमाडौँ। एक्सट्रिम एनर्जी ड्रिंक नेपाल फुटबल लिग (एनएफएल) का उत्कृष्ट नेपाली खेलाडी र एक लिजेन्डरी फुटबल खेलाडीले बीवाईडी कार पाउने भएका छन्। एनएफएल र बीवाईडीबिच आगामी तीन संस्करणका लागि भएको सहकार्य सम्झौताअनुसार प्रत्येक संस्करणमा दुई",
+      "published": "2026-12-25T06:07:09+00:00",
+      "source": "Ratopati",
+      "category": "sports",
+      "image": "https://npcdn.ratopati.com/media/news/958208020_1687902039460782_5303950524830422265_n_VRU8qZXcFw.webp",
+      "related_sources": [
+        "Ratopati",
         "Setopati"
       ],
-      "id": "53a189c5f576d67e",
-      "source_count": 1,
-      "verified": false,
+      "id": "823c22336169eb9d",
+      "source_count": 2,
+      "verified": true,
       "local": false,
-      "score": 109.9,
-      "story_size": 1
+      "score": 134.2,
+      "story_size": 2,
+      "image_local": "images/news_5a0459a616dc5119669e.webp"
     },
     {
-      "title": "हङकङ डलरको मूल्य कति छ ?",
-      "link": "https://baahrakhari.com/detail/511186",
-      "description": "साउदी अरेबियन रियाल एकको खरिददर ३९ रुपैयाँ ५५ पैसा र बिक्रीदर ३९ रुपैयाँ ७१ पैसा, कतारी रियाल एकको खरिददर ४० रुपैयाँ ७१ पैसा र बिक्रीदर ४० रुपैयाँ ८८ पैसा कायम भएको छ ।",
-      "published": "2026-12-25T05:59:04+05:45",
-      "source": "Baahrakhari",
+      "title": "सुनचाँदीको मूल्य बढ्यो",
+      "link": "https://www.gorkhapatraonline.com/news/233939",
+      "description": "काठमाडौँ, पुस १० गते । स्थानीय बजारमा आज सुनचाँदीको मूल्य बढेको छ । सुनको मूल्य प्रतितोला ३०० रुपियाँ र चाँदीको मूल्य ३० रुपियाँले बढेको हो ।नेपाल सुनचाँदी व्यवसायी महासङ्घका अनुसा...",
+      "published": "2026-12-25T11:42:57+05:45",
+      "source": "Gorkhapatra Online",
       "category": "nepal",
-      "image": "",
+      "image": "https://gorkhapatraonline.com/storage/media/398118/conversions/gold-(1)-original.jpg",
       "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "8b48e4e848ba4637",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 109.8,
-      "story_size": 1
-    },
-    {
-      "title": "आज २०८३ साल पुस १० गते शुक्रबारको राशिफल",
-      "link": "https://khabarhub.com/2026/25/1061649/",
-      "description": "काठमाडौँ – २०८३ साल पुस १० गते शुक्रबार सन् २०२६ डिसेम्बर २५ तारिख। &#160;पुष कृष्ण पक्षको द्वितीया तिथि। क्रिसमस डे । नक्षत्र अनुसार १२ वटा राशि हुन्छन्। चन्द्रमा अनुसार राशि र नक्षत्रका पद अनुसार नाम राखिन्छ। त्यही आधारमा व्यक्तिको दैनिकीको विषयमा भविष्यवाणी हुन्छ। खबरहबका लागि ज्योतिष पण्डित सूर्यनाथ लुइटेलले तयार पार्नुभएको आजको फलादेशः मेष : [&#8230;]",
-      "published": "2026-12-25T00:13:15+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "eb2905f0cb9946bb",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 109.7,
-      "story_size": 1
-    },
-    {
-      "title": "येशुको जन्मोत्सवका रूपमा आज ‘क्रिसमस डे’ मनाइँदै",
-      "link": "https://baahrakhari.com/detail/511185",
-      "description": "",
-      "published": "2026-12-25T05:50:54+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "dc815ec4a0fd6960",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 109.2,
-      "story_size": 1
-    },
-    {
-      "title": "डलर, युरो, पाउण्ड र स्वीस फ्र्यांकको भाउ बढ्यो",
-      "link": "https://www.onlinekhabar.com/2026/12/2084078/the-dollar-euro-pound-and-swiss-franc-rose-in-value-5",
-      "description": "१० पुस, काठमाडौं । राष्ट्र बैंकले आजका लागि निर्धारण गरेको विदेशी मुद्राको विनिमयदर अनुसार अमेरिकी डलर, युरो र पाउण्डको भाउ बढेको छ । स्वीस फ्र्यांक, अष्ट्रेलियन, क्यानेडियन र सिंगापुर डलरको भाउ पनि हिजोको तुलनामा आज बढेको छ । राष्ट्र बैंकका अनुसार आज अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ ४० पैसा र बिक्रीदर १४९ रुपैयाँ निर्धारण [&#8230;]",
-      "published": "2026-12-24T23:15:10+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
+        "Gorkhapatra Online",
         "OnlineKhabar"
       ],
-      "id": "670f31534980bb9d",
-      "source_count": 1,
-      "verified": false,
+      "id": "c338f9c368a99053",
+      "source_count": 2,
+      "verified": true,
       "local": false,
-      "score": 105.8,
-      "story_size": 1
+      "score": 133.6,
+      "story_size": 2,
+      "image_local": "images/news_eba10ae587a70893719d.jpg"
+    },
+    {
+      "title": "मन्त्री सीता बादीको शिक्षण अस्पतालमा शल्यक्रिया",
+      "link": "https://khabarhub.com/2026/25/1061709/",
+      "description": "काठमाडौँ &#8211; महिला, बालबालिका, लैंगिक तथा यौनिक अल्पसंख्यक र सामाजिक सुरक्षामन्त्री सीता बादीको त्रिभुवन विश्वविद्यालय शिक्षण अस्पतालमा शल्यक्रिया सम्पन्न भएको छ । पित्तथैलीमा देखिएको पत्थरीको उपचारका लागि उनको शुक्रबार शल्यक्रिया गरिएको हो । डा. प्रशन्नवीरसिंह कंसाकार नेतृत्वको चिकित्सक टोलीले शल्यक्रिया गरेको मन्त्री बादीको सचिवालयले जनाएको छ । सफल शल्यक्रियापछि मन्त्री बादी हाल शिक्षण अस्पतालमै चिकित्सकको [&#8230;]",
+      "published": "2026-12-25T06:10:11+00:00",
+      "source": "Khabarhub",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "OnlineKhabar"
+      ],
+      "id": "5d5067388e2ff1ee",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 131.4,
+      "story_size": 2
+    },
+    {
+      "title": "सिंगटी-लामोसाँघु १३२ केभी प्रसारण लाइनको दोस्रो सर्किट सञ्चालनमा",
+      "link": "https://nepalsamaya.com/detail/148823",
+      "description": "",
+      "published": "2026-12-25T10:38:37+05:45",
+      "source": "Nepal Samaya",
+      "category": "nepal",
+      "image": "https://nepalsamaya.com/uploads/posts/bijuli-1798174403.jpg",
+      "related_sources": [
+        "Nepal Samaya",
+        "OnlineKhabar"
+      ],
+      "id": "60d40409ed5177a7",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 129.3,
+      "story_size": 2,
+      "image_local": "images/news_78cf7ad1586a3b2021c9.jpg"
+    },
+    {
+      "title": "६ करोड लागत जाजरकोटको नलगाडमा बन्यो ३६५ मिटर लामो झोलुङ्गे पुल",
+      "link": "https://kendrabindu.com/news/587318/",
+      "description": "सुर्खेत । जाजरकोटको नलगाड नगरपालिका–११ स्थित नलाक्चादेखि बानियाँ गाउँ जोड्ने ३६५ मिटर लामो झोलुङ्गे पुल निर्माण भएको छ । कर्णाली प्रदेश सरकारको करिब ६ करोड रुपैयाँ आर्थिक सहयोगमा निर्माण भएको पुलले स्थानीयको आवागमन सहज बनाउने अपेक्षा गरिएको छ । हिमालको काखमा रहेको उक्त पुलको लम्बाइ र उचाइ दुवै ३६५ मिटर छ । नलगाड नगरपालिकाका प्रमुख [&#8230;]",
+      "published": "2026-12-25T05:13:01+00:00",
+      "source": "Kendrabindu",
+      "category": "business",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu",
+        "OnlineKhabar"
+      ],
+      "id": "929489fce763bd6e",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 127.6,
+      "story_size": 2
     }
   ],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. काभ्रेसहितका जिल्लामा यस वर्ष सात सय पर्यटन पूर्वाधार निर्माणका कार्यक्रम\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2026/12/2084141/700-tourism-infrastructure-construction-programs-planned-in-kavre-this-year\n\n2. सर्वप्रिय योमरी\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233889\n\n3. चीनको आर्थिक छलाङको रहस्य!\nस्रोत: Setopati\nhttps://www.setopati.com/opinion/405617\n\n4. हङकङ डलरको मूल्य कति छ ?\nस्रोत: Baahrakhari\nhttps://baahrakhari.com/detail/511186\n\n5. आज २०८३ साल पुस १० गते शुक्रबारको राशिफल\nस्रोत: Khabarhub\nhttps://khabarhub.com/2026/25/1061649/\n\n6. येशुको जन्मोत्सवका रूपमा आज ‘क्रिसमस डे’ मनाइँदै\nस्रोत: Baahrakhari\nhttps://baahrakhari.com/detail/511185\n\n7. डलर, युरो, पाउण्ड र स्वीस फ्र्यांकको भाउ बढ्यो\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2026/12/2084078/the-dollar-euro-pound-and-swiss-franc-rose-in-value-5\n\n— I Am From Hetauda"
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. विश्वमा शान्ति फैलाउने सैनिकको घरमा छाएको अशान्ति\nस्रोत: Ratopati, Thaha Khabar, Kendrabindu\nhttps://www.ratopati.com/story/614116/unrest-in-the-home-of-a-soldier-who-spread-peace-in-the-world\n\n2. भोटेकोशी बाढीमा बेपत्ता झापाका ११ जना मृत घोषित\nस्रोत: Thaha Khabar, Ratopati\nhttps://www.thahakhabar.com/detail/314310\n\n3. कर्णाली स्वास्थ्य विज्ञान प्रतिष्ठानको ‘ओपीडी’ सेवा सार्वजनिक बिदामा पनि सञ्चालन\nस्रोत: Ratopati, Kendrabindu\nhttps://www.ratopati.com/story/614107/karnali-institute-of-health-sciences-opd-service-to-operate-even-on-public-holidays\n\n4. एक्सट्रिम एनएफएलका उत्कृष्ट नेपाली र लिजेन्डरी खेलाडीले बीवाईडी कार पाउने\nस्रोत: Ratopati, Setopati\nhttps://www.ratopati.com/story/614105/the-best-nepali-and-legendary-players-of-extreme-nfl-will-receive-byd-cars\n\n5. सुनचाँदीको मूल्य बढ्यो\nस्रोत: Gorkhapatra Online, OnlineKhabar\nhttps://www.gorkhapatraonline.com/news/233939\n\n6. मन्त्री सीता बादीको शिक्षण अस्पतालमा शल्यक्रिया\nस्रोत: Khabarhub, OnlineKhabar\nhttps://khabarhub.com/2026/25/1061709/\n\n7. सिंगटी-लामोसाँघु १३२ केभी प्रसारण लाइनको दोस्रो सर्किट सञ्चालनमा\nस्रोत: Nepal Samaya, OnlineKhabar\nhttps://nepalsamaya.com/detail/148823\n\n8. ६ करोड लागत जाजरकोटको नलगाडमा बन्यो ३६५ मिटर लामो झोलुङ्गे पुल\nस्रोत: Kendrabindu, OnlineKhabar\nhttps://kendrabindu.com/news/587318/\n\n— I Am From Hetauda"
 }
