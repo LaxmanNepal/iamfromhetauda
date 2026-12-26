@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:10:58.184427+00:00",
+  "updated_at": "2026-12-26T21:54:39.864204+00:00",
   "sources": [
     "OnlineKhabar",
     "Setopati",
@@ -31,7 +31,7 @@
       "source_count": 2,
       "verified": true,
       "local": true,
-      "score": 147.3,
+      "score": 132.3,
       "story_size": 2
     },
     {
@@ -51,7 +51,7 @@
       "source_count": 3,
       "verified": true,
       "local": false,
-      "score": 139.6,
+      "score": 124.6,
       "story_size": 3,
       "image_local": "images/news_6a92ec5c17f4eef9e344.jpg"
     },
@@ -71,7 +71,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 132.8,
+      "score": 117.8,
       "story_size": 2,
       "image_local": "images/news_faf2881102ac55a44661.jpg"
     },
@@ -91,7 +91,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 128.6,
+      "score": 113.6,
       "story_size": 2,
       "image_local": "images/news_2c56203fc24a602e1634.jpg"
     },
@@ -110,7 +110,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 125.7,
+      "score": 110.8,
       "story_size": 1,
       "image_local": "images/news_9c2b07059b54b2fe8e60.jpg"
     },
@@ -131,7 +131,7 @@
       "source_count": 3,
       "verified": true,
       "local": false,
-      "score": 125.5,
+      "score": 110.6,
       "story_size": 3
     },
     {
@@ -150,7 +150,7 @@
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 121.7,
+      "score": 106.7,
       "story_size": 2,
       "image_local": "images/news_07765cf859586f8e4313.webp"
     },
@@ -169,8 +169,27 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 119.1,
+      "score": 104.1,
       "story_size": 1
+    },
+    {
+      "title": "१२ बजे १२ समाचार : अधिकार मिचेर अध्यादेशदेखि काठमाडौँको ६ स्थानमा निषेधाज्ञासम्म",
+      "link": "https://www.ratopati.com/story/614381/12-news-at-1200-pm",
+      "description": "आज २०८३ पुस ११ गते शनिबार । आज दिनभरका मुख्य १२ घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१२ बजे १२ समाचार’मा प्रस्तुत गरेका छौँ । १. फेरिएको मधेसको समीकरण गठन भएयता नेपालका सातै प्रदेशमा कुनै पनि एक दलले",
+      "published": "2026-12-26T18:14:00+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/cover-brief_cCUJVFZInP.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "9225feca0314b029",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 98.3,
+      "story_size": 1,
+      "image_local": "images/news_f0fd129a061be9f8ae72.webp"
     },
     {
       "title": "सर्लाहीको नारायणखोलामा जुनार फल्छ, बिक्री गर्न बजार अभाव",
@@ -187,7 +206,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 111.4,
+      "score": 96.5,
       "story_size": 1,
       "image_local": "images/news_c179c58c89be66219dec.jpg"
     },
@@ -206,7 +225,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.8,
+      "score": 95.9,
       "story_size": 1,
       "image_local": "images/news_91d765ffa6f3368c5522.jpg"
     },
@@ -225,28 +244,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 110.3,
+      "score": 95.4,
       "story_size": 1,
       "image_local": "images/news_cb9757b656ee436980c6.jpg"
-    },
-    {
-      "title": "हुंकार मधेसको पहिलो चरणको हुलाकी यात्रा सम्पन्न, २५ दिनमा ८८ कार्यक्रम",
-      "link": "https://www.ratopati.com/story/614355/hunkar-madhes-first-phase-of-postal-journey-completes-88-programs-in-25-days",
-      "description": "काठमाडौं । हुंकार मधेसले मेची–महाकाली ‘हुंकार हुलाकी यात्रा’ को पहिलो चरण सम्पन्न गरेको छ। गत मंसिर ११ गते सप्तरीबाट सुरु भएको यात्रा पुस ६ गते मकवानपुर पुगेर सम्पन्न भएको हो। पहिलो चरणमा मधेस प्रदेशका आठ जिल्ला",
-      "published": "2026-12-26T12:42:51+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/hunkar_kBvHKtYboQ.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "fee8535354113a1d",
-      "source_count": 1,
-      "verified": false,
-      "local": true,
-      "score": 109.2,
-      "story_size": 1,
-      "image_local": "images/news_b3a732c219e12f9289c0.webp"
     },
     {
       "title": "कान्तिपुर क्याम्पस सभा सम्पन्न",
@@ -263,7 +263,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 109.0,
+      "score": 94.1,
       "story_size": 1,
       "image_local": "images/news_930cf3d96633a73755c6.jpg"
     },
@@ -282,7 +282,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 108.3,
+      "score": 93.3,
       "story_size": 1,
       "image_local": "images/news_be6b324eba1032242105.webp"
     },
@@ -301,7 +301,7 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 108.2,
+      "score": 93.3,
       "story_size": 1
     },
     {
@@ -319,7 +319,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.5,
+      "score": 92.6,
       "story_size": 1,
       "image_local": "images/news_0373b74c96127baf6a9a.jpg"
     },
@@ -338,7 +338,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 107.1,
+      "score": 92.1,
       "story_size": 1,
       "image_local": "images/news_926bb5488b5f565a3450.webp"
     },
@@ -357,7 +357,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.9,
+      "score": 92.0,
       "story_size": 1,
       "image_local": "images/news_63b28f3327614a807b1d.jpg"
     },
@@ -376,7 +376,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 106.5,
+      "score": 91.5,
       "story_size": 1,
       "image_local": "images/news_5e4f2bfe674172ae32cd.jpg"
     },
@@ -395,7 +395,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.7,
+      "score": 90.7,
       "story_size": 1
     },
     {
@@ -413,7 +413,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.6,
+      "score": 90.7,
       "story_size": 1,
       "image_local": "images/news_7484bc1f3621835c789f.webp"
     },
@@ -432,7 +432,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.4,
+      "score": 90.5,
       "story_size": 1,
       "image_local": "images/news_b396cfcd7c81592d37dd.webp"
     },
@@ -451,7 +451,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 105.2,
+      "score": 90.3,
       "story_size": 1,
       "image_local": "images/news_1497bdf0c1cd63284552.jpg"
     },
@@ -470,7 +470,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.2,
+      "score": 89.3,
       "story_size": 1
     },
     {
@@ -488,7 +488,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.0,
+      "score": 89.1,
       "story_size": 1
     },
     {
@@ -506,7 +506,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 104.0,
+      "score": 89.1,
       "story_size": 1,
       "image_local": "images/news_67c895ebb8282725c3db.webp"
     },
@@ -525,7 +525,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.9,
+      "score": 89.0,
       "story_size": 1
     },
     {
@@ -543,7 +543,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.8,
+      "score": 88.8,
       "story_size": 1
     },
     {
@@ -561,27 +561,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.7,
+      "score": 88.8,
       "story_size": 1,
       "image_local": "images/news_2e8b6093aa4e0e7d3052.webp"
-    },
-    {
-      "title": "'किङ'बाट हटाइयो विवादित दृश्य, शाहरूखले के भने यसबारे?",
-      "link": "https://www.setopati.com/art/bollywood/405732",
-      "description": "फिल्मले विश्वव्यापी बक्स बक्स अफिसमा आक्रामक व्यापार गरिरहेको छ। नेपालमा पनि यसले ठूलो कमाइ गरिरहेको छ।",
-      "published": "2026-12-26T22:16:00+05:45",
-      "source": "Setopati",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Setopati"
-      ],
-      "id": "6c7c9a068e8c78fc",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 103.4,
-      "story_size": 1
     },
     {
       "title": "नीति, योजना र बजेटबिच तालमेल जरुरी : मुख्यमन्त्री भट्ट",
@@ -598,9 +580,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.4,
+      "score": 88.5,
       "story_size": 1,
       "image_local": "images/news_6de0980545040c8f339b.jpg"
+    },
+    {
+      "title": "'किङ'बाट हटाइयो विवादित दृश्य, शाहरूखले के भने यसबारे?",
+      "link": "https://www.setopati.com/art/bollywood/405732",
+      "description": "फिल्मले विश्वव्यापी बक्स बक्स अफिसमा आक्रामक व्यापार गरिरहेको छ। नेपालमा पनि यसले ठूलो कमाइ गरिरहेको छ।",
+      "published": "2026-12-26T22:16:00+05:45",
+      "source": "Setopati",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Setopati"
+      ],
+      "id": "6c7c9a068e8c78fc",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 88.4,
+      "story_size": 1
     },
     {
       "title": "एनएफएल अक्सन : ७४ खेलाडी बिके, ६४ अनसोल्ड",
@@ -617,7 +617,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 103.1,
+      "score": 88.2,
       "story_size": 1,
       "image_local": "images/news_aee1d633b736056c3508.webp"
     },
@@ -636,7 +636,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.8,
+      "score": 87.9,
       "story_size": 1,
       "image_local": "images/news_4397e8e6dc7de94cddf8.jpg"
     },
@@ -655,7 +655,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 102.4,
+      "score": 87.5,
       "story_size": 1,
       "image_local": "images/news_fa199b59ec38865335e5.webp"
     },
@@ -674,7 +674,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.8,
+      "score": 86.9,
       "story_size": 1
     },
     {
@@ -692,7 +692,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.7,
+      "score": 86.7,
       "story_size": 1
     },
     {
@@ -710,7 +710,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.6,
+      "score": 86.7,
       "story_size": 1
     },
     {
@@ -728,7 +728,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.6,
+      "score": 86.6,
       "story_size": 1
     },
     {
@@ -746,7 +746,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.5,
+      "score": 86.6,
       "story_size": 1
     },
     {
@@ -764,7 +764,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.4,
+      "score": 86.4,
       "story_size": 1
     },
     {
@@ -782,7 +782,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.4,
+      "score": 86.4,
       "story_size": 1
     },
     {
@@ -800,7 +800,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.3,
+      "score": 86.4,
       "story_size": 1
     },
     {
@@ -818,7 +818,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.3,
+      "score": 86.4,
       "story_size": 1,
       "image_local": "images/news_00f2bed13e86fbcb5671.webp"
     },
@@ -837,7 +837,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.2,
+      "score": 86.3,
       "story_size": 1
     },
     {
@@ -855,7 +855,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.2,
+      "score": 86.3,
       "story_size": 1
     },
     {
@@ -873,7 +873,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 101.2,
+      "score": 86.3,
       "story_size": 1,
       "image_local": "images/news_c0cbcc34b08896f90f5c.jpg"
     },
@@ -892,7 +892,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.6,
+      "score": 85.6,
       "story_size": 1,
       "image_local": "images/news_bf2bc3edc41a03aa0c1d.webp"
     },
@@ -911,7 +911,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 100.4,
+      "score": 85.4,
       "story_size": 1
     },
     {
@@ -929,7 +929,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.7,
+      "score": 84.8,
       "story_size": 1
     },
     {
@@ -947,7 +947,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.3,
+      "score": 84.4,
       "story_size": 1
     },
     {
@@ -965,7 +965,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.3,
+      "score": 84.3,
       "story_size": 1,
       "image_local": "images/news_8c558b52165f402f3bc3.webp"
     },
@@ -984,7 +984,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 99.3,
+      "score": 84.3,
       "story_size": 1,
       "image_local": "images/news_976ed496d97376ed9006.webp"
     },
@@ -1003,7 +1003,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.3,
+      "score": 83.4,
       "story_size": 1,
       "image_local": "images/news_8c6232b067673fe87a0b.webp"
     },
@@ -1022,7 +1022,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.1,
+      "score": 83.1,
       "story_size": 1
     },
     {
@@ -1040,7 +1040,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 98.0,
+      "score": 83.1,
       "story_size": 1
     },
     {
@@ -1058,7 +1058,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.9,
+      "score": 82.9,
       "story_size": 1,
       "image_local": "images/news_c97169b58ad5e2e1ab57.jpg"
     },
@@ -1077,7 +1077,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.9,
+      "score": 82.9,
       "story_size": 1,
       "image_local": "images/news_c4e2f3a0fd9d512b6973.jpg"
     },
@@ -1096,7 +1096,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.6,
+      "score": 82.7,
       "story_size": 1
     },
     {
@@ -1114,7 +1114,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.6,
+      "score": 82.7,
       "story_size": 1
     },
     {
@@ -1132,7 +1132,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 97.3,
+      "score": 82.4,
       "story_size": 1,
       "image_local": "images/news_b1b1faef539332d4b2da.webp"
     },
@@ -1151,7 +1151,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.8,
+      "score": 81.9,
       "story_size": 1
     },
     {
@@ -1169,7 +1169,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.0,
+      "score": 81.1,
       "story_size": 1
     },
     {
@@ -1187,7 +1187,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 96.0,
+      "score": 81.0,
       "story_size": 1
     },
     {
@@ -1205,7 +1205,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.6,
+      "score": 80.6,
       "story_size": 1
     },
     {
@@ -1223,7 +1223,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.3,
+      "score": 80.4,
       "story_size": 1,
       "image_local": "images/news_3a79a1c72c49c1cbb1b2.jpg"
     },
@@ -1242,7 +1242,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.2,
+      "score": 80.3,
       "story_size": 1,
       "image_local": "images/news_c722b4d16705448e0ad9.webp"
     },
@@ -1261,7 +1261,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 95.0,
+      "score": 80.1,
       "story_size": 1
     },
     {
@@ -1279,7 +1279,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.9,
+      "score": 80.0,
       "story_size": 1
     },
     {
@@ -1297,7 +1297,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.6,
+      "score": 79.7,
       "story_size": 1,
       "image_local": "images/news_2553741ffbbed3ed6017.jpg"
     },
@@ -1316,7 +1316,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.2,
+      "score": 79.2,
       "story_size": 1,
       "image_local": "images/news_aa60dd178900f3bca44f.jpeg"
     },
@@ -1335,7 +1335,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 94.0,
+      "score": 79.0,
       "story_size": 1
     },
     {
@@ -1353,7 +1353,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.9,
+      "score": 79.0,
       "story_size": 1
     },
     {
@@ -1371,7 +1371,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.8,
+      "score": 78.8,
       "story_size": 1,
       "image_local": "images/news_087b30a2b1a8d0980936.webp"
     },
@@ -1390,7 +1390,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.3,
+      "score": 78.4,
       "story_size": 1
     },
     {
@@ -1408,27 +1408,9 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.3,
+      "score": 78.4,
       "story_size": 1,
       "image_local": "images/news_2b54fa5cc44935a86efa.webp"
-    },
-    {
-      "title": "फिदिममा चासोक मेलाको रौनक (तस्वीरहरू)",
-      "link": "https://www.onlinekhabar.com/2026/12/2085015/the-splendor-of-the-chasok-fair-in-phidim-photos",
-      "description": "लिम्बु जातिको पर्व चासोक तङनामको अवसरमा हरेक साल फिदिम–४ गढीमा मेला लाग्छ । यही मेलाको अवसरमा परम्परागत संस्कृति, पोसाक, खानपान देख्न पाइन्छ ।",
-      "published": "2026-12-26T13:56:54+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "24499ac67a4eb2d9",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 93.1,
-      "story_size": 1
     },
     {
       "title": "बाघको आक्रमणबाट एक महिलाको मृत्यु",
@@ -1445,9 +1427,27 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 93.1,
+      "score": 78.2,
       "story_size": 1,
       "image_local": "images/news_78d523fa55682656fcdc.jpg"
+    },
+    {
+      "title": "फिदिममा चासोक मेलाको रौनक (तस्वीरहरू)",
+      "link": "https://www.onlinekhabar.com/2026/12/2085015/the-splendor-of-the-chasok-fair-in-phidim-photos",
+      "description": "लिम्बु जातिको पर्व चासोक तङनामको अवसरमा हरेक साल फिदिम–४ गढीमा मेला लाग्छ । यही मेलाको अवसरमा परम्परागत संस्कृति, पोसाक, खानपान देख्न पाइन्छ ।",
+      "published": "2026-12-26T13:56:54+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "24499ac67a4eb2d9",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 78.1,
+      "story_size": 1
     },
     {
       "title": "'नाति-नातिना हेर्न विदेश जाने, फर्किएपछि नियात्राकार बन्ने प्रवृत्ति हावी भयो'",
@@ -1464,7 +1464,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.9,
+      "score": 77.9,
       "story_size": 1,
       "image_local": "images/news_e30431c05b2e85d080cb.jpg"
     },
@@ -1483,7 +1483,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.8,
+      "score": 77.8,
       "story_size": 1
     },
     {
@@ -1501,7 +1501,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.4,
+      "score": 77.5,
       "story_size": 1
     },
     {
@@ -1519,7 +1519,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.3,
+      "score": 77.4,
       "story_size": 1
     },
     {
@@ -1537,7 +1537,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.3,
+      "score": 77.4,
       "story_size": 1
     },
     {
@@ -1555,7 +1555,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.0,
+      "score": 77.1,
       "story_size": 1
     },
     {
@@ -1573,7 +1573,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 92.0,
+      "score": 77.0,
       "story_size": 1
     },
     {
@@ -1591,7 +1591,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.9,
+      "score": 76.9,
       "story_size": 1
     },
     {
@@ -1609,7 +1609,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 91.3,
+      "score": 76.4,
       "story_size": 1
     },
     {
@@ -1627,7 +1627,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.9,
+      "score": 76.0,
       "story_size": 1
     },
     {
@@ -1645,7 +1645,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.4,
+      "score": 75.4,
       "story_size": 1
     },
     {
@@ -1663,7 +1663,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.3,
+      "score": 75.3,
       "story_size": 1
     },
     {
@@ -1681,7 +1681,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 90.0,
+      "score": 75.0,
       "story_size": 1
     },
     {
@@ -1699,7 +1699,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.7,
+      "score": 74.8,
       "story_size": 1
     },
     {
@@ -1717,7 +1717,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.3,
+      "score": 74.3,
       "story_size": 1
     },
     {
@@ -1735,7 +1735,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.3,
+      "score": 74.3,
       "story_size": 1
     },
     {
@@ -1753,25 +1753,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.6,
-      "story_size": 1
-    },
-    {
-      "title": "स्थानीय निर्वाचनमा युवालाई उम्मेदवार बनाउने जय नेपाल पार्टीको घोषणा",
-      "link": "https://nepalsamaya.com/detail/148845",
-      "description": "",
-      "published": "2026-12-26T17:46:12+05:45",
-      "source": "Nepal Samaya",
-      "category": "politics",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-30_1a9beb3a-1798286464.jpg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "9449b2acad8efe61",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 88.4,
+      "score": 73.6,
       "story_size": 1
     },
     {
@@ -1789,7 +1771,25 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.3,
+      "score": 73.4,
+      "story_size": 1
+    },
+    {
+      "title": "स्थानीय निर्वाचनमा युवालाई उम्मेदवार बनाउने जय नेपाल पार्टीको घोषणा",
+      "link": "https://nepalsamaya.com/detail/148845",
+      "description": "",
+      "published": "2026-12-26T17:46:12+05:45",
+      "source": "Nepal Samaya",
+      "category": "politics",
+      "image": "https://nepalsamaya.com/uploads/posts/photo-30_1a9beb3a-1798286464.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "9449b2acad8efe61",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 73.4,
       "story_size": 1
     },
     {
@@ -1807,7 +1807,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.7,
+      "score": 72.8,
       "story_size": 1
     },
     {
@@ -1825,7 +1825,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.6,
+      "score": 71.7,
       "story_size": 1
     },
     {
@@ -1843,7 +1843,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 86.3,
+      "score": 71.3,
       "story_size": 1
     },
     {
@@ -1861,7 +1861,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.9,
+      "score": 70.0,
       "story_size": 1
     },
     {
@@ -1879,7 +1879,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.3,
+      "score": 69.3,
       "story_size": 1
     },
     {
@@ -1897,7 +1897,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.5,
+      "score": 68.6,
       "story_size": 1
     },
     {
@@ -1915,7 +1915,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 83.4,
+      "score": 68.5,
       "story_size": 1
     },
     {
@@ -1933,7 +1933,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.8,
+      "score": 67.9,
       "story_size": 1
     },
     {
@@ -1951,7 +1951,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.5,
+      "score": 67.5,
       "story_size": 1
     },
     {
@@ -1969,7 +1969,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.2,
+      "score": 67.2,
       "story_size": 1
     },
     {
@@ -1987,7 +1987,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.0,
+      "score": 67.1,
       "story_size": 1
     },
     {
@@ -2005,7 +2005,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 82.0,
+      "score": 67.1,
       "story_size": 1
     },
     {
@@ -2023,7 +2023,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 81.4,
+      "score": 66.5,
       "story_size": 1
     },
     {
@@ -2041,7 +2041,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.9,
+      "score": 66.0,
       "story_size": 1
     },
     {
@@ -2059,7 +2059,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.8,
+      "score": 65.8,
       "story_size": 1
     },
     {
@@ -2077,7 +2077,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.7,
+      "score": 65.8,
       "story_size": 1
     },
     {
@@ -2095,7 +2095,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.5,
+      "score": 65.6,
       "story_size": 1
     },
     {
@@ -2113,7 +2113,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.3,
+      "score": 65.3,
       "story_size": 1
     },
     {
@@ -2131,7 +2131,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 80.3,
+      "score": 65.3,
       "story_size": 1
     },
     {
@@ -2149,7 +2149,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.9,
+      "score": 64.9,
       "story_size": 1
     },
     {
@@ -2167,7 +2167,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.9,
+      "score": 64.9,
       "story_size": 1
     },
     {
@@ -2185,7 +2185,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.4,
+      "score": 64.4,
       "story_size": 1
     },
     {
@@ -2203,7 +2203,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.7,
+      "score": 63.8,
       "story_size": 1
     },
     {
@@ -2221,7 +2221,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.5,
+      "score": 63.6,
       "story_size": 1
     },
     {
@@ -2239,7 +2239,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.9,
+      "score": 62.9,
       "story_size": 1
     },
     {
@@ -2257,7 +2257,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.6,
+      "score": 62.7,
       "story_size": 1
     },
     {
@@ -2275,7 +2275,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.6,
+      "score": 61.7,
       "story_size": 1
     },
     {
@@ -2293,7 +2293,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.1,
+      "score": 61.2,
       "story_size": 1
     },
     {
@@ -2311,7 +2311,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.9,
+      "score": 60.9,
       "story_size": 1
     },
     {
@@ -2329,7 +2329,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.8,
+      "score": 59.8,
       "story_size": 1
     },
     {
@@ -2347,7 +2347,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 74.1,
+      "score": 59.2,
       "story_size": 1
     },
     {
@@ -2365,7 +2365,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 73.8,
+      "score": 58.8,
       "story_size": 1
     },
     {
@@ -2383,7 +2383,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 62.1,
+      "score": 47.2,
       "story_size": 1
     },
     {
@@ -2401,7 +2401,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 56.9,
+      "score": 41.9,
       "story_size": 1
     },
     {
@@ -2419,7 +2419,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 51.5,
+      "score": 36.5,
       "story_size": 1
     },
     {
@@ -2437,7 +2437,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 50.4,
+      "score": 35.5,
       "story_size": 1
     },
     {
