@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:12:56.330088+00:00",
+  "updated_at": "2026-12-26T06:10:32.872636+00:00",
   "sources": [
     "OnlineKhabar",
     "Setopati",
@@ -16,158 +16,49 @@
   ],
   "items": [
     {
-      "title": "कोभिडको नयाँ भेरिएन्टप्रति चासो",
-      "link": "https://gorkhapatraonline.com/news/233993",
-      "description": "काठमाडौँ, पुस ११ गते । कुनै बेला जनजीवनलाई नराम्ररी प्रभावित बनाएको कोभिड–१९ को प्रभाव अहिले पहिलाको जस्तो छैन तर यसको कारक भाइरस सार्स–कोभ–२ मा निरन्तर आनुवांशिक परिवर्तन भइरहेको...",
-      "published": "2026-12-26T05:48:17+05:45",
-      "source": "Gorkhapatra Online",
+      "title": "घानामा तीन सवारी साधन एकापसमा ठोक्किँदा १० जनाको मृत्यु, ५० घाइते",
+      "link": "https://www.ratopati.com/story/614279/10-killed-50-injured-in-three-vehicle-collision-in-ghana",
+      "description": "घाना । घानाको बोनो इस्ट क्षेत्रमा शुक्रबार तीन वटा सवारीसाधन एकापसमा ठोक्किँदा कम्तीमा १० जनाको मृत्यु भएको छ भने करिब ५० जना घाइते भएका छन् । किन्टाम्पो साउथ जिल्लाका प्रमुख कार्यकारी विल्फ्रेड जुउरीले स्थानीय सञ्चारमाध्यमलाई दुर्घटनामा",
+      "published": "2026-12-26T05:36:43+00:00",
+      "source": "Ratopati",
       "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/398197/conversions/covide-original.jpg",
+      "image": "https://npcdn.ratopati.com/media/news/accident1_0hvvweueaj_opitpBEPf3.webp",
       "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "906314c3faf8e7bc",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.4,
-      "story_size": 1,
-      "image_local": "images/news_557a228554f2f8f5f9b7.jpg"
-    },
-    {
-      "title": "मिडियामा स्वनियमनको प्रस्ताव",
-      "link": "https://gorkhapatraonline.com/news/233992",
-      "description": "काठमाडौँ, पुस ११ गते । प्रचलित कानुनबमोजिम सजाय हुनेबाहेकका प्रकाशन तथा प्रसारणसम्बन्धी कसुरमा तीन महिनासम्म कैद र पाँच लाख रुपैयाँसम्म जरिबाना हुने व्यवस्थासहित सरकारले आमसञ्चारसम...",
-      "published": "2026-12-26T05:42:51+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/398196/conversions/445-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "fc9bf83feed12ce3",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 112.0,
-      "story_size": 1,
-      "image_local": "images/news_27366a4bd2945309de34.jpg"
-    },
-    {
-      "title": "पोखरा ‘नाइट स्ट्रिट रेस’ मा विभिन्न देशका २०० धावक सहभागी",
-      "link": "https://khabarhub.com/2026/26/1061923/",
-      "description": "कास्की– पोखराको पर्यटन प्रवर्द्धन तथा रात्रिकालीन गतिविधिलाई चलायमान बनाउने उद्देश्यसहित आयोजना गरिएको दोस्रो संस्करणको ‘पोखरा नाइट स्ट्रिट रेस–२०२६’ सम्पन्न भएको छ । ‘जाग्छ पोखरा, दौडाउँछ पोखरा’ भन्ने नारासहित आयोजना गरिएको दौड शुक्रबार पोखरा महानगरपालिका–६ स्थित क्याम्पिङचोकबाट सुरु भई हल्लनचोक, जिरो किलोमिटर, सिर्जनाचोक, सभागृहचोक, न्युरोड र चिप्लेढुङ्गा हुँदै महेन्द्रपुलस्थित अन्तर्राष्ट्रिय झण्डा पार्क अगाडिको फल्चामा पुगेर सम्पन्न [&#8230;]",
-      "published": "2026-12-26T00:00:57+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
+        "Ratopati",
         "Khabarhub"
       ],
-      "id": "16ef100c5114b34e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 109.2,
-      "story_size": 1
-    },
-    {
-      "title": "एक अद्भुत महात्मा र हाम्रो शिवपुरी",
-      "link": "https://baahrakhari.com/detail/511282",
-      "description": "",
-      "published": "2026-12-26T05:39:28+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "8cdcd4561ab7e4f7",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 108.8,
-      "story_size": 1
-    },
-    {
-      "title": "शनिबारका लागि तोकियो विदेशी मुद्राको विनिमयदर",
-      "link": "https://khabarhub.com/2026/26/1061921/",
-      "description": "काठमाडौँ– नेपाल राष्ट्र बैङ्कले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैङ्कका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ ४८ पैसा र बिक्रीदर १४९ रुपैयाँ निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५८ रुपैयाँ ७७ पैसा र बिक्रीदर १५९ रुपैयाँ ४१ पैसा, युके पाउण्ड स्ट्रलिङ एकको खरिददर १९९ रुपैयाँ ८९ पैसा [&#8230;]",
-      "published": "2026-12-25T23:47:52+00:00",
-      "source": "Khabarhub",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "18d97e807a57638f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 108.3,
-      "story_size": 1
-    },
-    {
-      "title": "शनिबार भगवान सूर्यदेवको पूजा गर्नुहोस्",
-      "link": "https://khabarhub.com/2026/26/1061919/",
-      "description": "काठमाडौँ– आज २०८३ साल पुस ११ गते शनिबार सन् २०२६ डिसेम्बर २६ तारिख। पुष कृष्ण पक्षको तृतिया तिथि। हिन्दु धर्ममा विश्वास राख्ने मानिसहरुले हप्ताको सातै दिन फरक फरक भगवानको पूजा गर्ने चलन रहेको छ । आज शनिबार भएकाले शनिदेवलाई खुशी पारेर तपाईंले आफ्नो जीवनमा नयाँ ऊर्जा ल्याउन सक्नुहुन्छ। शनिदेवको व्रत बस्नुभन्दा पहिले शनिदेवसँग जोडिएका केही [&#8230;]",
-      "published": "2026-12-25T23:44:57+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "0d10a533b1601075",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 108.1,
-      "story_size": 1
-    },
-    {
-      "title": "आज २०८३ साल पुस ११ गते शनिबारको राशिफल",
-      "link": "https://khabarhub.com/2026/26/1061905/",
-      "description": "काठमाडौँ – २०८३ साल पुस ११ गते शनिबार सन् २०२६ डिसेम्बर २६ तारिख। पुष कृष्ण पक्षको तृतिया तिथि। नक्षत्र अनुसार १२ वटा राशि हुन्छन्। चन्द्रमा अनुसार राशि र नक्षत्रका पद अनुसार नाम राखिन्छ। त्यही आधारमा व्यक्तिको दैनिकीको विषयमा भविष्यवाणी हुन्छ। खबरहबका लागि ज्योतिष पण्डित सूर्यनाथ लुइटेलले तयार पार्नुभएको आजको फलादेशः मेष : पश्चिमको लामो यात्रा [&#8230;]",
-      "published": "2026-12-25T23:39:39+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "a6072210c4fa4132",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 107.8,
-      "story_size": 1
-    },
-    {
-      "title": "रामघाट गोल्डकप फुटबल : आयोजक बौद्ध शान्ति क्लबलाई उपाधि",
-      "link": "https://www.thahakhabar.com/detail/314356",
-      "description": "",
-      "published": "2026-12-25T22:13:00+05:45",
-      "source": "Thaha Khabar",
-      "category": "sports",
-      "image": "https://www.thahakhabar.com/uploads/posts/khel-1798216084.jpg",
-      "related_sources": [
-        "Thaha Khabar",
-        "Ratopati"
-      ],
-      "id": "81b36670503714a9",
+      "id": "1acf41b46f300918",
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 106.0,
+      "score": 134.8,
       "story_size": 2,
-      "image_local": "images/news_58aea193d9621a9a74c5.jpg"
+      "image_local": "images/news_8f8921de5554560048ae.webp"
     },
     {
-      "title": "बर्दिबासमा गोली प्रहार गरेर लागुऔषध कारोबारमा संलग्न ६ जना पक्राउ",
-      "link": "https://khabarhub.com/2026/25/1061914/",
-      "description": "काठमाडाैं &#8211; प्रहरीले महोत्तरीको बर्दिबासबाट गोली प्रहार गरेर लागुऔषध कारोबारमा संलग्न रहेको आरोपमा ६ जनालाई पक्राउ गरेको छ । लागुऔषध नियन्त्रण ब्यूरोको बर्दिबास शाखाबाट खटिएको प्रहरी टोलीले उनीहरूलाई नियन्त्रणमा लिएको हो । प्रहरीको प्रारम्भिक अनुसन्धानअनुसार पक्राउ परेको समूहले सिन्धुली, महोत्तरी र सर्लाहीलगायत जिल्लाबाट गाँजा सङ्कलन गरी भारतको कनवा बजारमा पठाउने गरेको खुलेको छ । गाँजा [&#8230;]",
-      "published": "2026-12-25T15:39:00+00:00",
+      "title": "महिलामाथि अभद्र व्यवहार गर्ने टिपर चालक पक्राउ",
+      "link": "https://khabarhub.com/2026/26/1061995/",
+      "description": "काभ्रे– सार्वजनिक स्थलमा महिलामाथि अभद्र व्यवहार गरेको आरोपमा प्रहरीले टिपर चालकलाई पक्राउ गरेको छ । सामाजिक सञ्जालमा सार्वजनिक भएको श्रव्यदृश्य सामग्रीका आधारमा इलाका प्रहरी कार्यालय बनेपाबाट खटिएको टोलीले बा२क २२४७ नम्बरको टिपरका चालक बनेपा नगरपालिका–१४ नासिकास्थानका ३३ वर्षीय सत्यमान तामाङलाई पक्राउ गरेको हो । जिल्ला प्रहरी कार्यालयका सूचना अधिकारी एवं प्रहरी नायब उपरीक्षक हिमबहादुर खत्रीका [&#8230;]",
+      "published": "2026-12-26T05:28:34+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "Thaha Khabar"
+      ],
+      "id": "a37dceabcecdb6a1",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 131.2,
+      "story_size": 2
+    },
+    {
+      "title": "ब्राजिलको नर्सिङ होममा आगलागी, १३ जनाको मृत्यु, आठ घाइते",
+      "link": "https://khabarhub.com/2026/26/1061991/",
+      "description": "एजेन्सी– ब्राजिलको दक्षिणी क्षेत्रमा रहेको एक वृद्धवृद्धा हेरचाह केन्द्र (नर्सिङ होम) मा शुक्रबार साँझ आगलागी हुँदा कम्तीमा १३ जनाको मृत्यु भएको छ । घटनामा आठ जना घाइते भएका छन्। स्थानीय सञ्चारमाध्यमका अनुसार आगलागी सान्ता क्याटारिना राज्यको उत्तरी तटीय क्षेत्रमा पर्ने पोर्तो बेलो सहरस्थित ‘लिरियो दो काम्पो’ नर्सिङ होममा भएको हो । नगरपालिकाको सरकारलाई उद्धृत गर्दै [&#8230;]",
+      "published": "2026-12-26T05:12:54+00:00",
       "source": "Khabarhub",
       "category": "nepal",
       "image": "",
@@ -175,125 +66,1817 @@
         "Khabarhub",
         "Ratopati"
       ],
-      "id": "4ce2a0a6dc037fb9",
+      "id": "c166e002cc4c78b3",
       "source_count": 2,
       "verified": true,
       "local": false,
-      "score": 99.7,
+      "score": 130.2,
       "story_size": 2
     },
     {
-      "title": "सीपयुक्त युवा नै समृद्ध नेपालको आधार : उपराष्ट्रपति यादव",
-      "link": "https://kendrabindu.com/politics/587547/",
-      "description": "काठमाडौं । उपराष्ट्रपति रामसहायप्रसाद यादवले युवालाई आधुनिक सीप, प्रविधि र उद्यमशीलतासँग जोडेर स्वदेशमै रोजगारीका अवसर सिर्जना गर्नुपर्ने बताएका छन् । उनले सीपयुक्त र दक्ष युवाबाट मात्रै समृद्ध नेपालको आधार तयार हुने बताए । युवा, श्रम तथा रोजगार मन्त्रालय र नेपाल उद्योग वाणिज्य महासंघको संयुक्त आयोजनामा शुक्रबारदेखि पर्साको वीरगन्जमा सुरु भएको सातदिने ‘सीप तथा रोजगार मेला, [&#8230;]",
-      "published": "2026-12-25T13:16:44+00:00",
-      "source": "Kendrabindu",
-      "category": "politics",
-      "image": "",
+      "title": "सैन्य भर्ती बढाउँदै रुस, पुटिनद्वारा नयाँ आदेश जारी",
+      "link": "https://www.ratopati.com/story/614282/russia-increases-military-recruitment-putin-issues-new-order",
+      "description": "मस्काे । रुसी राष्ट्रपति भ्लादिमिर पुटिनले सन् २०२७ मा दुई लाख ८६ हजार नागरिकलाई अनिवार्य सैन्य सेवामा भर्ती गर्ने आदेशमा शुक्रबार हस्ताक्षर गरेका छन् । हस्ताक्षर भएको दिनदेखि नै लागू भएको उक्त आदेशअनुसार १८ देखि ३०",
+      "published": "2026-12-26T06:05:11+00:00",
+      "source": "Ratopati",
+      "category": "world",
+      "image": "https://npcdn.ratopati.com/media/news/vladimir-putin_3u9fLOo9Bh.jpg",
       "related_sources": [
-        "Kendrabindu",
         "Ratopati"
       ],
-      "id": "9e11dc45297ec2b2",
-      "source_count": 2,
-      "verified": true,
+      "id": "63a00174e290a820",
+      "source_count": 1,
+      "verified": false,
       "local": false,
-      "score": 90.3,
-      "story_size": 2
+      "score": 112.7,
+      "story_size": 1,
+      "image_local": "images/news_6662fc3a89a7a44f75c7.jpg"
     },
     {
-      "title": "बागमती प्रदेश प्रेसिडेन्ट कप फुटसलमा सेमिफाइनल समीकरण पूरा",
-      "link": "https://www.setopati.com/sports/football/405683",
-      "description": "प्याब्सन बागमती प्रदेश प्रेसिडेन्ट कप छात्र फुटसल प्रतियोगितामा शुक्रबार सेमिफाइनल समीकरण तयार भएको छ।",
-      "published": "2026-12-25T20:26:00+05:45",
-      "source": "Setopati",
+      "title": "चितवनकाे चेपाङ बस्तीमा रास्वपा सभापति लामिछाने",
+      "link": "https://www.thahakhabar.com/detail/314372",
+      "description": "",
+      "published": "2026-12-26T11:46:00+05:45",
+      "source": "Thaha Khabar",
+      "category": "politics",
+      "image": "https://www.thahakhabar.com/uploads/posts/rabi-chepang-basti-1798265074.jpg",
+      "related_sources": [
+        "Thaha Khabar"
+      ],
+      "id": "a98e93ccd2e96b42",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.4,
+      "story_size": 1,
+      "image_local": "images/news_5316c4e78c3d39cb887c.jpg"
+    },
+    {
+      "title": "काठमाडौँका संवेदनशील क्षेत्रमा निषेधाज्ञा थप",
+      "link": "https://gorkhapatraonline.com/news/234052",
+      "description": "काठमाडौँ, पुस ११ गते । काठमाडौँका संवेदनशील तथा महत्त्वपूर्ण संरचना रहेका स्थानवरपर जारी निषेधाज्ञाको अवधि पुनः थप गरिएको छ । जिल्ला प्रशासन कार्यालय काठमाडौँले यसअघि जारी निषेधाज्...",
+      "published": "2026-12-26T11:42:42+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398268/conversions/905x525-office_premise(1)-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "6a6153b0945617d3",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.2,
+      "story_size": 1,
+      "image_local": "images/news_13cb794bde9fcc6ad98d.jpg"
+    },
+    {
+      "title": "सडक योजना प्रमुख गुरुङलाई उपचारका लागि काठमाडौँ पठाइयो",
+      "link": "https://www.ratopati.com/story/614281/road-planning-chief-gurung-sent-to-kathmandu-for-treatment",
+      "description": "सङ्खुवासभा । सडक अनुगमनका क्रममा किमाथाङ्का पुगेका उत्तर–दक्षिण कोशी सडक योजना खाँदबारीका प्रमुख इन्जिनियर रामबहादुर गुरुङको स्वास्थ्यमा समस्या देखिएपछि काठमाडौँ पठाइएको छ । उनलाई गए राति अचेत अवस्था भेटिएपछि आज बिहान हेलिकप्टरमार्फत काठमाडौँ लगिएको जिल्ला प्रहरी",
+      "published": "2026-12-26T05:52:17+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/sankhuwasabha-map_rwe3AWJb8u.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "5bf06acfc332a826",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.8,
+      "story_size": 1,
+      "image_local": "images/news_f68c5582b005ba934840.jpg"
+    },
+    {
+      "title": "कार्टून",
+      "link": "https://www.thahakhabar.com/detail/314371",
+      "description": "",
+      "published": "2026-12-26T11:35:16+05:45",
+      "source": "Thaha Khabar",
+      "category": "nepal",
+      "image": "https://www.thahakhabar.com/uploads/posts/819-1798264174.jpg",
+      "related_sources": [
+        "Thaha Khabar"
+      ],
+      "id": "ef3c79366b2bde76",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.7,
+      "story_size": 1,
+      "image_local": "images/news_0960e50fe03bf59c51f6.jpg"
+    },
+    {
+      "title": "केरलाका प्रिय ‘सञ्जु चेट्टा’",
+      "link": "https://www.ratopati.com/story/614272/keralas-beloved-sanju-chetta",
+      "description": "केरलाको तिरुवनन्तपुरमस्थित सेन्ट जेभियर्स कलेजको मैदान पुग्नेबित्तिकै सबैभन्दा पहिले देखिने दृश्य हो-सञ्जु सामसनको ४० फिट अग्लो भित्तेचित्र । सन् २०२२ डिसेम्बरमा ‘सुपर सामसन’ नाम दिएर सार्वजनिक गरिएको उक्त चित्र सामसनले रणजी ट्रफी खेलका क्रममा त्यसैको",
+      "published": "2026-12-26T05:45:00+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/ss_bj4U8GnkBQ.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "3c9c0d14cb45c957",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.3,
+      "story_size": 1,
+      "image_local": "images/news_85b984cda6ca2f6608f5.webp"
+    },
+    {
+      "title": "संविधान र लोकतन्त्र जाेगाउन वाम ध्रुवीकरण आवश्यक : प्रचण्ड",
+      "link": "https://www.thahakhabar.com/detail/314370",
+      "description": "",
+      "published": "2026-12-26T11:27:00+05:45",
+      "source": "Thaha Khabar",
       "category": "business",
+      "image": "https://www.thahakhabar.com/uploads/posts/prachanda-1782813311.jpg",
+      "related_sources": [
+        "Thaha Khabar"
+      ],
+      "id": "cf8a51e04fdf714b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.1,
+      "story_size": 1,
+      "image_local": "images/news_ff18bb00975ed92dbc2b.jpg"
+    },
+    {
+      "title": "ओलम्पिक कमिटीको साधारणसभाप्रति राखेपको गम्भीर ध्यानाकर्षण",
+      "link": "https://www.ratopati.com/story/614280/nsc-draws-serious-attention-to-olympic-committees-general-meeting",
+      "description": "काठमाडौँ । नेपाल ओलम्पिक कमिटी (एनओसी) ले आइतबार २२औँ वार्षिक साधारणसभा आयोजना गर्ने तयारी गरिरहेका बेला राष्ट्रिय खेलकुद परिषद् (राखेप) ले उक्त कार्यक्रमप्रति गम्भीर ध्यानाकर्षण भएको जनाएको छ । ललितपुरको सानेपामा आइतबार बिहान साधारणसभा आयोजना गर्ने",
+      "published": "2026-12-26T05:41:26+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/957140957_1896881718322704_2618762478860248503_n_37gC4hpGVw.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "be958dcb00dde2ff",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.1,
+      "story_size": 1,
+      "image_local": "images/news_09c2af40190dd4620619.webp"
+    },
+    {
+      "title": "स्थानीयका समस्या बुझ्दै सभापति लामिछाने",
+      "link": "https://gorkhapatraonline.com/news/234051",
+      "description": "चितवन, पुस ११ गते । राष्ट्रिय स्वतन्त्र पार्टीका सभापति रवि लामिछाने आफ्नो निर्वाचन क्षेत्रको चेपाङ बस्तीमा भेटघाटमा जुट्नुभएको छ । शुक्रबार साँझ इच्छाकामना गाउँपालिका–१, कोलभञ्ज्य...",
+      "published": "2026-12-26T11:24:35+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398265/conversions/WhatsApp-Image-2026-12-26-at-10.30.21-AM-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "f0e747b42a6cecc1",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 111.0,
+      "story_size": 1,
+      "image_local": "images/news_1bd63596bc586ffe1367.jpg"
+    },
+    {
+      "title": "चार दिन बिदामा मुस्ताङमा आन्तरिक पर्यटकको चहलपहल",
+      "link": "https://gorkhapatraonline.com/news/234050",
+      "description": "मुस्ताङ, पुस ११ गते । अत्यधिक चिसोका कारण सुनसान हुने मुस्ताङमा लगातार चार दिनको सार्वजनिक बिदाको अवसर पारेर घुम्न आउने आन्तरिक पर्यटकको चहलपहल बढेको छ । क्रिसमस डे, उधौली पर्व, यो...",
+      "published": "2026-12-26T11:18:29+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398263/conversions/Mustang-news-(3)-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "885a6e4fb3be67bc",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.6,
+      "story_size": 1,
+      "image_local": "images/news_4709d08e74345f37e906.jpg"
+    },
+    {
+      "title": "टोटनह्याम छाडेर टर्की लागे रिचार्लिसन",
+      "link": "https://www.ratopati.com/story/614277/richarlison-leaves-tottenham-for-turkey",
+      "description": "अंकारा । टोटनह्याम हटस्परका ब्राजिलियन फरवार्ड रिचार्लिसन ८० लाख युरोमा टर्किस क्लब ट्रयाबजोन्सपोरमा अनुबन्धित भएका छन्। दुवै क्लबले बिहीबार औपचारिक घोषणा गर्दै २९ वर्षीय यी खेलाडीसँग सन् २०२९ सम्मका लागि सम्झौता भएको जानकारी दिएका हुन्। रिचार्लिसन",
+      "published": "2026-12-26T05:31:34+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/958281969_2702812943504605_6027369643754511922_n_0iZ2LOa8YE.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "8068416b103e74a6",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.4,
+      "story_size": 1,
+      "image_local": "images/news_3f309fadcd0a287dedb1.webp"
+    },
+    {
+      "title": "हात्ती महोत्सव सुरु नहुँदै भरिए सौराहाका होटल",
+      "link": "https://gorkhapatraonline.com/news/234018",
+      "description": "चितवन, पुस ११ गते । पर्यटकको आगमन घट्दा केही समय सुस्ताएको चितवनको प्रमुख पर्यटकीय गन्तव्य सौराहा यतिबेला पर्यटकले भरिन थालेको छ । शनिबारदेखि सुरु हुने २०औँ चितवन हात्ती तथा पर्यटन...",
+      "published": "2026-12-26T11:15:28+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398228/conversions/IMG_20260414_173530-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "51ff39d4382b9f8b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.4,
+      "story_size": 1,
+      "image_local": "images/news_539d0ddce85364c68446.jpg"
+    },
+    {
+      "title": "राष्ट्रिय स्वाधीनता र सार्वभौमसत्ताको रक्षाका लागि एकताबद्ध हुन प्रचण्डको आह्वान",
+      "link": "https://nepalsamaya.com/detail/148839",
+      "description": "",
+      "published": "2026-12-26T11:14:23+05:45",
+      "source": "Nepal Samaya",
+      "category": "nepal",
+      "image": "https://nepalsamaya.com/uploads/posts/pm-dahal-7_c54348e4-1798262951.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "f05552ea428c95f6",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.3,
+      "story_size": 1,
+      "image_local": "images/news_9b80f8893f777fdded9b.jpg"
+    },
+    {
+      "title": "मकालु फ्रेन्डस्लाई पाङ्मा कपको उपाधि",
+      "link": "https://gorkhapatraonline.com/news/234049",
+      "description": "सङ्खुवासभा, पुस ११ गते । सङ्खुवासभाको खाँदबारी नगरपालिका–४ पाङ्मास्थित भगीवन्त रंगशालामा सञ्चालन भएको अन्तर्राष्ट्रिय आमन्त्रित १० औं पाङ्मा कप फुटबल प्रतियोगिताको उपाधि मकालु फ्रे...",
+      "published": "2026-12-26T11:13:47+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398262/conversions/makalu-friens-club--(1)-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "93db25f069eb5e39",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.2,
+      "story_size": 1,
+      "image_local": "images/news_d94c12e399e978fa0a2d.jpg"
+    },
+    {
+      "title": "लघुकथा पुरस्कार अर्पण तथा दोस्रो सहित्य महोत्सव सम्पन्न",
+      "link": "https://gorkhapatraonline.com/news/234048",
+      "description": "गोरखापत्र समाचारदाताकाठमाडौं,पुस ११ गते । चितवनको राप्ती नगरपालिकामा नमस्ते आधुनिक लघुकथा मञ्चद्वारा आयोजित दोस्रो राष्ट्रिय लघुकथा महोत्सवमा लघुकथा पुरस्कार अर्पण तथा साहित्य साधक...",
+      "published": "2026-12-26T11:12:44+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398261/conversions/2decd327-48a2-4746-8f3c-cf4039ebec81-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "46a3dbd51443cbbe",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.2,
+      "story_size": 1,
+      "image_local": "images/news_1a42880e27ec49e7bc3f.jpg"
+    },
+    {
+      "title": "गोकर्णमा गाडिएका ४२ शव परिवारलाई बुझाइयो, अरूको पहिचान खुल्ने सम्भावना कति",
+      "link": "https://www.bbc.com/nepali/watch/cmvggk274n5do?at_medium=RSS&at_campaign=rss",
+      "description": "भदौ महिनामा आएको बाढीपछि बेपत्ता भएका सयौँ मानिसका परिवारहरू आफ्ना प्रियजनको अवस्था पुष्टि गर्न र शव बुझ्न डीएनए परीक्षणको नतिजाको प्रतीक्षामा छन्।",
+      "published": "2026-12-26T05:26:58+00:00",
+      "source": "BBC Nepali",
+      "category": "business",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc88/live/6eed2a50-0035-11f2-83aa-1be806eb3ef7.jpg",
+      "related_sources": [
+        "BBC Nepali"
+      ],
+      "id": "9ebacf72530a11ef",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.1,
+      "story_size": 1,
+      "image_local": "images/news_40b0d1f4f63f06784a99.jpg"
+    },
+    {
+      "title": "औसतमा अधिकांश स्थानीय तह कमजोर",
+      "link": "https://gorkhapatraonline.com/news/234047",
+      "description": "काठमाडौँ, पुुस ११ गते । स्थानीय तह कार्यसम्पादन मूूल्याङ्कन (एलजिपिएएस) मा देशभरका अधिकांश स्थानीय तह सुुशासन, सेवा प्रवाह र वित्तीय अनुशासनमा कमजोर स्तरमा परेका छन् । स्थानीय शासन...",
+      "published": "2026-12-26T11:09:26+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398260/conversions/Untitled-1-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "46ad9a4059496144",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 110.0,
+      "story_size": 1,
+      "image_local": "images/news_5b02587b1c34d717d407.jpg"
+    },
+    {
+      "title": "क्रिसमस युद्धविराम सकिएलगत्तै किएभमा रुसद्वारा क्षेप्यास्त्र आक्रमण सुरु",
+      "link": "https://kendrabindu.com/world/587691/",
+      "description": "काठमाडौं । अमेरिकाको मध्यस्थतामा भएको ४८ घण्टे क्रिसमस युद्धविराम समाप्त भएसँगै युक्रेनको राजधानी किएभमा क्षेप्यास्त्र र ड्रोन आक्रमण सुरु भएको छ । पाँचतले आवासीय भवनमा क्षति पुगेको छ भने कम्तीमा ११ जना घाइते भएका छन् र पूर्वाधार प्रभावित हुँदा केही क्षेत्रमा विद्युत् तथा खानेपानी सेवामा समेत अवरोध आएको छ । युद्धविरामको अवधि समाप्त भएको झन्डै [&#8230;]",
+      "published": "2026-12-26T06:09:04+00:00",
+      "source": "Kendrabindu",
+      "category": "world",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu"
+      ],
+      "id": "a791c685af6cb3c1",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.9,
+      "story_size": 1
+    },
+    {
+      "title": "लक्की ‘ड्र’मार्फत धनगढी एफसी पुगे प्रतापसिंह राई",
+      "link": "https://baahrakhari.com/detail/511328",
+      "description": "",
+      "published": "2026-12-26T11:53:12+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "ff2ce19f9e08990f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.9,
+      "story_size": 1
+    },
+    {
+      "title": "नयाँ घर पाएपछि छायो खुसी",
+      "link": "https://gorkhapatraonline.com/news/234046",
+      "description": "दाङ, पुस ११ गते । बर्सौंदेखि असुरक्षित झुपडीमा बस्दै आउनुभएकी गढवा गाउँपालिका–१, वनघुस्रीकी चन्द्रा बकवालको मुहारमा छुट्टै खुसी छाएको छ । बर्खामा पानी चुहिने र हावाहुरी चल्दा छाना...",
+      "published": "2026-12-26T11:04:11+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "tech",
+      "image": "https://gorkhapatraonline.com/storage/media/398259/conversions/ghar-hastanran-progm-dang--original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "fdffbc80a3521685",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.6,
+      "story_size": 1,
+      "image_local": "images/news_17e14685581eaa6323ef.jpg"
+    },
+    {
+      "title": "गोलकिपर दीप कार्की पोखरा थन्डर्समा अनुबन्धित",
+      "link": "https://baahrakhari.com/detail/511327",
+      "description": "",
+      "published": "2026-12-26T11:48:15+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "f1725b45ef066b63",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.5,
+      "story_size": 1
+    },
+    {
+      "title": "अनुपम खेरको कार्यालयको भित्तामा ‘गद्दार’ लेखियो",
+      "link": "https://www.ratopati.com/story/614276/traitor-written-on-the-wall-of-anupam-khers-office",
+      "description": "मुम्बई । कंग्रेस सांसद राहुल गान्धीविरुद्ध अभिव्यक्ति दिएको विरोधमा यूथ कंग्रेसले मुम्बईस्थित अनुपम खेरको कार्यालयबाहिर प्रदर्शन गरेको छ । प्रदर्शनकारीले कार्यालयको भित्तामा गद्दार लेखेका छन् र पोस्टर जलाएका छन् । यस विषयमा अनुपम खेरले भित्तामा गाली",
+      "published": "2026-12-26T05:18:07+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/anupam_Aah14BTeVI.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "aa495043d4709e14",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.5,
+      "story_size": 1,
+      "image_local": "images/news_7a0ceee83334d80d23e8.webp"
+    },
+    {
+      "title": "घानामा तीन सवारीसाधन ठोक्किँदा १० जनाको मृत्यु, ५० घाइते",
+      "link": "https://gorkhapatraonline.com/news/234045",
+      "description": "आक्रा, पुस ११ गते । घानाको बोनो इस्ट क्षेत्रमा शुक्रबार तीन वटा सवारीसाधन एकापसमा ठोक्किँदा कम्तीमा १० जनाको मृत्यु भएको छ भने करिब ५० जना घाइते भएका छन् ।किन्टाम्पो साउथ जिल्लाका...",
+      "published": "2026-12-26T11:02:07+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398258/conversions/death-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "74a184c71ec72e2c",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.5,
+      "story_size": 1,
+      "image_local": "images/news_71c2c0dc145d0a7f5707.jpg"
+    },
+    {
+      "title": "सविनकुमार लुंगेली मगर काठमाण्डू रेजर्समा अनुबन्धित",
+      "link": "https://baahrakhari.com/detail/511326",
+      "description": "",
+      "published": "2026-12-26T11:46:47+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "06e93dad3895cb89",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.4,
+      "story_size": 1
+    },
+    {
+      "title": "कस्तो छ चन्द्रागिरि उकालो र देउराली छिचोल्दै चित्लाङ पुगिने बाटो? हेर्नुस् ड्रोनभ्यूमा",
+      "link": "https://www.setopati.com/social/405635",
+      "description": "यहाँको पहाडी भूगोल, हरियाली र नागबेली सडकको दृश्य माथिबाट हेर्दा अझै आकर्षक देखिन्छ।",
+      "published": "2026-12-26T11:46:20+05:45",
+      "source": "Setopati",
+      "category": "nepal",
       "image": "",
       "related_sources": [
         "Setopati"
       ],
-      "id": "d1609b3f2273672b",
+      "id": "453cfd4ffbb5193c",
       "source_count": 1,
       "verified": false,
-      "local": true,
-      "score": 89.9,
+      "local": false,
+      "score": 109.4,
       "story_size": 1
     },
     {
-      "title": "झापाको आदिवासी रङ्गशालाको १०० हेक्टर जग्गा सरकारको नाममा दर्ता",
-      "link": "https://kendrabindu.com/news/587543/",
-      "description": "झापा । कमल गाउँपालिका–५ स्थित प्रस्तावित आदिवासी जनजाति रङ्गशालाको १०० हेक्टर जग्गा नेपाल सरकारको नाममा दर्ता भएको छ । प्रमुख जिल्ला अधिकारी श्रवणकुमार पोखरेलले उक्त जग्गा सरकारको नाममा दर्ता हुने निर्णय भइसकेको र अबको केही दिनभित्रै उक्त जग्गाको नक्सासहित लालपुर्जा निर्माण गरिने बताए । सरकारी स्वामित्वमा आएपछि उक्त जग्गाको मुख्य भाग रङ्गशाला निर्माणका लागि प्रयोग [&#8230;]",
-      "published": "2026-12-25T13:03:22+00:00",
+      "title": "नेकपा प्यूठानका संयोजक भोजविक्रमले छाडे पार्टी",
+      "link": "https://www.onlinekhabar.com/2026/12/2084795/ncp-pyuthan-coordinator-bhoj-bikram-leaves-the-party",
+      "description": "११ पुस, प्यूठान । नेपाली कम्युनिस्ट पार्टी (नेकपा)का केन्द्रीय सदस्य तथा प्यूठान जिल्ला संयोजक डा. भोजविक्रम बुढामगरले पार्टीको जिम्मेवारीबाट राजीनामा दिएका छन् । बुढामगरले शनिबार विज्ञप्ति जारी गर्दै पार्टी जिम्मेवारीबाट अलग भएको घोषणा गरेका हुन् । टेलिफोनमा कुराकानी गर्दै उनले वर्तमान राजनीतिक अवस्थाको समीक्षा गरेर पार्टी छाड्ने निर्णयमा पुगेको बताए । २०४६ सालको राजनीतिक परिवर्तनसँगै [&#8230;]",
+      "published": "2026-12-26T06:01:16+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "ff2102e94ea20e9b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.4,
+      "story_size": 1
+    },
+    {
+      "title": "चितवनको चेपाङ वस्तीमा रास्वपा सभापति लामिछाने",
+      "link": "https://www.setopati.com/politics/405699",
+      "description": "स्थानीयका समस्या सुनेपछि सभापति लामिछानेले तिनको समाधानका लागि पहल गर्ने आश्वासन दिएको केन्द्रीय कोषाध्यक्ष प्रधानले जानकारी दिए।",
+      "published": "2026-12-26T11:46:04+05:45",
+      "source": "Setopati",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "Setopati"
+      ],
+      "id": "47bb25ef267b7fd3",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.4,
+      "story_size": 1
+    },
+    {
+      "title": "इक्वेडरमा भीषण बाढी र पहिरो, १७ जनाको मृत्यु",
+      "link": "https://khabarhub.com/2026/26/1062002/",
+      "description": "एजेन्सी– दक्षिण अमेरिकी मुलुक इक्वेडरमा एल निनो मौसमी प्रभावसँग सम्बन्धित भीषण वर्षापछि आएको बाढी र पहिरोमा परी कम्तीमा १७ जनाको मृत्यु भएको छ । सरकारी अधिकारीहरूले शुक्रबार उक्त घटनाबारे जानकारी दिएका हुन् । बिहीबारदेखि सुरु भएको अविरल वर्षापछि आएको बाढीले उत्तरपश्चिमी तटीय क्षेत्र एस्मेराल्डासमा घरहरू बगाएको छ भने पहिरोले केही मानिस पुरिएका छन् । प्रभावित [&#8230;]",
+      "published": "2026-12-26T05:59:38+00:00",
+      "source": "Khabarhub",
+      "category": "society",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "d28efa982729bbad",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.3,
+      "story_size": 1
+    },
+    {
+      "title": "सत्र वर्षमा चार अर्ब मात्रै खर्च",
+      "link": "https://gorkhapatraonline.com/news/234044",
+      "description": "कृष्णबहादुर धामी दार्चुला, पुस ११ गते । सुदूरपश्चिमको ‘लाइफलाइन’ का रूपमा रहेको राष्ट्रिय गौरवको आयोजना महाकाली कोरिडोर निर्माणमा सत्र वर्षमा चार अर्ब रुपैयाँ मात्रै खर्च भएको छ ।...",
+      "published": "2026-12-26T11:00:07+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398257/conversions/3344-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "c1cc62c0eea67966",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.3,
+      "story_size": 1,
+      "image_local": "images/news_882340e0fc5930a78e9e.jpg"
+    },
+    {
+      "title": "प्रयोगशालाको सेतो एप्रोनदेखि सुरमयी मञ्चसम्म",
+      "link": "https://www.ratopati.com/story/614265/from-the-white-lab-apron-to-the-glamorous-stage",
+      "description": "‘तपाईं तनाव भुल्न के गर्नुहुन्छ ?’ ध्यानदेखि पुस्तक अध्ययनसम्म धेरैका आ–आफ्नै जवाफ हुन सक्छन् । तर, गायक तथा सङ्गीतकार राजु कर्माचार्य भने तनाव भुल्न सङ्गीतको साधनामा जुट्छन् । टाउको दुख्दा, तनाव हुँदा वा थकाइ लाग्दा",
+      "published": "2026-12-26T05:15:00+00:00",
+      "source": "Ratopati",
+      "category": "tech",
+      "image": "https://npcdn.ratopati.com/media/news/raju-karmacharya_855gqniMpj.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "01737ea437c9a234",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.3,
+      "story_size": 1,
+      "image_local": "images/news_d037522a6849ce89cdc8.webp"
+    },
+    {
+      "title": "मोरङमा ५० केजी गाँजासहित दुई जना पक्राउ, एक जना फरार",
+      "link": "https://www.ratopati.com/story/614275/two-arrested-with-50-kg-of-marijuana-in-morang-one-absconding",
+      "description": "मोरङ । मोरङको केराबारी गाउँपालिका–७ ठुलढुङ्गाबाट प्रहरीले ५० केजी लागूऔषध गाँजासहित दुई जनालाई पक्राउ गरेको छ। घटनामा संलग्न एक मोटरसाइकल चालक भने फरार छन्। जिल्ला प्रहरी कार्यालय मोरङका अनुसार पुस ११ गते बिहान करिब ५ बजे",
+      "published": "2026-12-26T05:13:03+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/983763397_1706553961051082_2079331650271783416_n_xqPgKWPE2Q.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "84248aa6fcb780f6",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.2,
+      "story_size": 1,
+      "image_local": "images/news_035a411bc4f314a3015a.webp"
+    },
+    {
+      "title": "कुशल देउवाले वीरगन्ज अलस्टार्स एफसीबाट एनएफएल खेल्ने",
+      "link": "https://baahrakhari.com/detail/511325",
+      "description": "",
+      "published": "2026-12-26T11:40:00+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "01ab8057d622bbf4",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.0,
+      "story_size": 1
+    },
+    {
+      "title": "विशाल सुनारले बुटवल लुम्बिनी एफसीबाट एनएफएल खेल्ने",
+      "link": "https://baahrakhari.com/detail/511324",
+      "description": "",
+      "published": "2026-12-26T11:39:35+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "dac9b49d2362317f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.0,
+      "story_size": 1
+    },
+    {
+      "title": "साङ्ग्रिला लिटरेचर फेस्टिभल २०८३ उद्घाटन, दुई दिनमा २७ सत्र सञ्चालन हुने",
+      "link": "https://nepalsamaya.com/detail/148838",
+      "description": "",
+      "published": "2026-12-26T10:55:00+05:45",
+      "source": "Nepal Samaya",
+      "category": "nepal",
+      "image": "https://nepalsamaya.com/uploads/posts/WhatsApp-Image-2026-12-26-at-10.41.55-AM-1798261790.jpeg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "0cd79c6c862696bf",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.0,
+      "story_size": 1,
+      "image_local": "images/news_c2eb34696939a10c58a2.jpeg"
+    },
+    {
+      "title": "सेजनले मायाको चिनो दिएका बेगनबेलीका बिरूवा रोपियो विद्यालयमा",
+      "link": "https://www.setopati.com/kinmel/others/405698",
+      "description": "आर्थिक पत्रकार समाज (सेजन) ले सेजन डे तथा इकोनोमिक समिट २०८३ का अवसरमा अतिथि वक्ता र सहयोगीलाई मायाको चिनोका रूपमा दिएका बेगनबेलीका बिरुवा विजय स्मारक माध्यमिक विद्यालय परिसरमा रोपेको छ।",
+      "published": "2026-12-26T11:38:22+05:45",
+      "source": "Setopati",
+      "category": "society",
+      "image": "",
+      "related_sources": [
+        "Setopati"
+      ],
+      "id": "0ca24a5f49263a6d",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.9,
+      "story_size": 1
+    },
+    {
+      "title": "नेपाल फुटबल लिगको अक्सन जारी, १० टोलीले ६८ लाखको बजेटमा खेलाडी छान्दै",
+      "link": "https://kendrabindu.com/sports/587686/",
+      "description": "काठमाडौं । नेपाल फुटबल लिग (एनएफएल) को पहिलो संस्करणका लागि खेलाडी अक्सन सुरु भएको छ । शनिबार ललितपुरस्थित द प्लाजामा अक्सन सुरु भएको हो । नेपाल फुटबल लिग प्रालिको आयोजनामा हुन लागेको प्रतियोगिताका लागि खेलाडीलाई ए, बी र सी गरी तीन श्रेणीमा विभाजन गरिएको छ । अक्सनमार्फत प्रत्येक टोलीले न्यूनतम १४ देखि अधिकतम २० खेलाडीसम्म [&#8230;]",
+      "published": "2026-12-26T05:49:08+00:00",
+      "source": "Kendrabindu",
+      "category": "sports",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu"
+      ],
+      "id": "e3953e1e91512948",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.6,
+      "story_size": 1
+    },
+    {
+      "title": "पृथ्वी राजमार्गको चौकीभिर खण्ड आजदेखि १५ गतेसम्म बन्द हुने",
+      "link": "https://www.ratopati.com/story/614273/chowkibhir-section-of-prithvi-highway-to-be-closed-from-today-until-the-15th",
+      "description": "काठमाडौँ । पृथ्वी राजमार्गअन्तर्गत धादिङको बेनीघाट रोराङ गाउँपालिका–९ खटौटी पुल नजिकैको चौकीभिरमा आज (शनिबार) देखि पुस १५ गते बुधबारसम्म दिउँसो सवारी आवागमन पूर्ण रूपमा बन्द गरिने भएको छ। जिल्ला प्रशासन कार्यालय धादिङले शुक्रबार ) एक",
+      "published": "2026-12-26T05:03:40+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/prithivi-highway_GfmEJV3kJA.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "f756a6897c1ccea7",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.6,
+      "story_size": 1,
+      "image_local": "images/news_e236f529bb12b7843ee2.webp"
+    },
+    {
+      "title": "चितवनको चेपाङवस्तीमा के गर्दैछन् सभापति लामिछाने ?",
+      "link": "https://kendrabindu.com/politics/587682/",
+      "description": "चितवन । राष्ट्रिय स्वतन्त्र पार्टीका सभापति रवि लामिछाने आफ्नो निर्वाचन क्षेत्रको चेपाङवस्तीमा भेटघाटमा जुटेका छन् । शुक्रबार साँझ इच्छाकामना गाउँपालिका–१ कोलभञ्याङ आइपुगेका उनले स्थानीयसँग भेटघाट गरिरहेका छन् । रास्वपाका केन्द्रीय कोषाध्यक्ष डा मनोहर प्रधानकाअनुसार सभापति लामिछानेले आज बिहानैदेखि सो क्षेत्रका स्थानीय चेपाङसमुदायसँग भेट गरी त्यहाँका समस्याका बारेमा जानकारी लिएका छन् । सोही वडाको राष्ट्रिय आधारभूत [&#8230;]",
+      "published": "2026-12-26T05:45:52+00:00",
+      "source": "Kendrabindu",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu"
+      ],
+      "id": "f564295a381754ba",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.4,
+      "story_size": 1
+    },
+    {
+      "title": "स्थानीयका समस्या बुझ्दै रास्वपा सभापति लामिछाने",
+      "link": "https://khabarhub.com/2026/26/1061999/",
+      "description": "चितवन– राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)का सभापति रवि लामिछाने आफ्नो निर्वाचन क्षेत्रको चेपाङवस्तीमा भेटघाटमा जुटेका छन् । शुक्रबार साँझ इच्छाकामना गाउँपालिका–१ कोलभञ्याङ आइपुगेका उनले स्थानीयसँग भेटघाट गरिरहेका छन् । रास्वपाका केन्द्रीय कोषाध्यक्ष डा. मनोहर प्रधानकाअनुसार सभापति लामिछानेले आज बिहानैदेखि सो क्षेत्रका स्थानीय चेपाङसमुदायसँग भेट गरी त्यहाँका समस्याका बारेमा जानकारी लिएका छन् । सोही वडाको राष्ट्रिय आधारभूत [&#8230;]",
+      "published": "2026-12-26T05:45:15+00:00",
+      "source": "Khabarhub",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "693474ddb13ce42c",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.3,
+      "story_size": 1
+    },
+    {
+      "title": "गगन थापामाथि निगरानी गरिएको घटनाको निष्पक्ष छानबिन गर्न कांग्रेस ओखलढुंगाको माग",
+      "link": "https://www.ratopati.com/story/614271/congress-okhaldhunga-demands-fair-investigation-into-gagan-thapas-surveillance-incident",
+      "description": "काठमाडाैँ । नेपाली कांग्रेसको ओखलढुंगा जिल्ला कार्यसमितिले पार्टी सभापति गगनकुमार थापामाथि राज्यको अनुसन्धान संयन्त्रमार्फत निगरानी गरिएको भनी सार्वजनिक घटनाप्रति गम्भीर आपत्ति र भर्त्सना जनाएको छ। जिल्ला सभापति रुद्रप्रसाद अधिकारीले जारी गरेको प्रेस विज्ञप्तिमा लोकतन्त्रमा सरकारको आलोचना",
+      "published": "2026-12-26T04:59:08+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/gagan-thaapa_LWdHYvUJuw.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "dc2cb09c336330de",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.3,
+      "story_size": 1,
+      "image_local": "images/news_5c84b44312e13ed885d1.webp"
+    },
+    {
+      "title": "सरकारले निषेधाज्ञा जारी गरेकोप्रति कांग्रेस उपसभापति भण्डारीको आपत्ति",
+      "link": "https://www.setopati.com/politics/405697",
+      "description": "नेपाली कांग्रेसका उपसभापति चन्द्र भण्डारीले सरकारले काठमाडौंका ६ संवेदनशील क्षेत्रमा निषेधाज्ञा जारी गरेकोप्रति आपत्ति जनाएका छन्।",
+      "published": "2026-12-26T11:28:39+05:45",
+      "source": "Setopati",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "Setopati"
+      ],
+      "id": "11bfbb87ca40121f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.2,
+      "story_size": 1
+    },
+    {
+      "title": "१६औँ वर्षमा प्रवेश गर्दै वेद इन्टरनेशनल एजुकेशन कन्सल्टेन्सी, १६ दिनमा १६ नयाँ घोषणा गर्ने",
+      "link": "https://kendrabindu.com/education/587676/",
+      "description": "काठमाडौं । अन्तर्राष्ट्रिय शिक्षा परामर्श क्षेत्रमा १६ वर्ष पूरा गरेको वेद इन्टरनेशनल एजुकेशन कन्सल्टेन्सीले आफ्ना सेवा पूर्ण डिजिटल प्रणालीमा रूपान्तरण गर्ने तयारी गरेको छ । १६ वर्षको अनुभव र विद्यार्थी तथा अभिभावकको विश्वासलाई आधार बनाउँदै संस्थाले नयाँ प्रविधि र योजनासहित सेवा विस्तार गर्न लागेको हो । संस्थाका अनुसार विदेशमा अध्ययन गर्न चाहने विद्यार्थी तथा नेपालमै [&#8230;]",
+      "published": "2026-12-26T05:41:15+00:00",
+      "source": "Kendrabindu",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu"
+      ],
+      "id": "c1a5aeafb5737d37",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.1,
+      "story_size": 1
+    },
+    {
+      "title": "पोखराका तीन वडामा ११ करोडको सुन्तला कारोबारको लक्ष्य, तर बगैँचामा रोगको चिन्ता",
+      "link": "https://www.ratopati.com/story/614270/target-of-110-million-rupees-orange-turnover-in-three-wards-of-pokhara-but-concern-about-disease-in-orchards",
+      "description": "कास्की । पोखरा महानगरपालिकाका तीन वडामा व्यावसायिक रूपमा हुँदै आएको सुन्तला खेतीबाट यस वर्ष करिब ११ करोड रुपैयाँको कारोबार हुने लक्ष्य राखिएको छ। महानगरपालिकाले सुन्तला खेतीलाई व्यावसायिक बनाउँदै कृषकको आम्दानी बढाउने उद्देश्यले वडा नम्बर २१, २२",
+      "published": "2026-12-26T04:56:07+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/958972720_2411663829686857_9063359491177237260_n_K9Lge1j2Vq.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "7ba5da07ce38e050",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.1,
+      "story_size": 1,
+      "image_local": "images/news_233dfa5cebcdc28f9f81.webp"
+    },
+    {
+      "title": "गोविन्द केसीसँगको सहमतिपछि गेटा विश्वविद्यालयका उपकुलपति र रजिस्ट्रार हटाइए",
+      "link": "https://kendrabindu.com/health/587672/",
+      "description": "काठमाडौं । चिकित्सा शिक्षा सुधारका माग राख्दै आमरण अनशनमा बसेका प्रा.डा. गोविन्द केसी र सरकारबीच सातबुँदे सहमति भएपछि शहीद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय (गेटा विश्वविद्यालय) का उपकुलपति र रजिस्ट्रारलाई जिम्मेवारीबाट अलग गरिएको छ । शिक्षामन्त्री सस्मित पोखरेलले विश्वविद्यालयका उपकुलपति प्रा.डा. सुनिलकुमार जोशी र रजिस्ट्रार भीमबहादुर चन्दलाई नियमित कामकाजमा संलग्न नगराउन विश्वविद्यालयलाई निर्देशन दिने सहमति [&#8230;]",
+      "published": "2026-12-26T05:37:22+00:00",
+      "source": "Kendrabindu",
+      "category": "society",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu"
+      ],
+      "id": "c36092edc173f630",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.8,
+      "story_size": 1
+    },
+    {
+      "title": "विद्युत जडान नहुँदा टेलिकम टावर सञ्चालन हुन सकेन",
+      "link": "https://khabarhub.com/2026/26/1061997/",
+      "description": "जुम्ला– जुम्लाको तिला गाउँपालिका–१ स्थित रारामा निर्माण सम्पन्न भएको नेपाल टेलिकमको टावरमा विद्युत् जडान नहुँदा सञ्चालनमा आउन सकेको छैन । निर्माण सम्पन्न भएको करिब ६ महिना हुँदासमेत टावरमा आवश्यक विद्युतको उपकरण जडान नहुँदा सञ्चालन हुन नसकेको तिला गाउँपालिका–१ वडाध्यक्ष जङ्गबहादुर बस्नेतले बताए । उक्त गाउँपालिका–१ स्थित रारा गाउँको बाइसथाप्लोमा टावर निमार्ण सम्पन्न भइसकेको छ । [&#8230;]",
+      "published": "2026-12-26T05:33:53+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "4eab50e37044dea0",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.6,
+      "story_size": 1
+    },
+    {
+      "title": "हानि तथा नोक्सानी कोषको रकम प्राप्तिमा अन्योल",
+      "link": "https://www.ratopati.com/story/614269/confusion-over-receipt-of-loss-and-damage-fund-funds",
+      "description": "काठमाडौँ । भोटेकोशी र रसुवामा आएको बाढीबाट प्रभावित समुदायको राहत तथा पुनर्निर्माणका लागि अन्तर्राष्ट्रिय ‘फन्ड फर रेस्पोन्डिङ टु लस एन्ड ड्यामेज’ (एफआरएलडी) बाट विनियोजित २ करोड १६ लाख अमेरिकी डलर प्राप्तिमा ढिलाइ भएको छ। कोषको बोर्डले",
+      "published": "2026-12-26T04:48:45+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/kosh_tEcP7Xa7vL.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "b95e9a70e599d167",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.6,
+      "story_size": 1,
+      "image_local": "images/news_1b20010c95b84dc593f4.webp"
+    },
+    {
+      "title": "हुम्लाका साँघुरा बाटा, गहिरा अनुभूति",
+      "link": "https://www.ratopati.com/story/614261/humlas-narrow-streets-deep-feelings",
+      "description": "कहिलेकाहीँ यात्रा केवल एक ठाउँबाट अर्को ठाउँमा पुग्ने माध्यम मात्र हुँदैन; त्यो जीवनका अनुभवहरू सँगाल्ने, भूगोललाई नजिकबाट बुझ्ने, प्रकृतिसँग साक्षात्कार गर्ने र आफ्नै अनुभूतिहरूलाई नयाँ अर्थ दिने सशक्त अवसर पनि हुन्छ । मेरा लागि हुम्लाको यात्रा",
+      "published": "2026-12-26T04:45:00+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/humla_Jur2e9hX2x.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "9bdb02ec90bd426a",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.3,
+      "story_size": 1,
+      "image_local": "images/news_c05e83ff5927440af074.webp"
+    },
+    {
+      "title": "जेन्जी सपनाको आसन्न भवितव्य",
+      "link": "https://www.onlinekhabar.com/2026/12/2082885/the-imminent-fate-of-the-genji-dream",
+      "description": "शारदीय असोजको एक तिथि : २०८३ साँझपख म नेपाल यातायात बसको जेष्ठ नागरिक सिटमा बसेर सहरबाट घर फर्किँदैछु एक्लो मनको उडानमा गुड्दै । शहिदगेट बस बिसौनीमा एउटा किशोर युवक चढ्यो उसको हातमा एउटा नाङ्गलोजत्रो रंगिन चंगा थियो सुन्दर र शुभ्रः । उसको अनुहारले देखाउँथ्यो ऊ डराएको थियो कारण स्पस्ट छ, केही छिनपछि थपिने भीडमा चंगालाई [&#8230;]",
+      "published": "2026-12-26T05:27:24+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "07f5ebc70c769db0",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.2,
+      "story_size": 1
+    },
+    {
+      "title": "आजदेखि चार दिनसम्म वर्षा, भारी हिमपात र अत्यधिक चिसोको चेतावनी",
+      "link": "https://www.ratopati.com/story/614268/warning-of-rain-heavy-snowfall-and-extreme-cold-for-four-days-from-today",
+      "description": "काठमाडौँ । पश्चिमी न्यून चापीय प्रणालीका कारण शनिबारदेखि देशका विभिन्न भागमा वर्षा, हिमपात र अत्यधिक चिसो बढ्ने भएको छ। जल तथा मौसम विज्ञान विभागअन्तर्गतको मौसम पूर्वानुमान महाशाखाले विशेष बुलेटिन जारी गर्दै पुस ११ गते शनिबारदेखि पुस",
+      "published": "2026-12-26T04:42:50+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/himpat-snow-5_vhjexwgucy_L6uwGckdms.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "e2b8b2110a297b20",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.2,
+      "story_size": 1,
+      "image_local": "images/news_f658e588cfe40b70106d.webp"
+    },
+    {
+      "title": "दुई दिनमै २०० करोड नजिक शाहरुख खानको ‘किङ’",
+      "link": "https://www.ratopati.com/story/614267/shahrukh-khans-king-nears-rs-200-crore-mark-in-two-days",
+      "description": "मुम्बई । बलिउड अभिनेता शाहरुख खान अभिनीत बहुप्रतीक्षित एक्सन थ्रिलर चलचित्र ‘किङ’ ले विश्वव्यापी बक्स अफिसमा दुई दिनमै १ सय ८८ करोड ३० लाख भारु कुल (ग्रस) कलेक्सन गरेको छ। सुरुवाती दिनमा घरेलु बजारमा सय",
+      "published": "2026-12-26T04:35:19+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/king_x7oDqoagEX.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "bd2acafbe1cdbf04",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 106.7,
+      "story_size": 1,
+      "image_local": "images/news_2e8b6093aa4e0e7d3052.webp"
+    },
+    {
+      "title": "वैध यात्रा कागजातबिना शेख हसिना बंगलादेश फर्कन नसक्ने बंगलादेशी दूतावासको भनाइ",
+      "link": "https://www.onlinekhabar.com/2026/12/2084793/sheikh-hasina-cannot-return-to-bangladesh-without-valid-travel-documents-says-bangladeshi-embassy",
+      "description": "११ पुस, काठमाडौं । भारतको नयाँदिल्लीस्थित बंगलादेश उच्चायोगका प्रवक्ता मोहम्मद सईदुर रहमानले पूर्वप्रधानमन्त्री शेख हसिना वैध यात्रा कागजातबिना बंगलादेश फर्कन नसक्ने बताएका छन् । सामाजिक सञ्जाल फेसबुकमा पोस्ट गर्दै उनले हसिनासँग हाल वैध बंगलादेशी राहदानी नरहेको र बंगलादेशी अधिकारीहरूले जारी गरेको कुनै यात्रा अनुमतिपत्रसमेत नभएको बताएका छन् । उनले वैध राहदानी वा आवश्यक अन्य यात्रा [&#8230;]",
+      "published": "2026-12-26T05:15:31+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "bb2bd4b44010b751",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 106.4,
+      "story_size": 1
+    },
+    {
+      "title": "क्रिसमस युद्धविराम सकिएको केही घन्टामै युक्रेनमा रूसी क्षेप्यास्त्र आक्रमण",
+      "link": "https://www.setopati.com/social/405696",
+      "description": "यसैबीच, नयाँ वर्ष र अर्थोडक्स क्रिसमसका अवसरमा थप दुईवटा ४८ घन्टे युद्धविराम गर्ने योजना बनाइएको छ।",
+      "published": "2026-12-26T10:58:51+05:45",
+      "source": "Setopati",
+      "category": "world",
+      "image": "",
+      "related_sources": [
+        "Setopati"
+      ],
+      "id": "00a4529da633f5d2",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 106.3,
+      "story_size": 1
+    },
+    {
+      "title": "इच्छाकामनामा ३४० चेपाङ समुदायलाई नागरिकता",
+      "link": "https://kendrabindu.com/news/587667/",
+      "description": "नारायणगढ (चितवन) । चितवनको इच्छाकामना गाउँपालिकामा सञ्चालित दुईदिने नागरिकता वितरण अभियानअन्तर्गत ३ सय ४० चेपाङलाई नागरिकता वितरण गरिएको छ । नागरिकता वितरणसँगै मतदाता नामावलीमा नाम दर्ता नभएका थप ४ सय जनाको फोटोसहित नाम दर्ता गरिएको छ । जिल्ला प्रशासन कार्यालयकी नागरिकता शाखाकी प्रशासकीय अधिकृत अन्तिम सिञ्जालीका अनुसार इच्छाकामना गाउँपालिका–१ मा २ सय २० र इच्छाकामना–२ [&#8230;]",
+      "published": "2026-12-26T05:11:20+00:00",
+      "source": "Kendrabindu",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu"
+      ],
+      "id": "d6090413c973409b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 106.1,
+      "story_size": 1
+    },
+    {
+      "title": "कुवेतस्थित अमेरिकी सैन्य केन्द्रमा ड्रोन आक्रमण, इराकी सशस्त्र समूहले लियो जिम्मा",
+      "link": "https://www.onlinekhabar.com/2026/12/2084790/drone-attack-on-us-military-base-in-kuwait-iraqi-armed-group-claims-responsibility",
+      "description": "११ पुस, काठमाडौं । इराकको शक्तिशाली अर्धसैनिक सङ्गठन कताइब हिजबुल्लाहले बिहीबार कुवेतस्थित अमेरिकी सैन्य केन्द्रमा भएको ड्रोन आक्रमणको जिम्मेवारी लिएको छ । इराकविरुद्ध अमेरिकाले हालै गरेको सैन्य कारबाहीको जवाफमा उक्त आक्रमण गरिएको सङ्गठनले आफ्नो टेलिग्राम च्यानलमार्फत जनाएको छ । बीबीसी फारसीका अनुसार कुवेतको विदेश मन्त्रालयले बिहीबार इराकी भूमिबाट सशस्त्र समूह र मिलिसियाहरूले कुवेतमा ड्रोन आक्रमण [&#8230;]",
+      "published": "2026-12-26T05:11:07+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "bc1fa7bb15c5bc75",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 106.1,
+      "story_size": 1
+    },
+    {
+      "title": "बंगलादेश फर्कने शेख हसिनाको योजनाले किन बढाएयो राजनीतिक तनाव",
+      "link": "https://kendrabindu.com/world/587663/",
+      "description": "नयाँदिल्ली । बंगलादेशकी पूर्वप्रधानमन्त्री शेख हसिना यसै महिना (डिसेम्बर)भित्र स्वदेश फर्कन चाहन्छिन् । अगस्ट २०२४ मा विद्यार्थी नेतृत्वको आन्दोलनले १५ वर्ष लामो उनको सरकार ढालेपछि उनी भारतको नयाँदिल्लीमा निर्वासनमा छिन् । तर स्वदेश फर्कने उनको योजनाले बंगलादेशमा राजनीतिक तनाव थप चर्काउने देखिएको छ । आन्दोलनकारीमाथि दमन गरेको अभियोगमा मृत्युदण्डको सजाय पाएकी हसिनाको फिर्तीले उनका समर्थक [&#8230;]",
+      "published": "2026-12-26T05:04:16+00:00",
       "source": "Kendrabindu",
       "category": "politics",
       "image": "",
       "related_sources": [
-        "Kendrabindu",
-        "Ratopati"
+        "Kendrabindu"
       ],
-      "id": "90c4048ce09f8f7b",
-      "source_count": 2,
-      "verified": true,
+      "id": "73ae6a407aea86ef",
+      "source_count": 1,
+      "verified": false,
       "local": false,
-      "score": 89.4,
-      "story_size": 2
+      "score": 105.6,
+      "story_size": 1
     },
     {
-      "title": "१२ बजे १२ समाचार : नेकपासँग एमाले असन्तुष्ट, घेराबन्दीमा ऊर्जामन्त्री",
-      "link": "https://www.ratopati.com/story/614232/12-news-at-12-uml-dissatisfied-with-ncp-energy-minister-under-siege",
-      "description": "आज २०८३ पुस १० गते शुक्रबार । आज दिनभरका मुख्य १२ घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१२ बजे १२ समाचार’ मा प्रस्तुत गरेका छौँ । १.रवि–बालेनबिच विश्वासको सङ्कट राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)का सभापति रवि लामिछाने र वरिष्ठ",
-      "published": "2026-12-25T18:14:00+00:00",
+      "title": "के हो चैरासी पूजा ?",
+      "link": "https://www.ratopati.com/story/614251/what-is-chairasi-puja",
+      "description": "वैदिक सनातन धर्ममा चौरासी वर्ष पुगेका मानिसको चौरासी पूजा गर्ने चलन पाइन्छ । संस्कृत तथा शास्त्रीय परम्परामा यस यज्ञलाई चतुराशिती वा सहस्र चन्द्रदर्शन भन्ने गरेको पाइन्छ । यस सम्बन्धमा भीमारथि शान्ति विधानमा यस्तो लेखेको छ–‘सप्त सप्तति",
+      "published": "2026-12-26T04:15:00+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/84-puja_lMN7Juokav.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "8e98a8447f08d549",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 105.3,
+      "story_size": 1,
+      "image_local": "images/news_54d08b9db085d1a9be4f.webp"
+    },
+    {
+      "title": "मोटरसाइकलको स्वरूप परिवर्तन गर्ने दुई जना पक्राउ, चारवटा बाइक नियन्त्रणमा",
+      "link": "https://www.ratopati.com/story/614264/two-arrested-for-altering-motorcycle-appearance-four-bikes-seized",
+      "description": "कास्की । पोखरा महानगरपालिका–८ सिर्जनाचोकस्थित ‘३६५’ मोटरसाइकल ग्यारेजमा सवारीसाधनको स्वरूप परिवर्तन गरी चर्को आवाजमा ध्वनि प्रदूषण गराउने दुई जनालाई प्रहरीले नियन्त्रणमा लिएको छ। जिल्ला प्रहरी कार्यालय कास्कीका अनुसार माघ ९ गते दिउँसो करिब ४ बजे ग्यारेजमा",
+      "published": "2026-12-26T04:14:45+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/958204060_2124978578152062_8629366766236933111_n_BNfXuNclNC.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "f9a4feb3638dd0fb",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 105.3,
+      "story_size": 1,
+      "image_local": "images/news_8e5356e85a3ff98c0f1c.webp"
+    },
+    {
+      "title": "वनका झाडीबाट बन्छ मल, नारायणगढ हुँदै काठमाडौँसम्म बजार विस्तार (तस्बिर)",
+      "link": "https://khabarhub.com/2026/26/1061973/",
+      "description": "नवलपुर– नवलपरासी (बर्दघाट सुस्ता पूर्व)को विनयी सामुदायिक वन उपभोक्ता समूहकी सदस्य कल्पना पौडेल घरधन्दा भ्याएपछि दिउँसोको समय वनमा बिताउँछिन् । उनी त्यहाँ वनमारा, रुधिलो, घाटीसारे र माइकेनिया टिप्छिन् । उनले संकलन गरेको घाँसपात उद्योगमा पुग्छ र मल बनाइन्छ । त्यसलाई प्याकेजिङ गरेर बजार पठाइन्छ । कल्पनासहित विनयी त्रिवेणी गाउँपालिका वडा नम्बर १ देखि ६ सम्मका [&#8230;]",
+      "published": "2026-12-26T04:58:00+00:00",
+      "source": "Khabarhub",
+      "category": "business",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "91938c6d6d2dc0c5",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 105.2,
+      "story_size": 1
+    },
+    {
+      "title": "कक्षा ९ र १० मा अब एआई र साइबर सुरक्षा पनि ऐच्छिक विषयमा",
+      "link": "https://www.ratopati.com/story/614263/ai-and-cybersecurity-are-now-optional-subjects-in-grades-9-and-10",
+      "description": "काठमाडौँ । माध्यमिक शिक्षाको कक्षा ९ र १० मा अब विद्यार्थीले कृत्रिम बुद्धिमत्ता (एआई) र डिजिटल नैतिकता तथा साइबर सुरक्षाजस्ता आधुनिक प्रविधिसम्बन्धी विषय ऐच्छिक रूपमा अध्ययन गर्न पाउने गरी पाठ्यक्रम परिमार्जनको प्रस्ताव गरिएको छ । विद्यालय",
+      "published": "2026-12-26T04:12:46+00:00",
+      "source": "Ratopati",
+      "category": "tech",
+      "image": "https://npcdn.ratopati.com/media/news/student_zBVklqRHaN.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "98d457a4a7bdc0a9",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 105.2,
+      "story_size": 1,
+      "image_local": "images/news_a0a755870079d73b1be1.webp"
+    },
+    {
+      "title": "कोरियाबाट एक युवाले सरकारसँग फिर्ता मागे बाढीपीडितका लागि दिएको रकम",
+      "link": "https://kendrabindu.com/news/587659/",
+      "description": "काठमाडौं । बाढी तथा प्राकृतिक विपत्तिबाट प्रभावित नागरिकलाई सहयोग गर्ने उद्देश्यले प्रधानमन्त्री दैवी प्रकोप उद्धार कोषमा रकम जम्मा गरेका दक्षिण कोरियामा रहेका बोम प्रताप मल्ल ठकुरीले उक्त रकम फिर्ता माग्दै सरकारलाई निवेदन दिएका छन् । उनले प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालयमा हेलो सरकारमार्फत निवेदन पठाउँदै आफूले सहयोगस्वरूप जम्मा गरेको ९ हजार ९९९ रुपैयाँ फिर्ता गरिदिन आग्रह [&#8230;]",
+      "published": "2026-12-26T04:56:58+00:00",
+      "source": "Kendrabindu",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu"
+      ],
+      "id": "37b29f69074580c8",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 105.1,
+      "story_size": 1
+    },
+    {
+      "title": "जम्मू–श्रीनगर राजमार्गमा ट्याक्सीमाथि ढुंगा खस्दा चार पर्यटकको मृत्यु",
+      "link": "https://www.onlinekhabar.com/2026/12/2084787/four-tourists-killed-after-stone-falls-on-taxi-on-jammu-srinagar-highway",
+      "description": "११ पुस, काठमाडौं । भारतको जम्मू–कश्मीरमा ठूलो ढुंगा खस्दा ट्याक्सीमा सवार चार पर्यटकको मृत्यु भएको छ । रामबन जिल्लाको बनिहाल नजिक जम्मू–श्रीनगर राष्ट्रिय राजमार्गमा ढुंगा खस्दा ट्याक्सीमा सवार चार पर्यटकको मृत्यु भएको हो । भारतीय समाचार एजेन्सी पीटीआईका अनुसार दुर्घटनामा मृत्यु हुने सबै पर्यटक ओडिशा राज्यका रहेका छन् । घटनामा अन्य केही व्यक्ति घाइते भएका [&#8230;]",
+      "published": "2026-12-26T04:56:06+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "325225e22d62dd98",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 105.1,
+      "story_size": 1
+    },
+    {
+      "title": "क्रिसमसको युद्ध विराम सकिएपछि रुसले किएभमा क्षेप्यास्त्र हमला गर्‍यो",
+      "link": "https://www.bbc.com/nepali/articles/cqdjjg2074lro?at_medium=RSS&at_campaign=rss",
+      "description": "अमेरिकाको मध्यस्थतामा तय गरिएका तीनवटा युद्धविराममध्ये यो पहिलो थियो। उक्त युद्धविराम क्रिसमस, नयाँ वर्ष र ज्यानुअरी ७ मा मनाइने अर्थोडक्स क्रिसमसका अवसरमा लागु गर्ने योजना थियो।",
+      "published": "2026-12-26T04:08:38+00:00",
+      "source": "BBC Nepali",
+      "category": "tech",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c077/live/81c6b2e0-00da-11f2-857b-116d6e26972c.jpg",
+      "related_sources": [
+        "BBC Nepali"
+      ],
+      "id": "4962243555be0d18",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 104.9,
+      "story_size": 1,
+      "image_local": "images/news_81f7ff2c3840346f56c4.jpg"
+    },
+    {
+      "title": "पोखराका तीन वडामा व्यावसायिक सुन्तला खेती, यसवर्ष ११ करोडको कारोबार लक्ष्य",
+      "link": "https://www.thahakhabar.com/detail/314368",
+      "description": "",
+      "published": "2026-12-26T09:52:12+05:45",
+      "source": "Thaha Khabar",
+      "category": "business",
+      "image": "https://www.thahakhabar.com/uploads/posts/POKHARA-SUNTALA-1798258024.jpg",
+      "related_sources": [
+        "Thaha Khabar"
+      ],
+      "id": "a34ecd2275832141",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 104.8,
+      "story_size": 1,
+      "image_local": "images/news_dfa58bb7d40bfeec5f80.jpg"
+    },
+    {
+      "title": "वनका झाडीबाट बन्छ मल, काठमाडौँसम्म बजार विस्तार (तस्बिरहरू)",
+      "link": "https://www.ratopati.com/story/614262/fertilizer-made-from-forest-shrubs-market-expands-to-kathmandu-photos",
+      "description": "नवलपुर । नवलपरासी (बर्दघाट सुस्ता पूर्व)को विनयी सामुदायिक वन उपभोक्ता समूहकी सदस्य कल्पना पौडेल घरधन्दा भ्याएपछि दिउँसोको समय वनमा बिताउँछिन् । उनी त्यहाँ वनमारा, रुधिलो, घाटीसारे र माइकेनिया टिप्छिन् । उनले संकलन गरेको घाँसपात उद्योगमा",
+      "published": "2026-12-26T04:05:51+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/mal_M5ZDS8CamE.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "8b1401597be748f4",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 104.7,
+      "story_size": 1,
+      "image_local": "images/news_a71dc207b5deacc134cb.webp"
+    },
+    {
+      "title": "शिक्षामन्त्रीले हटाए गेटा विश्वविद्यालयका उपकुलपति र रजिस्ट्रार",
+      "link": "https://www.onlinekhabar.com/2026/12/2084782/education-minister-removes-vice-chancellor-and-registrar-of-geta-university",
+      "description": "११ पुस, काठमाडौं । सरकारले शहीद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति र रजिस्ट्रार हटाएको छ । चिकित्सा शिक्षा सुधारका माग राख्दै आमरण अनशनमा बसेका प्रा.डा. गोविन्द केसी र सरकारबीच सातबुँदे सहमति भएपछि उनीहरुलाई हटाइएको हो । शिक्षामन्त्री सस्मित पोखरेलले विश्वविद्यालयका उपकुलपति प्रा.डा. सुनिलकुमार जोशी र रजिस्ट्रार भीमबहादुर चन्दलाई नियमित कामकाजमा संलग्न नगराउन विश्वविद्यालयलाई निर्देशन [&#8230;]",
+      "published": "2026-12-26T04:48:08+00:00",
+      "source": "OnlineKhabar",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "bd08650069d1bf8e",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 104.5,
+      "story_size": 1
+    },
+    {
+      "title": "सङ्कटमा परम्परागत आरन पेसा",
+      "link": "https://www.onlinekhabar.com/2026/12/2084778/traditional-aran-profession-in-crisis",
+      "description": "११ पुस, राँझा (बाँके) । नेपालगञ्ज उपमहानगरपालिका–१९ सुईयागाउँका ७० वर्षीय राधेश्याम लोहारको शरीरमा उमेरको थकान देखिन थालेको छ । तर, पुर्खाबाट सिकेको सीप र पेसाप्रतिको लगाव भने अझै उस्तै छ । उमेरले साथ छाड्दै गए पनि उनको दैनिकी फलामका औजारमा धार लगाउने र मर्मत गर्ने काममै बितिरहेको छ । बाल्यकालदेखि नै आरनमा फलामका औजार बनाउने, [&#8230;]",
+      "published": "2026-12-26T04:42:53+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "f86b27af05c934a1",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 104.2,
+      "story_size": 1
+    },
+    {
+      "title": "बृहत् वाम ध्रुवीकरण र लोकतान्त्रिक शक्तिबिच सहकार्य अपरिहार्य : प्रचण्ड",
+      "link": "https://www.ratopati.com/story/614260/cooperation-between-broad-left-polarization-and-democratic-forces-is-inevitable-prachanda",
+      "description": "काठमाडाैँ । पूर्व प्रधानमन्त्री तथा नेकपा संयोजक पुष्पकमल दाहाल ‘प्रचण्ड’ले १३३औँ माओ दिवसका अवसरमा शुभकामना सन्देश दिँदै संविधान र सार्वभौमसत्ताको रक्षा तथा लोकतान्त्रिक उपलब्धिको संरक्षणका लागि बृहत् वाम ध्रुवीकरण र लोकतान्त्रिक शक्तिबीच सहकार्य अपरिहार्य भएको",
+      "published": "2026-12-26T03:53:43+00:00",
+      "source": "Ratopati",
+      "category": "business",
+      "image": "https://npcdn.ratopati.com/media/news/prachanda-6_WsXKZ1sO9G.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "dc8d73990678c702",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 103.9,
+      "story_size": 1,
+      "image_local": "images/news_2a4ad8e82981911fec74.webp"
+    },
+    {
+      "title": "ढुक्क छैन आर्सनल, म्यानचेस्टर युनाइटेड धरमरमै",
+      "link": "https://kendrabindu.com/sports/587655/",
+      "description": "लन्डन । समसका बेला इंग्लिस प्रिमियर लिगमा न शीर्षस्थानको आर्सनल न त पुछारको म्यानचेस्टर युनाइटेड ढुक्क हुनसक्ने स्थिति छ । तर, इतिहासले के संकेत गर्छ भने अबका खेलले आर्सनल र युनाइटेडको बाटो कहाँ मोडिने हो, टिमहरू कहाँ पुग्ने हुन् । लिग तालिकाको शीर्षमा रहेको आर्सनल उपाधि रक्षा गर्न सक्ने राम्रो सम्भावनाबीच गुज्रिरहेको छ । टोलीले आइतबार सेलहर्स्ट पार्कमा [&#8230;]",
+      "published": "2026-12-26T04:37:24+00:00",
+      "source": "Kendrabindu",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Kendrabindu"
+      ],
+      "id": "24f7ab4f06f6f4a9",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 103.8,
+      "story_size": 1
+    },
+    {
+      "title": "काठमाडौँमा निषेधाज्ञा जारी गरिएकोप्रति कांग्रेस उपसभापति भण्डारीको आपत्ती",
+      "link": "https://khabarhub.com/2026/26/1061971/",
+      "description": "काठमाडौँ– नेपाली काङ्ग्रेसका उपसभापति डा. चन्द्र भण्डारीले निषेधाज्ञा, प्रमाणित नहुने थुनछेक, आरोप र गालीगलौजलाई विकासको माध्यम मान्न नसकिने भन्दै सरकारको भूमिकाप्रति कडा प्रश्न उठाएका छन्। सरकारले काठमाडौँका विभिन्न ६ ठाउँलाई निषेधित क्षेत्र घोषणा गरेपछि सामाजिक सञ्जालमार्फत सार्वजनिक टिप्पणी गर्दै उनले जनमतको जिम्मेवारी बोकेको शक्ति मूल बाटो छोडेर किन साँघुरो गल्लीतर्फ मोडिएको हो भन्ने आशय व्यक्त [&#8230;]",
+      "published": "2026-12-26T04:37:06+00:00",
+      "source": "Khabarhub",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "31bb19722a470277",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 103.8,
+      "story_size": 1
+    },
+    {
+      "title": "शहीद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति र रजिष्ट्रारलाई हटाइने",
+      "link": "https://www.ratopati.com/story/614259/vice-chancellor-and-registrar-of-shaheed-dashrath-chand-university-of-health-sciences-to-be-removed",
+      "description": "काठमाडौँ । कैलालीको गेटास्थित शहीद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति प्रा.डा. सुनिलकुमार जोशी र रजिस्ट्रार भीमबहादुर चन्दलाई हटाइने भएको छ । चिकित्सा शिक्षा अभियन्ता प्रा.डा.गोविन्द केसी र सरकारबिच भएको सहमतिको पहिलो बुँदामा नै उपकुलपति र",
+      "published": "2026-12-26T03:49:09+00:00",
+      "source": "Ratopati",
+      "category": "society",
+      "image": "https://npcdn.ratopati.com/media/news/22_PWCmwyKiVh.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "e3c93121f7ca466b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 103.6,
+      "story_size": 1,
+      "image_local": "images/news_f9396a90ed32ae101843.webp"
+    },
+    {
+      "title": "जितेकाहरूमाथि पार्टीको वर्चस्व हुनु हुँदैन, अहिले रास्वपाको केन्द्रीय कमिटी सरकारमाथि हाबी भयो : प्रभु साह",
+      "link": "https://www.ratopati.com/story/614258/the-party-should-not-dominate-those-who-win-now-the-central-committee-of-the-rashtriya-swayamsevak-sangh-has-dominated-the-government-prabhu-sah",
+      "description": "काठमाडौँ । आम जनता पार्टीका अध्यक्ष तथा पूर्वमन्त्री प्रभु साहले आफूहरूले लोकतन्त्रको लागि लडेको भएपनि नेपालमा लोकतन्त्रलाई दलतन्त्रमा परिणत गरिएको टिप्पणी गरेका छन् । आज एक भिडिओ सन्देश जारी गर्दै अध्यक्ष साहले समानुपातिक/समावेशिताको आफूहरूको चाहनामाथि कुठरापात",
+      "published": "2026-12-26T03:43:39+00:00",
       "source": "Ratopati",
       "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/cover-recovered_q85MXNHffZ.webp",
+      "image": "https://npcdn.ratopati.com/media/news/prabhu-shah_XCLzrhG31V.jpg",
       "related_sources": [
         "Ratopati"
       ],
-      "id": "e3b402659cf28682",
+      "id": "3be6eb422c5893af",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 89.1,
+      "score": 103.2,
       "story_size": 1,
-      "image_local": "images/news_1fb6791311cf24aa625a.webp"
+      "image_local": "images/news_7f99b3b49aee9ee5ed2b.jpg"
     },
     {
-      "title": "भैरहवा–बैंकक सिधा उडानका लागि पहल गरिने",
-      "link": "https://gorkhapatraonline.com/news/233988",
-      "description": "रुपन्देही, पुस १० गते । गौतमबुद्ध अन्तर्राष्ट्रिय विमानस्थललाई नियमित सञ्चालनमा ल्याउने उद्देश्यसहित रुपन्देहीको सिद्धार्थनगर नगरपालिका र निजी क्षेत्रले अन्तर्राष्ट्रिय उडान विस्ता...",
-      "published": "2026-12-25T23:44:28+05:45",
-      "source": "Gorkhapatra Online",
+      "title": "नेपालीलाई भारतमा क्यूआर भुक्तानी सुविधा दिन भारतीय बैंक र व्यापारी तयार",
+      "link": "https://kendrabindu.com/economy/587651/",
+      "description": "काठमाडौं । भारत भ्रमणमा गएका नेपालीलाई क्यूआर कोडमार्फत रकम भुक्तानीको सुविधा उपलब्ध गराउन ३५ लाख भारतीय व्यापारी (मर्चेन्ट) तयार भएका छन् । दुवै देशका करिब दुई दर्जन वित्तीय संस्थाको प्राविधिक संयोजनमा यो सेवा सञ्चालनमा ल्याउन लागिएको हो । यसमार्फत नेपालीहरूले भारत जाँदा नेपाली बैंककै मोबाइल एपबाट क्यूआर कोड स्क्यान गरेर भारतीय मर्चेन्टलाई रकम तिर्न सक्नेछन् । नेपालीले भारतमा [&#8230;]",
+      "published": "2026-12-26T04:25:35+00:00",
+      "source": "Kendrabindu",
       "category": "business",
-      "image": "https://gorkhapatraonline.com/storage/media/398191/conversions/gautambudha-int-airport-original.jpg",
+      "image": "",
       "related_sources": [
-        "Gorkhapatra Online"
+        "Kendrabindu"
       ],
-      "id": "384df67bf25cf9c6",
+      "id": "852f87d06e32f7c4",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 88.1,
-      "story_size": 1,
-      "image_local": "images/news_ad759c7cc2f0d7cd2c05.jpg"
+      "score": 103.0,
+      "story_size": 1
     },
     {
-      "title": "कर्णाली र सुदूरपश्चिममा पर्याप्त दूरसञ्चार पूर्वाधार निर्माण गर्छौँ : सञ्चारमन्त्री डा. तिमिल्सिना",
-      "link": "https://gorkhapatraonline.com/news/233991",
-      "description": "कालिकोट, पुस १० गते । सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिनाले कर्णाली र सुदूरपश्चिम प्रदेशका सबै क्षेत्रमा भरपर्दो दूरसञ्चार सेवा पुर्‍याउन पर्याप्त पूर्वाधार निर्माण तथा व...",
-      "published": "2026-12-25T23:34:58+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "politics",
-      "image": "https://gorkhapatraonline.com/storage/media/398195/conversions/1I0A1356-original.jpg",
+      "title": "नेपाल फुटबल लिगको अक्सन सुरु (फोटो फिचर)",
+      "link": "https://www.onlinekhabar.com/2026/12/2084758/nepal-football-league-auction-begins-photo-feature",
+      "description": "अक्सनका लागि प्रत्येक टोलीलाई ६८ लाख रुपैयाँको समान बजेट (पर्स) उपलब्ध गराइएको छ। टोलीहरूले यही बजेटभित्र रहेर खेलाडीमाथि बोली लगाउनेछन्।",
+      "published": "2026-12-26T04:19:48+00:00",
+      "source": "OnlineKhabar",
+      "category": "sports",
+      "image": "",
       "related_sources": [
-        "Gorkhapatra Online"
+        "OnlineKhabar"
       ],
-      "id": "fc6c37e390216a86",
+      "id": "d2f99a16c0232381",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.5,
+      "score": 102.6,
+      "story_size": 1
+    },
+    {
+      "title": "धनकुटामा खैरो हेरोइनसहित एक युवक पक्राउ",
+      "link": "https://www.onlinekhabar.com/2026/12/2084775/a-youth-was-arrested-with-brown-heroin-in-dhankuta",
+      "description": "११ पुस, धनकुटा । धनकुटामा लागुऔषध कारोबार भइरहेको भन्ने गोप्य सूचनाका आधारमा प्रहरीले एक युवकलाई लागुऔषधजस्तो देखिने पदार्थसहित नियन्त्रणमा लिएको छ । जिल्ला प्रहरी कार्यालय धनकुटाका अनुसारका गएराति धनकुटा नगरपालिका वडा नं. ६ स्थित फोक्लेन टापुमा प्रहरीले छापा मारेको थियो । जिल्ला प्रहरी कार्यालय धनकुटाबाट खटिएको प्रहरी टोलीले स्थानीय २८ वर्षीय एलन भन्ने युक्तिहाङ तिगेलालाई [&#8230;]",
+      "published": "2026-12-26T04:19:47+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "94d6e7e85129c975",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 102.6,
+      "story_size": 1
+    },
+    {
+      "title": "‘बिग बोस’को ट्रफीमाथि नै प्रश्न, विजेताको खुसीभन्दा विवादको चर्चा बढी",
+      "link": "https://khabarhub.com/2026/26/1061959/",
+      "description": "रियालिटी शोमा विजेता बन्नु ट्रफी जित्नु मात्रै होइन, लाखौँ दर्शकको समर्थन र चर्चा पाउनु पनि हो । तर ‘बिग बोस २०’ को विजेताको हकमा भने ट्रफी जितेपछि पनि विवादले पछ्याउन छाडेको छैन । २२ वर्षीय ¥यापर यङ डीएसएले उपाधि जितेर इतिहास त रचे, तर उनको जितभन्दा बढी चर्चा अहिले पूर्वविजेता एमसी स्टेनको आक्रोश, काजी तौकिरको [&#8230;]",
+      "published": "2026-12-26T04:19:43+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "49ae3542d1c69a67",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 102.6,
+      "story_size": 1
+    },
+    {
+      "title": "बागलुङः ‘ट्रान्जिट’ मात्र होइन, पर्यटन गन्तव्य पनि",
+      "link": "https://www.ratopati.com/story/614257/baglung-not-just-a-transit-but-also-a-tourist-destination",
+      "description": "बागलुङ । बागलुङका अनेक चिनारी छन्– ‘नेपाल भित्रको सानो नेपाल’, ‘झोलुङ्गे पुलको जिल्ला’, ‘नेपालको एकमात्र सिकार आरक्ष भएको जिल्ला’ आदि । यतिमा मात्र बागलुङको पहिचान र वैभव सीमित छैन । ‘माछीचरनदेखि डाँफेचरन’ सम्मको पहाडी भू–बनोटले",
+      "published": "2026-12-26T03:29:28+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/dhorpatan_2pn3kaZWFK.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "904432a9109f6073",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 102.3,
       "story_size": 1,
-      "image_local": "images/news_681750eed44ce703d397.jpg"
+      "image_local": "images/news_de70a5b93a5ff8930908.webp"
+    },
+    {
+      "title": "अंग्रेजी नयाँ वर्षमा स्वागत गर्न र उत्सव मनाउन तम्तयार पोखरा",
+      "link": "https://www.onlinekhabar.com/2026/12/2084752/pokhara-ready-to-welcome-and-celebrate-the-english-new-year",
+      "description": "११ पुस, पोखरा । सडकमा ध्वजापतका फरफराइरहेका छन् । ठाउँ ठाउँमा प्रवेशद्ववार र स्वागत गेटहरु बनिसकेका छन् । होटल, रेस्टुरेन्टहरुले नयाँ वर्षका कार्यक्रम तय गरिसकेका छन् र त्यसको प्रचार गरिरहेका छन् । अंग्रेजी नयाँ वर्षमा कलाकार र ब्याण्डहरु ल्याएर पाहुना तान्न क्लब, रेस्टुरेन्टहरुले तयारी गरिरहेका छन् । फेवा ताल किनार गुल्जार हुन थालिसकेको छ । बिहीबारदेखि [&#8230;]",
+      "published": "2026-12-26T04:06:32+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "7c00a4ce504bf98a",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.8,
+      "story_size": 1
+    },
+    {
+      "title": "साधारण सभा रोक्न ओलम्पिक कमिटीलाई राखेपको चेतावनी",
+      "link": "https://www.onlinekhabar.com/2026/12/2084753/nsc-warns-olympic-committee-to-stop-general-assembly",
+      "description": "११ पुस, काठमाडौं । राष्ट्रिय खेलकुद परिषद् (राखेप) ले नेपाल ओलम्पिक कमिटी (एनओसी) को साधारण सभा कानुनी प्रक्रिया विपरीत हुन लागेको भन्दै आपत्ति जनाएको छ। आइतबार एनओसीको साधारण सभा हुन लागेको जानकारी प्राप्त भएको उल्लेख गर्दै राखेपले उक्त सभा कानुनी प्रक्रिया पूरा नगरेको जनाएको हो। राष्ट्रिय खेलकुद विकास ऐन तथा खेलकुद विकास नियमावली, अनुसार परिषदमा [&#8230;]",
+      "published": "2026-12-26T04:04:51+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "abe7e8911e673bea",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.7,
+      "story_size": 1
+    },
+    {
+      "title": "नयाँ प्रविधिले सङ्कटमा आरन पेसा",
+      "link": "https://www.ratopati.com/story/614256/new-technology-puts-the-profession-in-danger",
+      "description": "बाँके । नेपालगञ्ज उपमहानगरपालिका–१९ सुईयागाउँका ७० वर्षीय राधेश्याम लोहारको शरीरमा उमेरको थकान देखिन थालेको छ, तर पुर्खाले सुम्पिएको कामप्रतिको लगाव अझै उस्तै छ । बाल्यकालदेखि नै फलामका औजारमा धार लगाउँदै परिवारको साँझ–बिहान टार्दै आउनुभएका लोहारका लागि",
+      "published": "2026-12-26T03:20:25+00:00",
+      "source": "Ratopati",
+      "category": "tech",
+      "image": "https://npcdn.ratopati.com/media/news/UGOCA8avSO.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "96a81ad6902a52e0",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.7,
+      "story_size": 1
+    },
+    {
+      "title": "जेलको पर्खालभित्र लेखिएको जिउँदो इतिहास",
+      "link": "https://www.ratopati.com/story/614247/living-history-written-within-prison-walls",
+      "description": "जेल भन्नासाथ मानिसको मनमा अग्ला पर्खाल, पहरा, फलामे ढोका, हतकडी र बन्दी जीवनका कठिन दिनहरूको चित्र मानस पटलमा आउँछ। जेल व्यक्तिको स्वतन्त्रता सीमित गर्ने ठाउँ मात्र होइन, राज्य, सत्ता, नागरिक अधिकार र न्याय व्यवस्थाको अवस्थासमेत",
+      "published": "2026-12-26T03:15:00+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/jailyatra_dhHsRlncA5.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "ae15bf37f78107c2",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 101.3,
+      "story_size": 1
+    },
+    {
+      "title": "जितेकामाथि पार्टीको वर्चश्व हुनु हुँदैन, रास्वपाको केन्द्रीय कमिटी सरकारमाथि हाबी भयो : प्रभु साह",
+      "link": "https://khabarhub.com/2026/26/1061957/",
+      "description": "काठमाडौँ– आम जनता पार्टीका अध्यक्ष तथा पूर्वमन्त्री प्रभु साहले आफूहरु लोकतन्त्रको लागि लडेको भएपनि नेपालमा लोकतन्त्रलाई दलतन्त्रमा परिणत गरिएको टिप्पणी गरेका छन् । आज एक भिडिओ सन्देश जारी गर्दै अध्यक्ष साहले समानुपातिक/समावेशिताको आफूहरूको चाहनामाथि कुठरापात गरिएको भन्दै आपत्ति समेत जनाएका छन् । उनले भने, ‘आज समानुपातिक अधिकार जुन समानताको चाहना थियो, त्यो सपनामात्रै बनाइयो । [&#8230;]",
+      "published": "2026-12-26T03:52:02+00:00",
+      "source": "Khabarhub",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "17344b0075d2c369",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 100.8,
+      "story_size": 1
+    },
+    {
+      "title": "सरकार मूल सडक छोडेर गल्ली तिर लाग्यो : भण्डारी",
+      "link": "https://www.ratopati.com/story/614255/government-has-abandoned-the-main-road-and-gone-towards-the-alleys-bhandari",
+      "description": "काठमाडौँ । नेपाली कांग्रेसका उपसभापति चन्द्र भण्डारीले सरकार मूल सडक छोडेर गल्लीतिर लागेको बताएका छन् । काठमाडौँका विभिन्न क्षेत्रमा निषेधाज्ञा जारी गरेको सन्दर्भ उठाउँदै सामाजिक सञ्जालमार्फत उनले यस्तो आरोप लगाएका हुन् । उनले लेखेका छन्– &#039;निषेधाज्ञा किन",
+      "published": "2026-12-26T03:03:40+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/chandra-bhandari_3AcyNXS3Qx.jpg",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "c70fe6cad7db60c1",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 100.6,
+      "story_size": 1
+    },
+    {
+      "title": "बाढीपीडितका लागि दिएको रकम फिर्ता माग्दै दक्षिण कोरियाबाट सरकारलाई निवेदन",
+      "link": "https://www.onlinekhabar.com/2026/12/2084748/south-korea-petitions-government-seeking-refund-of-funds-given-to-flood-victims",
+      "description": "११ पुस, काठमाडौं । बाढी तथा प्राकृतिक विपत्तिबाट प्रभावित नागरिकलाई सहयोग गर्ने उद्देश्यले प्रधानमन्त्री दैवी प्रकोप उद्धार कोषमा रकम जम्मा गरेका दक्षिण कोरियामा रहेका बोनमप्रताप मल्ल ठकुरीले उक्त रकम फिर्ता माग्दै सरकारलाई निवेदन दिएका छन् । कविसमेत रहेका उनले प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालयमा हेलो सरकारमार्फत निवेदन पठाउँदै आफूले सहयोगस्वरूप जम्मा गरेको ९ हजार ९९९ रुपैयाँ [&#8230;]",
+      "published": "2026-12-26T03:37:04+00:00",
+      "source": "OnlineKhabar",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "52bfeb8953f81a86",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 99.8,
+      "story_size": 1
+    },
+    {
+      "title": "काठमाडौँको ६ स्थानमा निषेधाज्ञा, के गर्न पाइँदैन ?",
+      "link": "https://www.ratopati.com/story/614254/prohibitory-orders-in-six-places-in-kathmandu-what-cant-be-done",
+      "description": "काठमाडौँ । सरकारले काठमाडौँका विभिन्न ६ स्थानमा निषेधको आदेश जारी गरेको छ । जिल्ला प्रशासन कार्यालय काठमाडौँले आजदेखि दुई महिनासम्म कार्यपालिका, व्यवस्थापिका र न्यायपालिकाका कार्यालय, अन्तर्राष्ट्रिय विमानस्थल, अति विशिष्ट व्यक्तिहरूको निवास तथा मुख्य प्रशासनिक केन्द्र",
+      "published": "2026-12-26T02:51:42+00:00",
+      "source": "Ratopati",
+      "category": "nepal",
+      "image": "https://npcdn.ratopati.com/media/news/cdo-kathmandu_eguKec9zic.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "a56d7968ebcf7f07",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 99.8,
+      "story_size": 1
+    },
+    {
+      "title": "'हात नै मेरो हतियार' : हातैको भरमा ठूल्ठूला अजिङ्गर समात्ने युवक",
+      "link": "https://www.bbc.com/nepali/articles/c9zr55v4dy5vo?at_medium=RSS&at_campaign=rss",
+      "description": "प्रकृतिप्रतिको गहिरो मोहका कारण बाल्यकालमा एक्लोपन महसुस गर्ने गोङ्गो अहिले सामाजिक सञ्जालमा निकै चर्चित छन् र प्वर्टो रीकोमा सर्प समात्ने व्यक्तिका रूपमा परिचित छन्।",
+      "published": "2026-12-26T02:47:49+00:00",
+      "source": "BBC Nepali",
+      "category": "nepal",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e815/live/c481f820-f319-11f1-88b9-059a8c8889e3.jpg",
+      "related_sources": [
+        "BBC Nepali"
+      ],
+      "id": "7c9f8ab2fe21b4f8",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 99.5,
+      "story_size": 1
+    },
+    {
+      "title": "के ब्रान्डको बजार प्रभाव र लोकप्रियताको प्रतिस्पर्धामा महिला खेलाडी पछाडि पर्दैछन्?",
+      "link": "https://www.ratopati.com/story/614244/are-female-athletes-falling-behind-in-the-competition-for-brand-market-influence-and-popularity",
+      "description": "विश्वकै सर्वाधिक बजार प्रभाव भएको खेलाडी को हुन् ?क्रिस्टियानो रोनाल्डो वा लियोनल मेसी होइनन् । फुटबल खेलाडी पनि होइनन् ।उनी हुन् टेनिस खेलाडी आर्यना सबालेन्का । उनको ठिक पछाडि ओलम्पिक च्याम्पियन तथा फ्रिस्टाइल स्की खेलाडी",
+      "published": "2026-12-26T02:45:00+00:00",
+      "source": "Ratopati",
+      "category": "sports",
+      "image": "https://npcdn.ratopati.com/media/news/spo_gXxLMv0E94.webp",
+      "related_sources": [
+        "Ratopati"
+      ],
+      "id": "5515d3b8117aef6c",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 99.3,
+      "story_size": 1
+    },
+    {
+      "title": "रसुवागढीमा फेरि नाका नबनाउन सुझाव, चीनसँगको मुख्य प्रवेशमार्ग अब कहाँ र कसरी बन्ला",
+      "link": "https://www.bbc.com/nepali/articles/c5x228jgl293o?at_medium=RSS&at_campaign=rss",
+      "description": "भोटेकोशी-त्रिशूली बाढीले भेटेका ठाउँमा भौतिक संरचना नबनाउने नेपाल सरकारको नीतिले रसुवागढी नाका पुरानै ठाउँमा नबन्ने सङ्केत दिएको छ।",
+      "published": "2026-12-26T02:32:09+00:00",
+      "source": "BBC Nepali",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/808b/live/052c7120-ffb8-11f1-8339-b1ccc0a8b0b9.jpg",
+      "related_sources": [
+        "BBC Nepali"
+      ],
+      "id": "e182db3049d30a6b",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 98.5,
+      "story_size": 1
+    },
+    {
+      "title": "दुर्नाम एप्स्टिनलाई किशोरी जुटाइदिने रहस्यमयी प्रेमिका",
+      "link": "https://www.onlinekhabar.com/2026/12/2084729/the-mysterious-girlfriend-who-provided-the-infamous-epstein-with-a-teenage-girl",
+      "description": "एप्स्टिन खुंखार अपराधी हुन् भन्नेमा शंकै भएन, तर उनकी सहयोगी म्याक्सवेलको चरित्र ज्यादा रहस्यमयी देखिन्छ। एकातिर म्याक्सवेल एप्स्टिनकी प्रेमिका थिइन्। अर्कोतिर उनी आफ्नो प्रेमीको यौन दूराचारलाई सघाउन किशोरीहरूलाई फसाउने काम गर्थिन्।",
+      "published": "2026-12-26T03:14:05+00:00",
+      "source": "OnlineKhabar",
+      "category": "tech",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "ba6994beb79ed6a9",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 98.3,
+      "story_size": 1
+    },
+    {
+      "title": "सन् २०२६ मा मलाई प्रभावित पारेका चार पुस्तक",
+      "link": "https://www.onlinekhabar.com/2026/12/2084533/four-books-that-influenced-me-in-2026",
+      "description": "नेपालको पछिल्लो राजनीतिक घटनाक्रमलाई यी दुई मान्यताको कसीमा राखेर हेर्ने हो भने पुस्तक झनै सान्दर्भिक लाग्छ ।",
+      "published": "2026-12-26T02:42:12+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "c734d8a179a5ea94",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 96.1,
+      "story_size": 1
+    },
+    {
+      "title": "कैलालीमा किशोरीमाथि बलात्कार गरेको आरोपमा २ जना पक्राउ",
+      "link": "https://www.onlinekhabar.com/2026/12/2084727/2-arrested-on-charges-of-raping-a-teenager-in-kailali",
+      "description": "११ पुस, धनगढी । कैलालीमा किशोरीमाथि बलात्कार गरेको आरोपमा प्रहरीले दुई जनालाई पक्राउ गरेको छ । लम्कीचुहा नगरपालिकाकी १६ वर्षीया किशोरीमाथि जबरजस्ती करणी गरेको अभियोगमा दुई जना पक्राउ गरिएको प्रहरीले जनाएको छ । पक्राउ पर्नेमा लम्कीचुहा नगरपालिका–४ बस्ने ३६ वर्षीय विकास शाही र वडा नम्बर ३ का ४० वर्षीय छविलाल जैसी रहेका छन् । उनीहरुले [&#8230;]",
+      "published": "2026-12-26T02:29:47+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "505eb8976f5f46de",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 95.3,
+      "story_size": 1
+    },
+    {
+      "title": "पाकिस्तानले बन्द गर्‍यो अल जजिराको कार्यालय",
+      "link": "https://www.onlinekhabar.com/2026/12/2084724/pakistan-shuts-down-al-jazeeras-office",
+      "description": "११ पुस, काठमाडौं । पाकिस्तान सरकारले नियामक तथा कानुनी मापदण्ड पूरा नगरेको भन्दै कतारमा मुख्यालय रहेको अन्तर्राष्ट्रिय समाचार सञ्जाल अल जजिराको इस्लामाबादस्थित ब्युरो कार्यालय बन्द गरिदिएको छ । आठ जना बन्धकको ज्यान जाने गरी भएको सशस्त्र आक्रमणको समाचार सम्प्रेषणलाई लिएर सरकार र नेटवर्कबीच विवाद चर्किरहेका बेला शुक्रबार पाकिस्तानले यस्तो कदम चालेको हो । अल जजिराले [&#8230;]",
+      "published": "2026-12-26T02:17:30+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "cd87d4154119b963",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 94.5,
+      "story_size": 1
+    },
+    {
+      "title": "सोमबार र मंगलबार चार प्रदेशमा भारी हिमपात र वर्षाको चेतावनी",
+      "link": "https://www.onlinekhabar.com/2026/12/2084719/heavy-snowfall-and-rain-warning-issued-in-four-provinces-on-monday-and-tuesday",
+      "description": "११ पुस, काठमाडौं । पश्चिमी न्यूनचापीय प्रणालीको प्रभाव सक्रिय भएसँगै आगामी सोमबार र मंगलबार देशका विभिन्न भू-भागमा वर्षा तथा उच्च पहाडी र हिमाली क्षेत्रमा भारी हिमपातको पूर्वानुमान छ। नेपाल मौसम विज्ञान विभागअन्तर्गतको मौसम पूर्वानुमान महाशाखाले आवश्यक सतर्कता अपनाउन आग्रह गरेको हो। महाशाखाका अनुसार हाल नेपालमा पश्चिमी न्यूनचापीय प्रणालीको आंशिक प्रभाव रहे पनि सोमबार र मंगलबार [&#8230;]",
+      "published": "2026-12-26T02:05:47+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "ffee009d6ee3d740",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 93.7,
+      "story_size": 1
+    },
+    {
+      "title": "कांग्रेस उपसभापति भण्डारीको प्रश्न : निषेधाज्ञा किन हो ?",
+      "link": "https://www.onlinekhabar.com/2026/12/2084716/question-from-congress-vice-president-bhandari-why-the-ban",
+      "description": "११ पुस, काठमाडौं । नेपाली कांग्रेसका उपसभापति चन्द्र भण्डारीले काठमाडौंका विभिन्न ६ स्थानमा निषेधाज्ञा जारी गरिएको विषयमा प्रश्न उठाएका छन् । उनले निषेधाज्ञा लगाउनुको औचित्यमाथि प्रश्न गर्दै प्रमाणित हुन नसक्ने थुनछेक, आरोप र गालीगलौजलाई विकासको बाटो मान्न नसकिने टिप्पणी गरेका छन् । सामाजिक सञ्जालमार्फत आफ्नो धारणा सार्वजनिक गर्दै भण्डारीले सरकार र नेतृत्वको कार्यशैलीप्रति प्रश्न उठाएका [&#8230;]",
+      "published": "2026-12-26T01:42:58+00:00",
+      "source": "OnlineKhabar",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "80b5e2ff95bdae6c",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 92.2,
+      "story_size": 1
+    },
+    {
+      "title": "हुण्डी र क्रिप्टो कारोबारको आरोपमा एक जना पक्राउ",
+      "link": "https://www.onlinekhabar.com/2026/12/2084713/one-arrested-on-charges-of-promissory-note-and-crypto-trading",
+      "description": "११ पुस, काठमाडौं । हुण्डी तथा अवैध क्रिप्टोकरेन्सी कारोबार गरेको आरोपमा प्रहरीले एक जनालाई पक्राउ गरेको छ । पक्राउ पर्नेमा सिन्धुपाल्चोकको ठुलोपाखर–७ स्थायी घर भएका ३७ वर्षीय कमल प्याकुरेल छन् । नेपाल राष्ट्र बैंकबाट जारी निर्देशनविपरीत हुण्डी तथा क्रिप्टोकरेन्सीको अवैध कारोबार भइरहेको भन्ने उजुरीका आधारमा प्रहरीले अनुसन्धान अघि बढाएको थियो । प्रारम्भिक अनुसन्धानका क्रममा प्याकुरेलले [&#8230;]",
+      "published": "2026-12-26T01:08:09+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "8a186cdb928cfd20",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 89.9,
+      "story_size": 1
+    },
+    {
+      "title": "यस्तो छ आजको विदेशी मुद्राको भाउ",
+      "link": "https://www.onlinekhabar.com/2026/12/2084709/this-is-todays-foreign-exchange-rate-34",
+      "description": "११ पुस, काठमाडौं । नेपाल राष्ट्र बैङ्कले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैङ्कका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ ४८ पैसा र बिक्रीदर १४९ रुपैयाँ निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५८ रुपैयाँ ७७ पैसा र बिक्रीदर १५९ रुपैयाँ ४१ पैसा, युके पाउण्ड स्ट्रलिङ एकको खरिददर १९९ [&#8230;]",
+      "published": "2026-12-26T00:53:50+00:00",
+      "source": "OnlineKhabar",
+      "category": "business",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "5f39909fb7caf078",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 88.9,
+      "story_size": 1
+    },
+    {
+      "title": "आयरल्याण्ड पठाइदिने भन्दै ९२ लाख ५० हजार ठगी गरेको आरोपमा युवती पक्राउ",
+      "link": "https://www.onlinekhabar.com/2026/12/2084710/woman-arrested-for-allegedly-defrauding-9-25-million-rupees-by-promising-to-send-her-to-ireland",
+      "description": "११ पुस, काठमाडौं । वैदेशिक रोजगारीका लागि आयरल्याण्ड पठाइदिने प्रलोभन देखाएर ११ जना युवायुवतीबाट ९२ लाख ५० हजार रुपैयाँ ठगी गरेको आरोपमा प्रहरीले एक युवतीलाई पक्राउ गरेको छ । पक्राउ पर्नेमा नवलपरासी (बर्दघाट सुस्ता पश्चिम) को पाल्हीनन्दन गाउँपालिका–४ स्थायी घर भई हाल काठमाडौं महानगरपालिका–३२ मा बस्दै आएकी २२ वर्षीया अस्मिता गुप्ता रहेकी छन् । उनलाई [&#8230;]",
+      "published": "2026-12-26T00:52:36+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "894a45e654c336e2",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 88.8,
+      "story_size": 1
+    },
+    {
+      "title": "ज्येष्ठ नागरिकलाई बोझ होइन, प्रेरणा र मार्गदर्शनका रूपमा ग्रहण गरौं : उपराष्ट्रपति यादव",
+      "link": "https://www.onlinekhabar.com/2026/12/2084706/lets-accept-senior-citizens-as-inspiration-and-guidance-not-a-burden-vice-president-yadav",
+      "description": "११ पुस, काठमाडौं । उपराष्ट्रपति रामसहायप्रसाद यादवले ज्येष्ठ नागरिकलाई बोझका रूपमा नभई प्रेरणा र मार्गदर्शनको अमूल्य निधिका रूपमा ग्रहण गर्न नयाँ पुस्तालाई आग्रह गरेका छन् । राष्ट्रिय ज्येष्ठ नागरिक दिवस, २०८३ का अवसरमा शनिबार शुभकामना सन्देश जारी गर्दै उपराष्ट्रपति यादवले ज्येष्ठ नागरिकहरू उमेरले पाका व्यक्ति मात्र नभई जीवनका भोगाइ, सीप, ज्ञान र विवेकका जीवन्त पाठशाला [&#8230;]",
+      "published": "2026-12-26T00:47:16+00:00",
+      "source": "OnlineKhabar",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "f10d13f5e7414087",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 88.5,
+      "story_size": 1
+    },
+    {
+      "title": "काठमाडौंका ६ स्थानमा निषेधाज्ञा, पाँच जनाभन्दा बढी भेला हुन नपाइने",
+      "link": "https://www.onlinekhabar.com/2026/12/2084698/prohibitory-orders-in-six-places-in-kathmandu-gatherings-of-more-than-five-people-are-not-allowed",
+      "description": "जिल्ला प्रशासन कार्यालय काठमाडौंले शनिबारदेखि लागु हुने गरी काठमाडौंका ६ स्थानमा निषेधाज्ञा जारी गरेको छ ।",
+      "published": "2026-12-26T00:39:38+00:00",
+      "source": "OnlineKhabar",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "00d8a2c089db2361",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 88.0,
+      "story_size": 1
     },
     {
       "title": "आठौं हेटौंडा कप अन्तर्राष्ट्रिय बुद्धिचाल प्रतियोगिता सुरु",
@@ -310,101 +1893,8 @@
       "source_count": 1,
       "verified": false,
       "local": true,
-      "score": 87.3,
+      "score": 63.5,
       "story_size": 1
-    },
-    {
-      "title": "हात्तीमाथि दुर्व्यवहार भइरहेको भन्दै प्लेकार्ड प्रदर्शन",
-      "link": "https://gorkhapatraonline.com/news/233990",
-      "description": "शिवा तामाङ काठमाडौँ, पुस १० गते । कलाकार सुशील श्रेष्ठलगायतका जनावरप्रेमीहरुले चितवन महोत्सवमा हात्तीमाथि दुव्र्यवहार भइरहेको भन्दै प्लेकार्ड र जेलमा लगाउने पोसाकसहित प्रदर्शन गरेक...",
-      "published": "2026-12-25T23:21:10+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/398193/conversions/hatti-mahotsabko-birodha-pic.jpg-2-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "5e98230491c43ac5",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 86.6,
-      "story_size": 1,
-      "image_local": "images/news_6c4897c138ff33c2cd3a.jpg"
-    },
-    {
-      "title": "सरकारसँग सातबुँदे सहमति भएपछि डा. गोविन्द केसीले तोडे अनसन, यस्तो छ सहमति",
-      "link": "https://www.setopati.com/politics/405686",
-      "description": "सहमति अनुसार सहिद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति र रजिस्ट्रारलाई पुस १३ गतेदेखि नियमित कामकाजमा संलग्न नगराउन शिक्षामन्त्रीले विश्वविद्यालयलाई निर्देशन दिनेछन्।",
-      "published": "2026-12-25T23:58:00+05:45",
-      "source": "Setopati",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Setopati"
-      ],
-      "id": "d6b45b651b841429",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 86.0,
-      "story_size": 1
-    },
-    {
-      "title": "उपकरण व्यवस्थापनलाई व्यवस्थित बनाउन नयाँ निर्देशिका",
-      "link": "https://gorkhapatraonline.com/news/233989",
-      "description": "काठमाडौं, पुस १० गते । स्वास्थ्य संस्थामा रहेका चिकित्सा उपकरणको उचित उपयोग, मर्मतसम्भार र व्यवस्थापनलाई प्रभावकारी बनाउन सरकारले नयाँ निर्देशिका कार्यान्वयनमा ल्याउने तयारी गरेको...",
-      "published": "2026-12-25T23:10:48+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "business",
-      "image": "https://gorkhapatraonline.com/storage/media/398192/conversions/pgm-piccc-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "5242e90e5affa2d8",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 85.9,
-      "story_size": 1,
-      "image_local": "images/news_56935e45d6fb3bc67b2f.jpg"
-    },
-    {
-      "title": "सातबुँदे सहमतिपछि डा. केसीको अनसन स्थगित",
-      "link": "https://baahrakhari.com/detail/511281",
-      "description": "",
-      "published": "2026-12-25T23:43:00+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "91d1f9c313e0b812",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 85.0,
-      "story_size": 1
-    },
-    {
-      "title": "किराँत समुदायले धुमधामसँग मनाए उद्यौली पर्व (फोटो फिचर)",
-      "link": "https://gorkhapatraonline.com/news/233987",
-      "description": "सङ्खुवासभा, पुस १० गते । पूर्वी पहाडी जिल्ला सङ्खुवासभाका किराँत राई समुदायले धुमधामसँग उद्यौली पर्व मनाएका छन् ।जिल्लाको खाँदबारी नगरपालिका–४ स्थित भगीवन्त रंगशालामा भेला भएर स्था...",
-      "published": "2026-12-25T22:55:40+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/398190/conversions/sakela-1-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "e3fa8e4b000cb194",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 84.9,
-      "story_size": 1,
-      "image_local": "images/news_4ba18debcbb01bffe1e3.jpg"
     },
     {
       "title": "गोविन्द केसीले तोडे अनशन, सरकारसँग ७ बुँदे सहमति",
@@ -421,251 +1911,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 84.5,
-      "story_size": 1
-    },
-    {
-      "title": "रास्वपा सभापति रवि लामिछाने चितवनको कोलभञ्ज्याङमा",
-      "link": "https://www.ratopati.com/story/614231/rashtriya-swayamsevak-sangh-rss-president-rabi-lamichhane-in-kolbhanjyang-chitwan",
-      "description": "काठमाडौँ । राष्ट्रिय स्वतन्त्र पार्टीका सभापति रवि लामिछाने चितवन पुगेका छन् । शुक्रबार राति सभापति लामिछाने चितवन पुगेका हुन् । उनी अहिले चितवनको ईच्छाकामना गाउँपालिका–१, कोलभञ्ज्याङस्थित होमस्टेमा बसेका छन् । कोलभञ्ज्याङ चितवनको दुर्गम क्षेत्र हो ।",
-      "published": "2026-12-25T17:03:23+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/capture7_GyXWt1jtmH.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "98b274101f231cf1",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 84.4,
-      "story_size": 1,
-      "image_local": "images/news_49d4cd60cb8f060a55e6.webp"
-    },
-    {
-      "title": "अमेरिकी चिप निर्यात प्रतिबन्धको जवाफमा कडा कदम चाल्ने चीनको चेतावनी",
-      "link": "https://www.ratopati.com/story/614230/china-warns-of-strong-action-in-response-to-us-chip-export-ban",
-      "description": "बेइजिङ । चीनले अमेरिकाले चिप निर्यातमा लगाउन लागेको नयाँ प्रतिबन्धको जवाफमा कडा कदम चाल्ने चेतावनी दिएको छ । अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पले चिप निर्यातसम्बन्धी नयाँ विधेयकमा हस्ताक्षर गर्ने तयारी गरिरहेका छन् । चीनले उक्त कानुन कार्यान्वयन",
-      "published": "2026-12-25T16:52:31+00:00",
-      "source": "Ratopati",
-      "category": "world",
-      "image": "https://npcdn.ratopati.com/media/news/china-flag_opWLhhinp2.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "9af987119172c049",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 83.6,
-      "story_size": 1,
-      "image_local": "images/news_fec13e442e7a97db8c1c.webp"
-    },
-    {
-      "title": "मटावाँ प्रथा कमजोर हुँदा थारू संस्कार र संस्कृति संरक्षणमा चुनौती",
-      "link": "https://gorkhapatraonline.com/news/233986",
-      "description": "दाङ, पुस १० गते । थारू समुदायको मौलिक संस्कार, संस्कृति र परम्पराको संरक्षणका लागि गाउँमा मटावाँ, बरघर र भलमन्सा प्रथालाई पुनः सक्रिय बनाउनुपर्नेमा जोड दिइएको छ।थारू कल्याणकारिणी स...",
-      "published": "2026-12-25T22:36:34+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/398189/conversions/Churna-BDR-Chau.-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "07c6edf4d0ab6978",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 83.6,
-      "story_size": 1,
-      "image_local": "images/news_e40a46ff2542f68d6790.jpg"
-    },
-    {
-      "title": "पाथेका जनप्रतिनिधिविहीन भएपछि स्थानीय नागरिकता पाउनबाट वञ्चित",
-      "link": "https://www.thahakhabar.com/detail/314357",
-      "description": "",
-      "published": "2026-12-25T22:28:30+05:45",
-      "source": "Thaha Khabar",
-      "category": "tech",
-      "image": "https://www.thahakhabar.com/uploads/posts/Patheka-Khotang-(2)-1798216644.jpg",
-      "related_sources": [
-        "Thaha Khabar"
-      ],
-      "id": "2355f711970073cc",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 83.0,
-      "story_size": 1,
-      "image_local": "images/news_3e546f2e940e1fc89f54.jpg"
-    },
-    {
-      "title": "पाकिस्तानद्वारा अल जजिराको कार्यालय सञ्चालन अनुमति रद्द",
-      "link": "https://www.ratopati.com/story/614228/pakistan-revokes-al-jazeeras-office-permit",
-      "description": "इस्लामावाद । पाकिस्तानले कतारबाट प्रकाशन तथा प्रशारण हुने समाचार संस्था अल जजिराको इस्लामावादस्थित शाखा कार्यालय सञ्चालन गर्ने अनुमति अमान्य घोषित गरेको पाकिस्तानी अधिकारीहरूले शुक्रबार एएफपीलाई जानकारी दिएका छन्। यसअघि पाकिस्तान सरकारले अल जजिराले प्रसारण गरेको घातक सशस्त्र",
-      "published": "2026-12-25T16:21:47+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/pakistan-flag_VxB0GaBXso.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "29b5234eac7054af",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 81.6,
-      "story_size": 1,
-      "image_local": "images/news_dbc685bca6ffa94b2d6a.jpg"
-    },
-    {
-      "title": "१० बजे १० समाचार : रवि–बालेनबिच विश्वासको सङ्कट, रोकियो न्याय, भान्सामा महँगीको राप",
-      "link": "https://www.ratopati.com/story/614227/10-news-at-10-crisis-of-trust-between-ravi-and-balen-justice-stopped-complaints-of-high-prices-in-the-kitchen",
-      "description": "आज २०८३ पुस १० गते शुक्रबार । आज दिनभरका मुख्य १० घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१० बजे १० समाचार’मा प्रस्तुत गरेका छौँ । रवि–बालेनबिच विश्वासको सङ्कट राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)का सभापति रवि लामिछाने र वरिष्ठ नेता",
-      "published": "2026-12-25T16:14:33+00:00",
-      "source": "Ratopati",
-      "category": "world",
-      "image": "https://npcdn.ratopati.com/media/news/bbb_pVB2Q88pfZ.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "595a900483c30248",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 81.1,
-      "story_size": 1,
-      "image_local": "images/news_7bfff31e72eec9c812d8.webp"
-    },
-    {
-      "title": "सकारात्मक सोचले मात्रै सपना पूरा गर्न सक्छौँ : मुख्यमन्त्री पाण्डे",
-      "link": "https://www.thahakhabar.com/detail/314355",
-      "description": "",
-      "published": "2026-12-25T21:50:57+05:45",
-      "source": "Thaha Khabar",
-      "category": "politics",
-      "image": "https://www.thahakhabar.com/uploads/posts/surendraprasad-1776161816.jpg",
-      "related_sources": [
-        "Thaha Khabar"
-      ],
-      "id": "02b3e0c79dbeb209",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 80.5,
-      "story_size": 1,
-      "image_local": "images/news_a447a073b8c7cf3216ce.jpg"
-    },
-    {
-      "title": "अन्तरप्रदेश नीति तथा योजना सम्मेलनको तयारी पूरा",
-      "link": "https://www.ratopati.com/story/614226/preparations-for-inter-provincial-policy-and-planning-conference-complete",
-      "description": "कैलाली । कैलालीको धनगढीमा शनिबारदेखि हुने दुईदिने अन्तरप्रदेश नीति तथा योजना सम्मेलनको तयारी पूरा भएको छ । सुदूरपश्चिम प्रदेश सरकार र यहाँको नीति तथा योजना आयोगको आयोजनामा सम्मेलन हुँदैछ । प्रदेश र स्थानीय तहबीच नीति तथा",
-      "published": "2026-12-25T16:03:55+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/cm-office-sudurpaschim_n6vRevqoea.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "dfb3cf643e5a65c5",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 80.4,
-      "story_size": 1,
-      "image_local": "images/news_52d4b35566331980be77.webp"
-    },
-    {
-      "title": "अमेरिकामा भीषण हिउँदे आँधी, क्रिसमस यात्रा प्रभावित",
-      "link": "https://www.ratopati.com/story/614225/severe-winter-storm-hits-us-disrupts-christmas-travel",
-      "description": "वासिङ्टन डीसी । अमेरिकामा शक्तिशाली हिउँदे आँधीका कारण क्रिसमस बिदाको क्रममा हुने यात्रा प्रभावित भएको छ । भारी वर्षा, हिमपात र तीव्र हावाका कारण देशभर सयौँ उडान रद्द भएका छन्। हजारौँ उडान ढिला भएका छन्।",
-      "published": "2026-12-25T15:57:06+00:00",
-      "source": "Ratopati",
-      "category": "world",
-      "image": "https://npcdn.ratopati.com/media/news/capture1_2de7cOLuVx.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "585ff64d0661b957",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 80.0,
-      "story_size": 1,
-      "image_local": "images/news_a5b33c37c7985a255f5f.webp"
-    },
-    {
-      "title": "प्रेमिकाले प्रेमीको विगत थाहा पाएपछि (हेर्नुस् युट्युबमा)",
-      "link": "https://www.setopati.com/art/interview/405658",
-      "description": "लन्डनमा भेटिएका उनीहरू एकअर्काको प्रेममा पर्छन्। तर प्रेमीको रहस्यमय विगत र दुई परिवारबीचको पुस्तौंदेखिको दुश्मनीले उनीहरूको प्रेमलाई कस्तो मोडमा पुर्‍याउँछ?",
-      "published": "2026-12-25T22:18:00+05:45",
-      "source": "Setopati",
-      "category": "tech",
-      "image": "",
-      "related_sources": [
-        "Setopati"
-      ],
-      "id": "47bf5bd7e1aff681",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 79.3,
-      "story_size": 1
-    },
-    {
-      "title": "पाथेका जनप्रतिनिधिविहीन भएपछि वडाका सबै सेवाबाट स्थानीय वञ्चित",
-      "link": "https://baahrakhari.com/detail/511280",
-      "description": "",
-      "published": "2026-12-25T22:16:00+05:45",
-      "source": "Baahrakhari",
-      "category": "tech",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "f9d299b136ef8991",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 79.2,
-      "story_size": 1
-    },
-    {
-      "title": "दसौँ संस्करणको पाङ्मा कप फुटबलको उपाधि मकालुलाई",
-      "link": "https://www.thahakhabar.com/detail/314354",
-      "description": "",
-      "published": "2026-12-25T21:30:50+05:45",
-      "source": "Thaha Khabar",
-      "category": "sports",
-      "image": "https://www.thahakhabar.com/uploads/posts/pic-1798212702.JPG",
-      "related_sources": [
-        "Thaha Khabar"
-      ],
-      "id": "e92711b61104ec22",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 79.2,
-      "story_size": 1,
-      "image_local": "images/news_0336959ca493f82cc6fe.jpg"
-    },
-    {
-      "title": "रास्वपा प्रवेश गरेका बर्मा र पोखरेललाई दुवै कांग्रेसले गरे कारबाही",
-      "link": "https://www.setopati.com/politics/405685",
-      "description": "पार्टी त्यागेर राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) प्रवेश गरेका शशांक कोइराला नेतृत्वको कांग्रेसका प्यूठान जिल्ला सभापति र उपसभापति कारबाहीमा परेका छन्।",
-      "published": "2026-12-25T22:13:00+05:45",
-      "source": "Setopati",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Setopati"
-      ],
-      "id": "c6ca1120d1b402c7",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 79.0,
+      "score": 60.7,
       "story_size": 1
     },
     {
@@ -683,7 +1929,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 79.0,
+      "score": 55.2,
       "story_size": 1
     },
     {
@@ -701,7 +1947,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.9,
+      "score": 55.1,
       "story_size": 1
     },
     {
@@ -719,28 +1965,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.7,
-      "story_size": 1,
-      "image_local": "images/news_4d0c35c015c55853182d.jpg"
-    },
-    {
-      "title": "प्रदेशको नाम ‘किरात’ राख्ने जिम्मा रास्वपाले लिन्छ, पास नभए दल छाड्छु : सभापति चन्द्र राई",
-      "link": "https://www.ratopati.com/story/614224/rashtriya-swayamsevak-sangh-rss-will-take-responsibility-for-naming-the-province-kirat-if-not-passed-i-will-leave-the-party-chairman-chandra-rai",
-      "description": "धरान। सुनसरीको धरानमा शुक्रबार आयोजित सातौं किरात राई प्राज्ञिक सङ्गोष्ठीमा राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का प्रदेश अध्यक्ष चन्द्र राईले प्रदेशको नाम ‘किरात’ बनाउने जिम्मा आफ्नो पार्टीले लिने घोषणा गरेका छन् । किरात राई प्रज्ञा परिषद्को आयोजनामा",
-      "published": "2026-12-25T15:37:31+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/gosthi_9W4lMh9WTV.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "0579222138dbe55e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 78.6,
-      "story_size": 1,
-      "image_local": "images/news_5c06f4a33149ca2645bc.webp"
+      "score": 54.9,
+      "story_size": 1
     },
     {
       "title": "नेपाली विद्यार्थी विदेश जान रोक्न अन्तर्राष्ट्रिय शैक्षिक संस्था नेपालमै ल्याउनुपर्छ : विनोद चौधरी [भिडियो]",
@@ -757,83 +1983,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 78.6,
-      "story_size": 1,
-      "image_local": "images/news_e399fae781083fec56da.jpg"
-    },
-    {
-      "title": "शिक्षक आन्दोलन र संविधानको रक्षाका लागि फेरि संयुक्त आन्दोलन आवश्यक पर्न सक्छ : प्रचण्ड [भिडियो]",
-      "link": "https://nepalsamaya.com/detail/148834",
-      "description": "",
-      "published": "2026-12-25T21:21:20+05:45",
-      "source": "Nepal Samaya",
-      "category": "nepal",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-15_bc1e6710-1798212969.jpg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "464b1c6081a9c919",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 78.6,
+      "score": 54.8,
       "story_size": 1
-    },
-    {
-      "title": "एमालेले ३६० सदस्यीय केन्द्रिय सल्लाहकार परिषद् गठन गर्ने [भिडियो]",
-      "link": "https://nepalsamaya.com/detail/148833",
-      "description": "",
-      "published": "2026-12-25T21:20:07+05:45",
-      "source": "Nepal Samaya",
-      "category": "politics",
-      "image": "https://nepalsamaya.com/uploads/posts/photo-2_9b29890e-1798212895.jpg",
-      "related_sources": [
-        "Nepal Samaya"
-      ],
-      "id": "acaa73d9b0f973ea",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 78.5,
-      "story_size": 1,
-      "image_local": "images/news_74493f630d7e20b52268.jpg"
-    },
-    {
-      "title": "उकालोमा जिप स्टार्ट भएन, धकेल्न खोज्दा पछाडि सरेर १५० मिटर तल खस्यो",
-      "link": "https://www.setopati.com/social/405684",
-      "description": "अर्घाखाँचीमा उकालोमा रोकेको जिप स्टार्ट नभएपछि धकेल्ने क्रममा पछाडि सरेर १५० मिटर तल खस्दा चालकसहित दुई जनाको मृत्यु भएको छ।",
-      "published": "2026-12-25T22:01:36+05:45",
-      "source": "Setopati",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Setopati"
-      ],
-      "id": "2f0963d21fa6b458",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 78.3,
-      "story_size": 1
-    },
-    {
-      "title": "प्रधानमन्त्री र प्रधानसेनापति एकैपटक चितवनमा, प्रचण्डको नयाँ दाबी, डा. केसीको जीवनरक्षाको माग",
-      "link": "https://www.thahakhabar.com/detail/314353",
-      "description": "",
-      "published": "2026-12-25T21:15:00+05:45",
-      "source": "Thaha Khabar",
-      "category": "politics",
-      "image": "https://www.thahakhabar.com/uploads/posts/1-1798212515.jpg",
-      "related_sources": [
-        "Thaha Khabar"
-      ],
-      "id": "a446fbb00643e31d",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 78.1,
-      "story_size": 1,
-      "image_local": "images/news_b8a6b9c94dedeeb01ef2.jpg"
     },
     {
       "title": "तेस्रो बच्चा जन्माउनेलाई पैसा बाँडिरहेका पालिका, बढ्ला त जन्मदर ?",
@@ -850,7 +2001,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.7,
+      "score": 53.9,
       "story_size": 1
     },
     {
@@ -868,44 +2019,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.7,
-      "story_size": 1
-    },
-    {
-      "title": "एमाले नेतृत्वको सरकार ढाल्न गठबन्धन गरेका छैनौँ, अराजकता अस्वीकार गरेका हौँ : इन्द्रबहादुर आङ्बो",
-      "link": "https://www.ratopati.com/story/614223/we-did-not-form-an-alliance-to-topple-the-uml-led-government-we-rejected-anarchy-indra-bahadur-angbo",
-      "description": "काठमाडाैँ । नेपाली कम्युनिस्ट पार्टी (नेकपा) कोशी प्रदेश संसदीय दलका नेता इन्द्रबहादुर आङ्बोले नेकपा र पुष्पकमल दाहाल ‘प्रचण्ड’ ले कसैलाई धोका नदिएको स्पष्ट पारेका छन्। शुक्रबार सामाजिक सञ्जाल फेसबुकमा एक स्ट्याटस लेख्दै आङ्बोले एमाले नेतृत्वको सरकार",
-      "published": "2026-12-25T15:23:36+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://rpcdn.ratopati.com/media/albums/indra_aangbo_HpjqhaLnFM.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "603047dd759b94ad",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 77.7,
-      "story_size": 1,
-      "image_local": "images/news_40131bf3a6bbf90ba93c.jpg"
-    },
-    {
-      "title": "अमेरिकाका कारण विश्व अर्थतन्त्र अस्तव्यस्त बन्ने चीनको चेतावनी",
-      "link": "https://baahrakhari.com/detail/511279",
-      "description": "",
-      "published": "2026-12-25T21:51:07+05:45",
-      "source": "Baahrakhari",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "fc59e802c34e996b",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 77.6,
+      "score": 53.9,
       "story_size": 1
     },
     {
@@ -923,7 +2037,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.5,
+      "score": 53.7,
       "story_size": 1
     },
     {
@@ -941,7 +2055,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.5,
+      "score": 53.7,
       "story_size": 1
     },
     {
@@ -959,7 +2073,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.5,
+      "score": 53.7,
       "story_size": 1
     },
     {
@@ -977,7 +2091,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.4,
+      "score": 53.5,
       "story_size": 1
     },
     {
@@ -995,7 +2109,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.4,
+      "score": 53.5,
       "story_size": 1
     },
     {
@@ -1013,7 +2127,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.2,
+      "score": 53.4,
       "story_size": 1
     },
     {
@@ -1031,27 +2145,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.1,
+      "score": 53.3,
       "story_size": 1
-    },
-    {
-      "title": "सिरहाको लहानबाट ३० बोतल लागुऔषध कोडिनसहित एक जना पक्राउ",
-      "link": "https://www.ratopati.com/story/614222/one-arrested-with-30-bottles-of-codeine-from-lahan-siraha",
-      "description": "काठमाडौँ। प्रहरीले सिरहाको लाहानबाट प्रतिबन्धित लागुऔषध कोडिन सहित एकजनालाई पक्राउ गरेको छ। पक्राउ पर्नेमा लहान नगरपालिका–२२ घर भएका ३२ वर्षीय अशोक कुमार चौधरी छन्। लागुऔषध नियन्त्रण ब्यूरोको शाखा कार्यालय सिरहाबाट खटिएको टोलीले आरोपीको साथबाट १४ हजार",
-      "published": "2026-12-25T15:14:19+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/pkk_nbgiUQOGnv.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "202789e331df5151",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 77.1,
-      "story_size": 1,
-      "image_local": "images/news_b54d5ecfe794f695d94b.webp"
     },
     {
       "title": "धरान बुल्समा कलाकारदेखि पूर्व फुटबलरसम्म, पूर्वी नेपालको फुटबललाई नयाँ उचाइ दिने लक्ष्य",
@@ -1068,7 +2163,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 77.0,
+      "score": 53.1,
       "story_size": 1
     },
     {
@@ -1086,26 +2181,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.8,
-      "story_size": 1,
-      "image_local": "images/news_fcbd564feef9b54e8962.jpg"
-    },
-    {
-      "title": "पाङ्मा कप फुटबलको उपाधि मकालु फ्रेन्ड्स क्लबलाई",
-      "link": "https://khabarhub.com/2026/25/1061913/",
-      "description": "सङ्खुवासभा &#8211; सङ्खुवासभाको खाँदबारी नगरपालिका–४ स्थित पाङ्मामा सञ्चालन भएको दसौँ संस्करणको अन्तर्राष्ट्रिय आमन्त्रित पाङ्मा कप फुटबल प्रतियोगिताको उपाधि मकालु फ्रेन्ड्स क्लबले जितेको छ । किरात समुदायको महान् पर्व उधौलीको अवसरमा लोहरुङ क्लब पाङ्माले आयोजना गरेको प्रतियोगिताको फाइनलमा खाँदबारी युथ क्लबलाई पराजित गर्दै मकालुले उपाधि जितेको हो । खाँदबारी–४ स्थित भगिवन्त रङ्गशालामा बिहीबार भएको फाइनल खेलको [&#8230;]",
-      "published": "2026-12-25T15:48:32+00:00",
-      "source": "Khabarhub",
-      "category": "sports",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "0e7fa7df5a18eeaa",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 76.4,
+      "score": 53.0,
       "story_size": 1
     },
     {
@@ -1123,7 +2199,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.2,
+      "score": 52.4,
       "story_size": 1
     },
     {
@@ -1141,7 +2217,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 76.0,
+      "score": 52.2,
       "story_size": 1
     },
     {
@@ -1159,84 +2235,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 75.6,
+      "score": 51.7,
       "story_size": 1
-    },
-    {
-      "title": "बन्चरो प्रहारबाट एक जनाको मृत्यु",
-      "link": "https://gorkhapatraonline.com/news/233985",
-      "description": "सिराज खान बाँके, पुस १० गते । बाँकेको नरैनापुर गाउँपालिका–१ मंझरेटीमा आपसी विवादका क्रममा बन्चरो प्रहार गर्दा एक जनाको मृत्यु भएको छ। स्थानीय ५० वर्षीय मखनलाल यादवले बन्चरो प्रहार...",
-      "published": "2026-12-25T20:37:01+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/398188/conversions/unnamed-(1)-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "1fd92e78b8d6b44e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 75.6,
-      "story_size": 1,
-      "image_local": "images/news_9be8c862a6a57ca7e661.jpg"
-    },
-    {
-      "title": "‘मानव–वन्यजन्तु सहअस्तित्वका लागि संरक्षणकर्मीसँग सहकार्य गरिन्छ’",
-      "link": "https://www.ratopati.com/story/614221/collaboration-with-conservationists-for-human-wildlife-coexistence",
-      "description": "चितवन । कृषि, वन तथा पर्यावरणमन्त्री गिता चौधरीले मानव–वन्यजन्तु द्वन्द्व न्यूनीकरण गर्दै सहअस्तित्व कायम गर्न संरक्षणमा क्रियाशील सङ्घसंस्थासँग सहकार्य गरेर दीर्घकालीन समाधान खोजिने बताएकी छन्। चितवनको माडी क्षेत्रमा पछिल्लो समय वन्यजन्तुको बस्ती प्रवेश बढ्दै जाँदा स्थानीयवासीमा",
-      "published": "2026-12-25T14:45:57+00:00",
-      "source": "Ratopati",
-      "category": "business",
-      "image": "https://npcdn.ratopati.com/media/news/gita-chaudhary_hG539VeNk1.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "ec269ca676af53fa",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 75.2,
-      "story_size": 1,
-      "image_local": "images/news_64d5c24b77e00844af08.webp"
-    },
-    {
-      "title": "२८औँ पोखरा सडक महोत्सवको तयारी अन्तिम चरणमा",
-      "link": "https://www.ratopati.com/story/614220/preparations-for-the-28th-pokhara-street-festival-in-final-stages",
-      "description": "कास्की। अङ्ग्रेजी नयाँ वर्ष सन् २०२७ को स्वागत तथा पोखराको पर्यटन प्रवर्द्धन गर्ने उद्देश्यले लेकसाइडमा आयोजना हुने २८औँ पोखरा सडक महोत्सवको तयारी अन्तिम चरणमा पुगेको छ । रेस्टुरेन्ट एन्ड बार एसोसिएसन अफ नेपाल (रेवान) पोखराको आयोजनामा",
-      "published": "2026-12-25T14:41:31+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/QIgbCn98Ll.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "efda37df4598ef10",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 74.9,
-      "story_size": 1,
-      "image_local": "images/news_0cd61e551f1dc58a7a7e.jpg"
-    },
-    {
-      "title": "तोय–गाथा’ पुस्तक लोकार्पित",
-      "link": "https://gorkhapatraonline.com/news/233983",
-      "description": "गोरखापत्र अनलाइनकाठमाडौं, पुस १० गते । पर्वतका अगुवा राजनीतिक तथा सामाजिक व्यक्तित्व तोयनाथ चालिसेको आत्मकथा ‘तोय–गाथा’ आज यहाँ लोकार्पण गरिएको छ । हात्तीसारस्थित हिमालयन रेस्ट्रो...",
-      "published": "2026-12-25T20:12:22+05:45",
-      "source": "Gorkhapatra Online",
-      "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/398186/conversions/KP-gautam-original.jpg",
-      "related_sources": [
-        "Gorkhapatra Online"
-      ],
-      "id": "83d58ec5f5644d28",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 74.0,
-      "story_size": 1,
-      "image_local": "images/news_d42f59b752b20957bbba.jpg"
     },
     {
       "title": "कांग्रेसका सातै प्रदेशमा कार्यसमितिको आकार बढ्यो, कुन प्रदेशमा कति सदस्य ?",
@@ -1253,63 +2253,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 73.9,
+      "score": 50.1,
       "story_size": 1
-    },
-    {
-      "title": "नागढुंगा–मुग्लिङ सडकमा थप पाँच दिन दैनिक चार घण्टा सवारी आवागमन बन्द",
-      "link": "https://baahrakhari.com/detail/511278",
-      "description": "",
-      "published": "2026-12-25T20:55:00+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Baahrakhari"
-      ],
-      "id": "da0aeb2f13ee1b74",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 73.8,
-      "story_size": 1
-    },
-    {
-      "title": "सोमबार बङ्गलादेश फर्किने हसिनाकाे तयारी, समर्थकलाई ठूलो सङ्ख्यामा उपस्थित हुन आह्वान",
-      "link": "https://khabarhub.com/2026/25/1061909/",
-      "description": "ढाका । बङ्गलादेशकी पूर्वप्रधानमन्त्री शेख हसिना सोमबार भारतबाट स्वदेश फर्किने तयारीमा रहेकी छन् । उनको पार्टी अवामी लिगले शुक्रबार विज्ञप्ति जारी गर्दै हसिनाको स्वदेश फिर्तीको जानकारी दिएको हो । पार्टीले उनको स्वागत तथा सुरक्षित फिर्तीका लागि समर्थकहरूलाई ठूलो सङ्ख्यामा उपस्थित हुन आह्वान गरेको छ । सन् २०२४ मा विद्यार्थी नेतृत्वको आन्दोलनपछि सत्ताच्युत भएकी ७९ वर्षीया [&#8230;]",
-      "published": "2026-12-25T14:58:46+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "57e7446644b49de9",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 73.1,
-      "story_size": 1
-    },
-    {
-      "title": "रवि–बालेन सहकार्यको एक वर्ष : जनमतको सुनामीदेखि विश्वासको सङ्कटसम्म",
-      "link": "https://www.ratopati.com/story/614155/one-year-of-ravi-balen-collaboration-from-a-tsunami-of-public-opinion-to-a-crisis-of-trust",
-      "description": "काठमाडौँ । राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)का सभापति रवि लामिछाने र वरिष्ठ नेता तथा प्रधानमन्त्री वालेन्द्र (बालेन) शाहबिचको सहकार्य एक वर्ष पूरा भएको छ । २०८२ भदौ २३ र २४ को जेनजी आन्दोलनका कारण मूलधारको राजनीतिक",
-      "published": "2026-12-25T14:15:00+00:00",
-      "source": "Ratopati",
-      "category": "world",
-      "image": "https://npcdn.ratopati.com/media/news/rabi-balen_W5b1xHMapn.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "965a73f60137f4c2",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 73.1,
-      "story_size": 1,
-      "image_local": "images/news_1c015da4abf6213b10c5.webp"
     },
     {
       "title": "इजरायल–अमेरिका युद्ध र दीर्घकालीन योजनाका लागि रणनीतिक मञ्च बनाउँछौं : आइजेनकोट",
@@ -1326,82 +2271,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 73.0,
-      "story_size": 1
-    },
-    {
-      "title": "दोलखामा घरदैलोमै राहदानी, पाँच महिनामा ६६७ सेवाग्राही लाभान्वित",
-      "link": "https://www.ratopati.com/story/614218/passports-at-doorsteps-in-dolakha-667-service-recipients-benefited-in-five-months",
-      "description": "दोलखा। सदरमुकाम पुग्नुपर्ने बाध्यताका कारण विगतमा राहदानी लिन दोलखाका नागरिकले दिनभरको समय, यातायात भाडा र श्रम खर्च गर्नुपर्ने अवस्था थियो। तर पछिल्लो समय सरकारी सेवा नागरिकको घरदैलोमै पुग्न थालेपछि उनीहरूलाई सहज भएको छ। जिल्ला हुलाक कार्यालयले",
-      "published": "2026-12-25T14:12:40+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/passport_iBrnFdfJUK.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "a5b001f273ec795f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 73.0,
-      "story_size": 1,
-      "image_local": "images/news_a47c11087a51a03fdbfb.jpg"
-    },
-    {
-      "title": "हसिना बंगलादेश फर्किने मिति सर्‍यो",
-      "link": "https://www.ratopati.com/story/614217/hasinas-return-to-bangladesh-date-postponed",
-      "description": "काठमाडौँ । बंगलादेशकी पूर्वप्रधानमन्त्री शेख हसिना आगामी २८ डिसेम्बरको बिहान स्वदेश फर्किने भएकी छन् । उनको पार्टी अवामी लिगले शुक्रबार विज्ञप्ति जारी गर्दै हसिना बंगलादेश फर्किने मिति सार्वजनिक गरेको हो । हसिना भारतसँग जोडिएको बेनापोल–पेट्रापोल सीमा",
-      "published": "2026-12-25T14:10:56+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/seikh-hasina_VZkNG3jeuF.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "f7168e4660afccf8",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 72.9,
-      "story_size": 1,
-      "image_local": "images/news_3b9ee8bda9753fa1029d.webp"
-    },
-    {
-      "title": "आठ प्रकारका कडा रोगका विपन्न बिरामीलाई उपचार सहुलियतको सिफारिस",
-      "link": "https://www.ratopati.com/story/614216/recommendation-for-treatment-concessions-for-indigent-patients-with-eight-types-of-serious-diseases",
-      "description": "झापा। झापाको अर्जुनधारा नगरपालिकाले आठ प्रकारका कडा रोगबाट पीडित विपन्न नागरिकलाई सरकारी कार्यक्रमअन्तर्गत औषधि उपचारमा रु एक लाखसम्मको सहुलियत लिन सिफारिस गर्ने भएको छ । नगरपालिकाले मुटु, मिर्गौला, क्यान्सर, पार्किन्सन्स, अल्जाइमर्स, स्पाइनल इन्जुरी, हेड इन्जुरी र",
-      "published": "2026-12-25T14:08:44+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/jhapa__dhzolqasr2_QnjZRO8TPN.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "f8caf192f6c3030f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 72.7,
-      "story_size": 1,
-      "image_local": "images/news_968e2f5456e5cf33b994.webp"
-    },
-    {
-      "title": "पोखरा सडक महोत्सवको तयारी अन्तिम चरणमा, पाँच लाख पर्यटक भित्र्याउने लक्ष्य",
-      "link": "https://khabarhub.com/2026/25/1061907/",
-      "description": "कास्की &#8211; अङ्ग्रेजी नयाँ वर्ष सन् २०२७ को स्वागत तथा पोखराको पर्यटन प्रवर्द्धन गर्ने उद्देश्यले आयोजना हुने २८औँ पोखरा सडक महोत्सवको तयारी अन्तिम चरणमा पुगेको छ । रेस्टुरेन्ट एण्ड बार एसोसिएसन अफ नेपाल (रेवान) पोखराको आयोजनामा पुस १३ देखि १७ गतेसम्म लेकसाइडमा सञ्चालन हुने महोत्सवमा करिब पाँच लाख आन्तरिक तथा बाह्य पर्यटक भित्र्याउने लक्ष्य राखिएको [&#8230;]",
-      "published": "2026-12-25T14:51:07+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "e4565e83ba16063f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 72.6,
+      "score": 49.2,
       "story_size": 1
     },
     {
@@ -1419,27 +2289,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 72.4,
+      "score": 48.6,
       "story_size": 1
-    },
-    {
-      "title": "ढुङ्गा, गिट्टीमा प्रदेशले तोकेको कर पुनरवलोकन गरिने",
-      "link": "https://www.ratopati.com/story/614215/provincial-taxes-on-stone-and-gravel-to-be-reviewed",
-      "description": "उदयपुर। कोशी प्रदेश सरकारले ढुङ्गा, गिट्टी र बालुवामा लगाउँदै आएको कर पुनरवलोकन गर्ने भएको छ । कोशी प्रदेशका मुख्यमन्त्री हिक्मतकुमार कार्कीले प्रदेश सरकारले आर्थिक ऐनमार्फत स्थानीय तहले सङ्कलन गर्ने नदीजन्य पदार्थको करको दर हेरफेर गर्न सकिने",
-      "published": "2026-12-25T13:57:32+00:00",
-      "source": "Ratopati",
-      "category": "business",
-      "image": "https://npcdn.ratopati.com/media/news/koshi-sarkar_Dznf4F7EFC.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "d23abdcb103d16dd",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 72.0,
-      "story_size": 1,
-      "image_local": "images/news_8c98c58f8efbc77ed094.jpg"
     },
     {
       "title": "गोली चलाएर बर्दिबासबाट लागुऔषध कारोबारमा संलग्न ६ जना पक्राउ",
@@ -1456,46 +2307,8 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 71.7,
+      "score": 47.9,
       "story_size": 1
-    },
-    {
-      "title": "करिब तीन दशक पुरानो मासु ऐन बदलिँदै",
-      "link": "https://www.ratopati.com/story/614199/nearly-three-decades-old-meat-law-being-changed",
-      "description": "काठमाडौँ । झण्डै तीन दशक पुरानो ‘पशु वधशाला र मासु जाँच ऐन, २०५५’ फेरि संशोधन गरिने भएको छ । कृषि, वन तथा पर्यावरण मन्त्रालयले संघीय संसद् सचिवालयमा पेस गरेको ‘पशु वधशाला र मासु जाँच (पहिलो संशोधन)",
-      "published": "2026-12-25T13:45:00+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/badhshala_24vW97fDFo.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "f608a898a3056d9e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 71.1,
-      "story_size": 1,
-      "image_local": "images/news_561582b06514358b3da4.webp"
-    },
-    {
-      "title": "घोडाघोडी तालको सिमसार क्षेत्रमा सम्झौताविपरीत व्यावसायिक गतिविधि",
-      "link": "https://www.ratopati.com/story/614214/commercial-activities-in-violation-of-the-agreement-in-the-wetlands-of-ghodaghodi-lake",
-      "description": "कैलाली। चारैतिर हरियाली, शान्त जलाशय र चराचुरुङ्गीको चिरबिर। प्राकृतिक सौन्दर्य र जैविक विविधताले भरिएको कैलालीको घोडाघोडी ताल पुग्ने जोकोहीलाई यहाँको वातावरणले आकर्षित गर्छ। अन्तर्राष्ट्रिय महत्त्वको रामसार सूचीमा सूचीकृत तथा नेपालको पहिलो चरा अभयारण्य क्षेत्रका रूपमा परिचित",
-      "published": "2026-12-25T13:32:51+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/ghodaghodi-lake-kailali_OFFqq1zJaq.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "6568c34448c092d8",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 70.3,
-      "story_size": 1,
-      "image_local": "images/news_49cd9b5e97c383142f80.jpg"
     },
     {
       "title": "शेख हसिना सोमबार स्वदेश फर्किने घोषणा, बेनापोल नाकाबाट बंगलादेश प्रवेश गर्ने",
@@ -1512,43 +2325,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 70.2,
-      "story_size": 1
-    },
-    {
-      "title": "कर्तव्य ज्यान मुद्दामा १७ वर्षदेखि फरार अभियुक्त पक्राउ",
-      "link": "https://www.ratopati.com/story/614213/accused-absconding-for-17-years-arrested-in-manslaughter-case",
-      "description": "रौतहट। प्रहरीले कर्तव्य ज्यान मुद्दामा १७ वर्षदेखि फरार रहेका एक अभियुक्तलाई पक्राउ गरेको छ। जिल्ला प्रहरी कार्यालय रौतहटबाट खटिएको टोलीले शुक्रबार लिला साह तेलीलाई पक्राउ गरी थप अनुसन्धान अघि बढाएको हो। जिल्ला प्रहरी कार्यालय रौतहटका प्रवक्ता",
-      "published": "2026-12-25T13:27:15+00:00",
-      "source": "Ratopati",
-      "category": "business",
-      "image": "https://npcdn.ratopati.com/media/news/jail-arrest_DZZQaXCTyj.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "6975820bef3d6c60",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 70.0,
-      "story_size": 1
-    },
-    {
-      "title": "साप्ताहिक ब्रिफिङ : प्रतिपक्षको दबाबपछि संसद् सुरु, शान्ति सैनिकको शव नेपाल ल्याइयो, नयाँ दल दर्ताको कसरतमा देउवा समूह र पाकिस्तान-अफगानिस्तान तनाव",
-      "link": "https://khabarhub.com/2026/25/1061892/",
-      "description": "आदरणीय पाठकवृन्द ! खबरहब डटकमले हरेक शुक्रबार साताका मुख्य घटना समेटेर ‘साप्ताहिक ब्रिफिङ’ पस्कँदै आएको छ । यो साता राष्ट्रिय राजनीतिदेखि अन्तर्राष्ट्रिय घटनाक्रमसम्मका विभिन्न विषयले चर्चा पाए । यिनै प्रमुख घटनाक्रमलाई समेटेर खबरहब डटकमले साताभरका मुख्य समाचार र गतिविधिसहित ‘साप्ताहिक ब्रिफिङ’ प्रस्तुत गरेको छ । प्रतिनिधिसभामा सरकारले पेश गर्‍यो विभिन्न अध्यादेश सरकारले विभिन्न अध्यादेश प्रतिनिधिसभामा [&#8230;]",
-      "published": "2026-12-25T14:11:38+00:00",
-      "source": "Khabarhub",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "f7bed5ce45304aaa",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 69.9,
+      "score": 46.4,
       "story_size": 1
     },
     {
@@ -1566,25 +2343,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 69.8,
-      "story_size": 1
-    },
-    {
-      "title": "अर्जुनधाराले आठ प्रकारका गम्भीर रोगका बिरामीलाई उपचारमा एक लाखसम्म सहुलियत दिलाउने",
-      "link": "https://khabarhub.com/2026/25/1061903/",
-      "description": "झापा&#8211; झापाको अर्जुनधारा नगरपालिकाले आठ प्रकारका गम्भीर रोगबाट पीडित विपन्न नागरिकलाई उपचारका लागि सरकारी कार्यक्रमअन्तर्गत एक लाख रुपैयाँसम्मको सहुलियत उपलब्ध गराउन सिफारिस गर्ने भएको छ। नगरपालिकाले मुटु, मिर्गौला, क्यान्सर, पार्किन्सन्स, अल्जाइमर्स, स्पाइनल इन्जुरी, हेड इन्जुरी र सिकलसेल एनिमियाका बिरामीलाई उपचार सहुलियतका लागि सिफारिस गर्ने जनाएको हो। त्यस्तै, मिर्गौला प्रत्यारोपण गरेका, नियमित डायलायसिस गराइरहेका, क्यान्सर तथा [&#8230;]",
-      "published": "2026-12-25T14:08:54+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "b2f6ee40fa1e66df",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 69.7,
+      "score": 46.0,
       "story_size": 1
     },
     {
@@ -1602,7 +2361,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 69.7,
+      "score": 45.9,
       "story_size": 1
     },
     {
@@ -1620,43 +2379,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 69.6,
-      "story_size": 1
-    },
-    {
-      "title": "मन्त्री सुनिल लम्सालले ल्याएको सडक–पुलको नयाँ मापदण्डमा किन झस्किए ठेकदार ?",
-      "link": "https://www.ratopati.com/story/614185/why-were-contractors-shocked-by-the-new-road-and-bridge-standards-introduced-by-minister-sunil-lamsal",
-      "description": "काठमाडौँ । सरकारले सडक तथा पुलसहित पाँच वटा क्षेत्रका निर्माण कार्यको दररेट विश्लेषण मापदण्ड (नर्म्स) २०८३ लागु गरेपछि यतिबेला देशभरको निर्माण क्षेत्र तरङ्गित बनेको छ । पूर्वाधार विकासमन्त्री सुनिल लम्सालले नेपालको निर्माण क्षेत्रलाई आधुनिक उपकरण",
-      "published": "2026-12-25T13:15:00+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/sunil-lamsal_cLG7z8BRc6.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "9e5bd6c48c982bd1",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 69.1,
-      "story_size": 1
-    },
-    {
-      "title": "१३ वर्षीया बालिकामाथि जबरजस्ती करणीको आरोपमा ५० वर्षीय व्यक्ति पक्राउ",
-      "link": "https://kendrabindu.com/social-affairs/587563/",
-      "description": "काठमाडाैं । १३ वर्षीया बालिकामाथि जबरजस्ती करणी गरेको आरोपमा ओखलढुङ्गामा एक जना ५० वर्षीय व्यक्ति पक्राउ परेका छन्। पक्राउ पर्नेमा सिद्धिचरण नगरपालिका–६ मैदानेका भाइकाजी विश्वकर्मा रहेका छन्। बालिकामाथि जबरजस्ती करणी गरेको भन्दै परेको उजुरीका आधारमा जिल्ला प्रहरी कार्यालय ओखलढुङ्गा र अस्थायी प्रहरी पोष्ट ठाडेबाट खटिएको प्रहरी टोलीले उनलाई पक्राउ गरेको हो। प्रहरीले घटनाबारे थप अनुसन्धान [&#8230;]",
-      "published": "2026-12-25T13:54:39+00:00",
-      "source": "Kendrabindu",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Kendrabindu"
-      ],
-      "id": "61b3fa92999376e4",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 68.8,
+      "score": 45.8,
       "story_size": 1
     },
     {
@@ -1674,7 +2397,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 68.8,
+      "score": 45.0,
       "story_size": 1
     },
     {
@@ -1692,7 +2415,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 68.8,
+      "score": 44.9,
       "story_size": 1
     },
     {
@@ -1710,25 +2433,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 68.7,
-      "story_size": 1
-    },
-    {
-      "title": "रुपन्देहीको मोतीपुर औद्योगिक क्षेत्र छिटो निर्माण गर्न उद्योगीको माग",
-      "link": "https://www.ratopati.com/story/614212/industrialists-demand-speedy-construction-of-motipur-industrial-area-in-rupandehi",
-      "description": "बुटवल । रुपन्देहीको औद्योगिक विकासका लागि प्रस्तावित मोतीपुर औद्योगिक क्षेत्रको निर्माण प्रक्रिया छिटो अघि बढाउन उद्योगी तथा सरोकारवालाले माग गरेका छन् । बुटवलमा जारी पाँचौँ राष्ट्रिय औद्योगिक व्यापार मेलाको अवसरमा उद्योग व्यापार सङ्घ बुटवलले आयोजना गरेको",
-      "published": "2026-12-25T13:04:23+00:00",
-      "source": "Ratopati",
-      "category": "nepal",
-      "image": "https://npcdn.ratopati.com/media/news/rupandehi_3Lmmn0LgpZ.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "4c56f87c29cd4f2b",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 68.4,
+      "score": 44.9,
       "story_size": 1
     },
     {
@@ -1746,115 +2451,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 67.7,
-      "story_size": 1
-    },
-    {
-      "title": "भोटेकोसी बाढीमा आफ्न्त गुमाएका परिवारलाई लुम्बिनी सरकारको २ करोड २३ लाख राहत",
-      "link": "https://kendrabindu.com/news/587551/",
-      "description": "बुटवल । भोटेकोसी नदीमा आएको बाढीमा परेर बेपत्ता भएका लुम्बिनी प्रदेशका २२३ जनाका परिवारलाई राहत उपलब्ध गराउन प्रदेश सरकारले २ करोड २३ लाख रुपैयाँ निकासा गरेको छ । गत भदौ १० गते आएको विनाशकारी बाढीबाट प्रभावित प्रदेशका १२ जिल्लाका बेपत्ताको विवरणका आधारमा प्रतिव्यक्ति एक लाख रुपैयाँका दरले राहत रकम निकासा गरिएको हो । लुम्बिनी प्रदेश [&#8230;]",
-      "published": "2026-12-25T13:35:37+00:00",
-      "source": "Kendrabindu",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Kendrabindu"
-      ],
-      "id": "0ae26a4bc723a3f5",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 67.5,
-      "story_size": 1
-    },
-    {
-      "title": "जापानमा साइबर आक्रमणबाट तीन लाख व्यक्तिको व्यक्तिगत विवरण बाहिरिएको आशङ्का",
-      "link": "https://kendrabindu.com/world/587552/",
-      "description": "टोकियो । जापानमा सरकारी अनलाइन सेवा प्रणालीमा साइबर आक्रमण हुँदा करिब तीन लाख व्यक्तिको व्यक्तिगत विवरण बाहिरिएको हुन सक्ने सरकारी अधिकारीहरूले शुक्रबार बताएका छन् । पछिल्लो समय विश्वभर साइबर आक्रमणका घटना बढिरहेका छन् । कृत्रिम बौद्धिकता (एआई) प्रविधिका कारण साइबर आक्रमण गर्न छिटो र सजिलो भएको हुन सक्ने चिन्ता बढेको छ । जापानको डिजिटल निकायका [&#8230;]",
-      "published": "2026-12-25T13:35:21+00:00",
-      "source": "Kendrabindu",
-      "category": "tech",
-      "image": "",
-      "related_sources": [
-        "Kendrabindu"
-      ],
-      "id": "a1eb39120b70df32",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 67.5,
-      "story_size": 1
-    },
-    {
-      "title": "बालेन र लामिछानेको चीन भ्रमण अन्योलमा",
-      "link": "https://www.ratopati.com/story/614186/balen-and-lamichhanes-china-visit-in-doubt",
-      "description": "काठमाडौँ । चीनले राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)का ‘हाइप्रोफाइल’ नेतालाई भ्रमण गराउने प्रयास पटक-पटक गरे पनि हालसम्म सफल हुन सकेको छैन । राष्ट्रिय स्वतन्त्र पार्टीको नेतृत्वमा सरकार गठन भए लगत्तै चीनले पार्टी सभापति तथा प्रधानमन्त्रीस्तरमा भ्रमणको",
-      "published": "2026-12-25T12:45:00+00:00",
-      "source": "Ratopati",
-      "category": "world",
-      "image": "https://npcdn.ratopati.com/media/news/rabi-balen_zXu2fIIJsc.jpg",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "632af6296b63e600",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 67.1,
-      "story_size": 1
-    },
-    {
-      "title": "कांग्रेस कर्णाली प्रदेशको सभापतिमा पूर्वमन्त्री घनश्याम भण्डारीको दाबी",
-      "link": "https://www.ratopati.com/story/614211/former-minister-ghanshyam-bhandari-claims-to-be-the-president-of-congress-karnali-province",
-      "description": "सुर्खेत । कर्णालीका पूर्वसामाजिक विकासमन्त्री घनश्याम भण्डारीले आफू प्रदेश सभापति लड्ने घोषणा गरेका छन् । कांग्रेसको कर्णाली प्रदेश अधिवेशन पुस ८ गते वीरेन्द्रनगरमा हुँदैछ । भण्डारीले भने अहिले नै आफू सभापतिको दाबेदार रहेको सामाजिक सञ्जालमार्फत",
-      "published": "2026-12-25T12:44:58+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/ghansym-bhandari_d7w5i3CBwl.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "92e85c2f4db64d23",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 67.1,
-      "story_size": 1
-    },
-    {
-      "title": "एमाले स्थायी कमिटी बैठक : फागुन ७ देखि हुलाकी यात्रा सञ्चालनको निर्णय",
-      "link": "https://www.ratopati.com/story/614200/uml-standing-committee-decision-to-operate-postal-service-from-falgun-7",
-      "description": "काठमाडौँ। नेपाल कम्युनिस्ट पार्टी (एमाले)ले आगामी फागुन ७ गतेदेखि ‘समृद्धिका लागि मधेसको मार्ग’ भन्ने मूल सन्देशसहित हुलाकी यात्रा सञ्चालन गर्ने निर्णय गरेको छ। पार्टी अध्यक्ष केपी शर्मा ओलीको अध्यक्षतामा केन्द्रीय कार्यालय च्यासलमा यही पुस ७, ८",
-      "published": "2026-12-25T12:38:27+00:00",
-      "source": "Ratopati",
-      "category": "politics",
-      "image": "https://npcdn.ratopati.com/media/news/kp-oli-3_TU4RhcDUb0.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "4510c16fdc01bcb2",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 66.7,
-      "story_size": 1
-    },
-    {
-      "title": "धरान बुल्स एफसीको डाइरेक्टर अफ फुटबलमा सञ्जीव श्रेष्ठ नियुक्त",
-      "link": "https://www.ratopati.com/story/614208/sanjeev-shrestha-appointed-as-director-of-football-of-dharan-bulls-fc",
-      "description": "धरान। नेपाल फुटबल लिग (एनएफएल) को तयारीमा रहेको धरान बुल्स एफसीले सञ्जीव श्रेष्ठलाई डाइरेक्टर अफ फुटबल पदमा नियुक्त गरेको छ। थ्री स्टार क्लब तथा नेपाली युवा राष्ट्रिय टोलीका पूर्वखेलाडी श्रेष्ठसँग घरेलु फुटबलको अनुभवसँगै अन्तर्राष्ट्रिय स्तरको प्रशिक्षण,",
-      "published": "2026-12-25T12:35:35+00:00",
-      "source": "Ratopati",
-      "category": "sports",
-      "image": "https://npcdn.ratopati.com/media/news/dharan-buls_YUkZXrfbq2.webp",
-      "related_sources": [
-        "Ratopati"
-      ],
-      "id": "1a6d4a201bbb5373",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 66.5,
+      "score": 43.9,
       "story_size": 1
     },
     {
@@ -1872,7 +2469,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 65.5,
+      "score": 41.7,
       "story_size": 1
     },
     {
@@ -1890,7 +2487,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 65.3,
+      "score": 41.5,
       "story_size": 1
     },
     {
@@ -1908,43 +2505,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 64.8,
-      "story_size": 1
-    },
-    {
-      "title": "शान्ति सैनिक मृत्यु प्रकरणमा नेपालले प्रदर्शन गरेको परिपक्‍व कूटनीति",
-      "link": "https://kendrabindu.com/news/587538/",
-      "description": "कामाठाडौँ । संयुक्त राष्ट्र सङ्घीय शान्ति मिसन, ‘संयुक्त राष्ट्रसङ्घीय डिस्इन्गेजमेन्ट अब्जर्भर फोर्स’ (युएनडिओएफ)मा तैनाथ नेपाली शान्ति सैनिकहरू खटिएको क्षेत्रमा इजरायली डिफेन्स फोर्स (आइडिएफ)बाट प्रहार भएको प्रोजेक्टाइल खसेर विस्फोटमा परी चार नेपाली शान्ति सैनिकको मृत्यु भएको थियो । यही पुस १ गते भएको उक्त घटनामा नेपाली शान्ति सैनिकहरू विक्रमसिंह कार्की, धनबहादुर क्षेत्री, सीताराम थापा र रञ्जु [&#8230;]",
-      "published": "2026-12-25T12:53:57+00:00",
-      "source": "Kendrabindu",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Kendrabindu"
-      ],
-      "id": "7be185cf40791d00",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 64.7,
-      "story_size": 1
-    },
-    {
-      "title": "सार्वजनिक हित र सुशासन प्रवर्द्धनका लागि सूचनाको हकको उपयोग गरौँः मुख्यमन्त्री भट्ट",
-      "link": "https://kendrabindu.com/politics/587534/",
-      "description": "सुदूरपश्चिम । सुदूरपश्चिम प्रदेशका मुख्यमन्त्री खगराज भट्टले सूचनाको हकलाई न्याय, सार्वजनिक हित र सुशासन प्रवर्द्धन गर्ने प्रभावकारी औजारका रूपमा प्रयोग गर्नुपर्ने बताएका छन् । कैलालीको गोदावरी नगरपालिका–८ मजगाउँस्थित थारू होमस्टेमा आयोजित सूचनाको हकका लागि राष्ट्रिय महासङ्घ, सुदूरपश्चिम प्रदेशको दोस्रो प्रदेश सम्मेलनको उद्घाटन गर्दै उनले नागरिक अधिकारको रक्षा र जवाफदेही राज्य निर्माणका लागि सूचनाको हकको उपयोग [&#8230;]",
-      "published": "2026-12-25T12:46:35+00:00",
-      "source": "Kendrabindu",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Kendrabindu"
-      ],
-      "id": "a120b0b68d62644e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 64.3,
+      "score": 41.0,
       "story_size": 1
     },
     {
@@ -1962,7 +2523,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 63.9,
+      "score": 40.1,
       "story_size": 1
     },
     {
@@ -1980,205 +2541,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 63.6,
-      "story_size": 1
-    },
-    {
-      "title": "भारतमा नेपालीले क्यूआरबाटै पैसा तिर्न पाउने, जनवरी १ देखि परीक्षण",
-      "link": "https://kendrabindu.com/economy/587530/",
-      "description": "काठमाडौं । नेपालीले अब भारतमा क्यूआर स्क्यान गरेर वस्तु तथा सेवाको भुक्तानी गर्न पाउने भएका छन् । नेपाल र भारतबीच भएको डिजिटल भुक्तानीसम्बन्धी सहमति कार्यान्वयनमा आएसँगै आगामी जनवरीदेखि यस्तो सुविधा उपलब्ध हुने भएको हो । भारतको नेसनल पेमेन्ट कर्पोरेसन अफ इन्डिया (एनपीसीआई) र नेपालको फोनपेबीच भएको सहमतिअनुसार सन् २०२७ जनवरी १ अर्थात् पुस १७ देखि [&#8230;]",
-      "published": "2026-12-25T12:30:46+00:00",
-      "source": "Kendrabindu",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Kendrabindu"
-      ],
-      "id": "de8ed4429af4fa8b",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 63.2,
-      "story_size": 1
-    },
-    {
-      "title": "मौलिक बाजा र संस्कृतिको मिठास बोकेको ‘बुकी फूल’को गीत सार्वजनिक",
-      "link": "https://www.onlinekhabar.com/2026/12/2084572/buki-phool-song-which-carries-the-sweetness-of-traditional-music-and-culture-released",
-      "description": "काठमाडौं । ऐतिहासिक परिवेश र मौलिक सांस्कृतिक कथामा आधारित चलचित्र ‘बुकी फूल’को पहिलो गीत ‘सा..सा..सा…’ सार्वजनिक गरिएको छ । गण्डकी प्रदेशको मौलिक संस्कार, संस्कृति र परम्परालाई समेटिएको गीतमा स्थानीय कला, संगीत र सांस्कृतिक पहिचानको झल्को देख्न सकिन्छ । आगामी फागुन २१ गतेदेखि देशव्यापी प्रदर्शनमा आउने चलचित्रको गीत शुक्रबार पोखराको ट्रेड मलस्थित क्यूएफएक्स सिनेमा हलमा आयोजित [&#8230;]",
-      "published": "2026-12-25T12:27:40+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "aeaf6d7e72766c4f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 63.0,
-      "story_size": 1
-    },
-    {
-      "title": "रास्वपा प्रवेश गरेपछि प्युठानका सभापति र उपसभापतिलाई देउवा समूहले गर्‍यो कारबाही",
-      "link": "https://www.onlinekhabar.com/2026/12/2084581/deuba-group-takes-action-against-pyuthan-chairman-and-vice-chairman-after-joining-rsp",
-      "description": "१० पुुस, काठमाडौं । नेपाली कांग्रेस देउवा समूहको लुम्बिनी प्रदेश कार्यसमितिले प्युठान सभापति देवेन्द्र बर्मा र उपसभापति प्रमोद पोखरेललाई पार्टीको साधारण सदस्यसमेत नरहने गरी कारबाही गरेको छ । प्युठान जिल्ला अधिवेशनबाट १५ कात्तिकमा निर्विरोध जिल्ला सभापति बर्मा र उपसभापति पोखरेलले राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) प्रवेश गरेपछि देउवा समूहले कारबाही गरेको हो । प्रदेश अनुशासन समितिको [&#8230;]",
-      "published": "2026-12-25T12:20:27+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "bca044a13b6c3378",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 62.5,
-      "story_size": 1
-    },
-    {
-      "title": "ह्वाट्सएपबाटै बैंक खाता लुट्ने नयाँ धन्दा !",
-      "link": "https://kendrabindu.com/economy/587511/",
-      "description": "काठमाडौं । मोबाइलमा आएको एउटा लिंक, एउटा फोन कल वा ह्वाट्सएपमा आएको भिडियो कल—सामान्य लाग्ने यी माध्यम नै अहिले साइबर अपराधीहरूको ठगी गर्ने प्रमुख माध्यम बनेका छन् । डिजिटल बैंकिङ र डिजिटल वालेटको प्रयोग बढेसँगै बैंक कर्मचारी बनेर ग्राहकलाई झुक्याउने, नक्कली वेबसाइटमा पुर्‍याउने र बैंक खाताबाट रकम चोरी गर्ने घटना पनि बढ्दै गएका छन् । [&#8230;]",
-      "published": "2026-12-25T12:19:19+00:00",
-      "source": "Kendrabindu",
-      "category": "tech",
-      "image": "",
-      "related_sources": [
-        "Kendrabindu"
-      ],
-      "id": "2365c56d5c880c2d",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 62.4,
-      "story_size": 1
-    },
-    {
-      "title": "प्रवासमा रास्वपाका ३७ देशमा संगठन, कहाँ को छन् प्रमुख ?",
-      "link": "https://www.onlinekhabar.com/2026/12/2084573/rsps-organizations-in-37-countries-in-exile-who-are-the-leaders",
-      "description": "रास्वपाका एसिया–प्रशान्त, खाडी तथा मध्यपूर्व, उत्तर अमेरिका, युरोप लगायतका देशमा संगठन विस्तार गरिएको छ ।",
-      "published": "2026-12-25T12:16:48+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "6fa4999142a4245d",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 62.3,
-      "story_size": 1
-    },
-    {
-      "title": "नेपालीले १७ पुसदेखि भारतमा क्यूआरमार्फत भुक्तानी गर्न सक्ने",
-      "link": "https://www.onlinekhabar.com/2026/12/2084571/nepalis-can-pay-via-qr-in-india-from-17th-december",
-      "description": "१० पुस, काठमाडौं । नेपालीले आगामी साताको अन्त्यदेखि भारतमा गएर वस्तु तथा सेवा खरिद गर्दा क्यूआरमार्फत भुक्तानी गर्न सक्ने भएका छन् । भारतको नेसनल पेमेन्ट कर्पोरेसन अफ इन्डिया (एनपीसीआई) र नेपालको फोनपेबीचको सहमति कार्यान्वयनसँगै नेपालीले पनि भारत जाँदा क्यूआर भुक्तानी गर्न सक्ने भएका हुन् । प्रधानमन्त्री बालेन्द्र शाह (बालेन) भारत भ्रमणबाट फिर्ता भएपछि एनपीसीआई र [&#8230;]",
-      "published": "2026-12-25T12:15:57+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "4e96f795f8c3db2e",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 62.2,
-      "story_size": 1
-    },
-    {
-      "title": "पत्नीसहित पोखरा पुगे गृहमन्त्री सुधन गुरुङ",
-      "link": "https://kendrabindu.com/politics/587523/",
-      "description": "काठमाडौं । गृहमन्त्री सुधन गुरुङ शुक्रबार पोखरा पुगेका छन् । चारदिने सार्वजनिक बिदाका बीच प्रधानमन्त्रीसहित मन्त्रीहरू उपत्यकाबाहिर रहेका बेला गृहमन्त्री गुरुङ पनि पत्नी सुदिक्षासहित पोखरा पुगेका हुन् । उनको सचिवालयका अनुसार पोखरा बसाइका क्रममा गुरुङले तमु ल्होसार महोत्सव उद्घाटन गर्ने कार्यक्रम छ । त्यस्तै, पार्टीका सदस्यहरूसँग छलफल गर्ने तथा विभिन्न क्षेत्रका नागरिक र पीडितका गुनासा [&#8230;]",
-      "published": "2026-12-25T12:15:09+00:00",
-      "source": "Kendrabindu",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "Kendrabindu"
-      ],
-      "id": "553c34b53c8a21fa",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 62.2,
-      "story_size": 1
-    },
-    {
-      "title": "पोखरा पुगे गृहमन्त्री गुरुङ, के–के छन् कार्यक्रम ?",
-      "link": "https://www.onlinekhabar.com/2026/12/2084563/home-minister-gurung-reaches-pokhara-what-are-the-programs",
-      "description": "सुरक्षा निकायका प्रमुखहरूसँग समसामयिक सुरक्षा अवस्थाबारे ब्रिफिङ लिने कार्यक्रम पनि रहेको जनाइएको छ ।",
-      "published": "2026-12-25T12:04:40+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "575c6a5e4b6975e3",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 61.5,
-      "story_size": 1
-    },
-    {
-      "title": "हकप्रद सेयर निस्सा पनि दोस्रो बजारमा कारोबार गर्न मिल्ने",
-      "link": "https://www.onlinekhabar.com/2026/12/2084557/rights-shares-can-also-be-traded-in-the-secondary-market",
-      "description": "धितोपत्र बोर्डले हकप्रद सेयरमा आवेदन दिन नचाहने सेयरधनीलाई दोस्रो बजार मार्फत निस्सा बिक्री गरी अर्को व्यक्तिलाई आवेदन दिने अधिकार स्थापित गराउन खोजेको हो ।",
-      "published": "2026-12-25T11:58:45+00:00",
-      "source": "OnlineKhabar",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "9f24f2effda10719",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 61.1,
-      "story_size": 1
-    },
-    {
-      "title": "९ लाखमै बन्ने घरदेखि क्याप्सुल हाउससम्म, भृकुटीमण्डपमा घर निर्माण फेस्ट (फाेटाेफिचर)",
-      "link": "https://www.onlinekhabar.com/2026/12/2084540/from-houses-built-for-900000-to-capsule-houses-home-construction-fest-at-bhrikuti-mandap-photo-feature",
-      "description": "यसपटकको फेस्टको मुख्य आकर्षणका रूपमा ९ लाख रुपैयाँमै निर्माण गर्न सकिने डेढ तले घर, प्रिफ्याब हाउस, मोमिन हाउस र क्याप्सुल हाउसका नमुना प्रदर्शनीमा राखिएका छन् ।",
-      "published": "2026-12-25T11:47:54+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "ce987c7dec070722",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 60.3,
-      "story_size": 1
-    },
-    {
-      "title": "राप्रपाले यसपटक गोरखामा पृथ्वी जयन्ती मनाउने",
-      "link": "https://www.onlinekhabar.com/2026/12/2084534/rpp-to-celebrate-prithvi-jayanti-in-gorkha-this-time",
-      "description": "१० पुस, काठमाडौं । राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा) ले यस वर्षको पृथ्वी जयन्ती तथा राष्ट्रिय एकता दिवस गोरखामा मनाउने भएको छ । पृथ्वीनारायण शाहको ३०५औं जयन्ती जन्मभूमि गोरखामा भव्य रूपमा मनाउन लागिएको हो । पार्टीको केन्द्रीय कार्यक्रमअन्तर्गत पृथ्वी जयन्ती गोरखामा विशेष समारोहका साथ मनाउन लागिएको पार्टी प्रवक्ता मोहन श्रेष्ठले जानकारी दिए । विगत दुई दशकदेखि [&#8230;]",
-      "published": "2026-12-25T11:44:15+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "616d87afca4348f3",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 60.1,
+      "score": 39.8,
       "story_size": 1
     },
     {
@@ -2196,277 +2559,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 59.9,
-      "story_size": 1
-    },
-    {
-      "title": "गैरआवासीय नेपालीलाई नेपाल आउन र नेपालमा बस्न भिसा नचाहिने व्यवस्था प्रस्ताव",
-      "link": "https://www.onlinekhabar.com/2026/12/2084528/proposal-to-eliminate-visa-requirements-for-non-resident-nepalis-to-enter-and-reside-in-nepal",
-      "description": "१० पुस, काठमाडौं । गैरआवासीय नेपालीलाई नेपाल आउन र नेपालमा बस्न प्रवेशाज्ञा अनुमति पत्र (भिसा) नचाहिने कानुनी व्यवस्था गरिँदैछ । यस निम्ति सरकारले गैरआवासीय नेपाली सम्बन्धीसम्बन्धी ऐन २०६४ मा संशोधन गर्दैछ । परराष्ट्र मन्त्रालयले तयार पारेको विधेयक संसद्मा पुगेर जस्ताको तस्तै पारित भए गैरआवासीय नेपालीलाई नेपाल आउँदा प्रवेशाज्ञा चाहिँदैन् । तथापि, राहदानी वा नागरिकता प्रमाणपत्र [&#8230;]",
-      "published": "2026-12-25T11:37:02+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "4b66c048aee24662",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 59.6,
-      "story_size": 1
-    },
-    {
-      "title": "रवीन्द्र मिश्रले नयाँ दल खोल्न लागेका हुन् ?",
-      "link": "https://www.onlinekhabar.com/2026/12/2084530/is-rabindra-mishra-going-to-start-a-new-party",
-      "description": "१० पुस, काठमाडौं । राप्रपाका पूर्व वरिष्ठ उपाध्यक्ष रवीन्द्र मिश्रले नेपालमा मध्य दक्षिणपन्थी पार्टी अत्यावश्यक रहेको धारणा एक वर्ष अघि नै राखेका थिए । २०२५ नोभेम्बरमा सामाजिक सञ्जाल मार्फत नेपालमा एउटा विश्वासिलो र बलियो मध्य दक्षिणपन्थी पार्टी अत्यावश्यक रहेको उनको तर्क थियो । नेपाल मूलत: मध्य दक्षिणपन्थी समाज रहेको टिप्पणी गर्दै मिश्रले देश अति वामपन्थी [&#8230;]",
-      "published": "2026-12-25T11:35:32+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "611dfdb5804c6ea7",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 59.5,
-      "story_size": 1
-    },
-    {
-      "title": "नागार्जुन रिसोर्टमा बसेर ठगी कार्यमा संलग्न ४१ जना विदेशी नागरिक पक्राउ",
-      "link": "https://www.onlinekhabar.com/2026/12/2084524/41-foreign-nationals-arrested-for-fraud-at-nagarjuna-resort",
-      "description": "उनीहरू रिसोर्टमा बसेर ठगी कार्यमा संलग्न रहेको सूचनाका आधारमा प्रहरीले अपरेसन गरेको थियो ।",
-      "published": "2026-12-25T11:23:22+00:00",
-      "source": "OnlineKhabar",
-      "category": "world",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "574f9822e520130a",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 58.7,
-      "story_size": 1
-    },
-    {
-      "title": "किराती परम्परा र संस्कृतिलाई समेट्दै आयो नयाँ गीत",
-      "link": "https://www.onlinekhabar.com/2026/12/2084516/a-new-song-has-been-released-encompassing-kirati-tradition-and-culture",
-      "description": "काठमाडौं । नेपाली संगीत क्षेत्रमा किराती मौलिकता, परम्परा र संस्कृतिलाई जोड्दै नयाँ म्युजिक भिडियो सार्वजनिक भएको छ । गायिका मेलिना राई र गायक भुवन सुप्तिहाङ राईको स्वरमा सजिएको उक्त गीतले किराती समुदायको सांस्कृतिक पहिचान र परम्परालाई संगीतमार्फत प्रस्तुत गर्ने प्रयास गरेको छ। गीतका गायक भुवन सुप्तिहाङ राईका अनुसार किराती परम्परा र संस्कृतिलाई गीतसँग जोडेर नयाँ [&#8230;]",
-      "published": "2026-12-25T11:14:26+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "0a96fe0c8a856b8f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 58.1,
-      "story_size": 1
-    },
-    {
-      "title": "जय ट्रफीका लागि पवन सर्राफको कप्तानीमा मधेशको टोली घोषणा",
-      "link": "https://www.onlinekhabar.com/2026/12/2084518/madhesh-team-announced-for-jai-trophy-under-the-captaincy-of-pawan-saraf",
-      "description": "१० पुस, काठमाडौं । जय ट्रफी मेन्स एलिट कप २०२६/२७ का लागि पवन सर्राफको कप्तानीमा मधेश प्रदेशको टोली घोषणा भएको छ। मधेशले शुक्रबार सार्वजनिक गरेको टोलीमा १६ खेलाडी छन्। यसअघि कप्तान रहेका अनिल साहले शुक्रबार नै कप्तानीबाट राजीनामा दिएका थिए। उनी विकेटकिपरका रूपमा टोलीमा समेटिएका छन्। टोलीमा पवन सर्राफ, अनिल साह, विवेक यादव, मयान यादव, [&#8230;]",
-      "published": "2026-12-25T11:13:11+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "4937004276bfb46c",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 58.0,
-      "story_size": 1
-    },
-    {
-      "title": "प्रचण्ड भन्छन्- कुनै कालखण्डमा फासिस्ट, अराजक र बदमासले पनि लोकप्रियता पाउँछन्",
-      "link": "https://www.onlinekhabar.com/2026/12/2084513/prachanda-says-at-some-point-even-fascists-anarchists-and-idiots-gain-popularity",
-      "description": "प्रचण्डले भने, ‘निरंकुश, अराजक, बदमासहरूले पनि एउटा कालखण्डमा एउटा तथाकथित निर्वाचनमा लोकप्रिय भएर आउँछन् ।’",
-      "published": "2026-12-25T11:05:32+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "72ef57b95fec061b",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 57.5,
-      "story_size": 1
-    },
-    {
-      "title": "यो वर्ष सबैभन्दा धेरै लाभांश दिएका सूचीकृत १० कम्पनी",
-      "link": "https://www.onlinekhabar.com/2026/12/2084420/top-10-listed-companies-that-paid-the-highest-dividends-this-year",
-      "description": "१० पुस काठमाडौं । सूचीकृत कम्पनीहरू यतिबेला धमाधम साधारणसभा गरिरहेका छन् । आर्थिक वर्ष समाप्त भएको ६ महिनाभित्र साधारणसभा सम्पन्न गरिसक्नुपर्ने व्यवस्थाअनुसार कम्पनीहरूले धमाधम साधारणसभा बोलाइरहेका छन् । पुस ९ गतेसम्म साधारणसभा आह्वान गरेका कम्पनीले मसान्तसम्म सकाउनेछन् । कम्पनी ऐनको व्यवस्थाअनुसार साधारणसभा गर्नुभन्दा २१ दिन पहिले नै सूचना दिनुपर्ने व्यवस्था छ । यहीं व्यवस्थाअनुसार कम्पनीहरूले [&#8230;]",
-      "published": "2026-12-25T11:01:28+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "26bfbb752da8a7c8",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 57.2,
-      "story_size": 1
-    },
-    {
-      "title": "मधेशका नवनियुक्त मुख्यमन्त्री यादवले लिए शपथ",
-      "link": "https://www.onlinekhabar.com/2026/12/2084505/newly-appointed-chief-minister-of-madhesh-yadav-takes-oath-2",
-      "description": "शुक्रबार प्रदेश प्रमुख कार्यालयमा मुख्यमत्री यादवले प्रदेश प्रमुख सुरेन्द्र लाभ कर्णबाट पद तथा गोपनीयताको शपथ लिएका हुन् ।",
-      "published": "2026-12-25T10:57:57+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "9bb843c7439e7080",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 57.0,
-      "story_size": 1
-    },
-    {
-      "title": "कोशीमा सत्ता परिवर्तन गर्न औचित्यहीन र बेमौसमी बाजा बजाइयो : योगेश भट्टराई",
-      "link": "https://www.onlinekhabar.com/2026/12/2084501/unjustified-and-unseasonal-tactics-were-used-to-change-power-in-koshi-yogesh-bhattarai",
-      "description": "‘कोशी प्रदेशमा साथिहरुले बेमौसमको बाजा बजाउन खोज्नुभयो । तर बजेन । त्यसको कुनै औचित्य पनि थिएन । किनभने पार्टीको केन्द्रिय सचिव तथा सिनयर नेता हुनुहुन्छ,’ भट्टराईले भने ।",
-      "published": "2026-12-25T10:50:32+00:00",
-      "source": "OnlineKhabar",
-      "category": "society",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "cb02d707c188b313",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 56.5,
-      "story_size": 1
-    },
-    {
-      "title": "पश्चिमी न्यून चापीय प्रणालीको प्रभाव बढ्दै, हिमाली क्षेत्रमा भारी हिमपातको सम्भावना",
-      "link": "https://www.onlinekhabar.com/2026/12/2084498/the-influence-of-the-western-low-pressure-system-is-increasing-with-the-possibility-of-heavy-snowfall-in-the-himalayan-region",
-      "description": "महाशाखाका अनुसार शनिबार र आइतबार सुदूरपश्चिम र कर्णाली प्रदेशका हिमाली भूभागका केही स्थानमा तथा गण्डकी प्रदेशका हिमाली भूभागका थोरै स्थानमा मध्यमसम्मको हिमपात हुने सम्भावना छ। बाँकी हिमाली क्षेत्रमा पनि एक-दुई स्थानमा हल्का हिमपात हुन सक्नेछ ।",
-      "published": "2026-12-25T10:43:40+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "08b3a273f6d72104",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 56.1,
-      "story_size": 1
-    },
-    {
-      "title": "हसिनाको स्वदेश फिर्ती तयारी, बंगलादेशमा हिंसा भड्किने भय",
-      "link": "https://www.onlinekhabar.com/2026/12/2084492/hasinas-return-home-is-being-prepared-there-are-fears-of-violence-in-bangladesh",
-      "description": "हसिना स्वदेश फर्किएमा उनका समर्थक र उनलाई सन् २०२४ को दमनका लागि सजाय दिनुपर्ने माग गरिरहेका राजनीतिक प्रतिद्वन्द्वीबीच भिडन्त हुन सक्ने आशङ्का गरिएको छ।",
-      "published": "2026-12-25T10:32:31+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "eb1c98c2e64ee596",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 55.3,
-      "story_size": 1
-    },
-    {
-      "title": "हामी क्रिसमस मनाउँदै छौं कि बजारले हामीलाई मनाइरहेको छ?",
-      "link": "https://www.onlinekhabar.com/2026/12/2084485/are-we-celebrating-christmas-or-is-the-market-celebrating-us",
-      "description": "अभिभावकको माया र उत्साह आफ्नै ठाउँमा छ। विद्यालयको कार्यक्रम र बालबालिकाको खुसी पनि आफ्नै ठाउँमा छ। तर यति धेरै तयारीको बीचमा एउटा सानो प्रश्न छुटिरहेको त छैन?",
-      "published": "2026-12-25T10:23:08+00:00",
-      "source": "OnlineKhabar",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "a0b1a3eb15026d77",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 54.7,
-      "story_size": 1
-    },
-    {
-      "title": "उपचारका क्रममा स्याङ्जाकी एक महिलाको मृत्यु, कुटपिटको आरोपमा सौता पक्राउ",
-      "link": "https://www.onlinekhabar.com/2026/12/2084489/a-woman-from-syangja-dies-during-treatment-her-husband-arrested-on-charges-of-assault",
-      "description": "कुटपिटबाट लागेको चोटकै कारण सावित्रीको मृत्यु भएको हुनसक्ने भन्दै माइती पक्षले केस मायाविरुद्ध ज्यानसम्बन्धी कसुरमा प्रहरीमा उजुरी दिएको थियो ।",
-      "published": "2026-12-25T10:20:26+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "7c15dfac798c15a7",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 54.5,
-      "story_size": 1
-    },
-    {
-      "title": "इरानी विदेशमन्त्री भन्छन्- मध्य एसिया र ककेसस क्षेत्रमा अमेरिकाको उपस्थिति खतरनाक",
-      "link": "https://www.onlinekhabar.com/2026/12/2084484/iranian-foreign-minister-says-us-presence-in-central-asia-and-caucasus-region-is-dangerous",
-      "description": "मध्यपूर्वको अवस्थाबारे बोल्दै अराघचीले त्यहाँ रहेका अमेरिकी सैन्य अखडाहरू असुरक्षाको स्रोत बनेको बताए । उनले क्षेत्रीय सुरक्षाका लागि नयाँ सुरक्षा संरचना आवश्यक रहेको पनि उल्लेख गरे ।",
-      "published": "2026-12-25T10:12:19+00:00",
-      "source": "OnlineKhabar",
-      "category": "politics",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "44e9502dadeabf46",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 54.0,
-      "story_size": 1
-    },
-    {
-      "title": "बब डाई : डरलाग्दो कि मायालाग्दो ?",
-      "link": "https://www.onlinekhabar.com/2026/12/2084479/bob-dye-scary-or-adorable",
-      "description": "अन्ततः ‘बब डाई’को टिजर सार्वजनिक भएको छ । पुग नपुग दुई मिनेट लामो टिजरमा पूर्ण डोजको हाँसो र मनोरञ्जन छ । यसले दर्शकको मस्तिष्कमा डोपामिन, अक्सिटोसिनजस्ता खुसीका हर्मोन पैदा गरिदिनेछ । कथाको केन्द्रमा छन्, बब डाई अर्थात् सौगात मल्ल । उनी दुनियाँलाई थर्कमान बनाउँछन् । तर प्रेममा भने उनी टिठलाग्दो देखिन्छन् । यी कर्ली कपालवाला [&#8230;]",
-      "published": "2026-12-25T10:09:51+00:00",
-      "source": "OnlineKhabar",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "OnlineKhabar"
-      ],
-      "id": "294f5b74c48c6592",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 53.8,
+      "score": 36.1,
       "story_size": 1
     },
     {
@@ -2484,7 +2577,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 47.7,
+      "score": 23.9,
       "story_size": 1
     },
     {
@@ -2502,7 +2595,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 45.1,
+      "score": 21.3,
       "story_size": 1
     },
     {
@@ -2520,7 +2613,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 36.3,
+      "score": 13,
       "story_size": 1
     },
     {
@@ -2538,7 +2631,7 @@
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 22.4,
+      "score": 13,
       "story_size": 1
     },
     {
@@ -2632,24 +2725,6 @@
       "story_size": 1
     },
     {
-      "title": "सिरियामा नेपाली शान्ति सैनिक मारिएको घटनाको अनुसन्धान कहिले सकिन्छ?",
-      "link": "https://www.bbc.com/nepali/articles/cmd77x1lv3r2o?at_medium=RSS&at_campaign=rss",
-      "description": "नेपाली परराष्ट्रमन्त्रीले उक्त घटनाको निष्पक्ष अनुसन्धान अघि बढाउन, सत्यतथ्य पत्ता लगाउन र पूर्ण जवाफदेहिता वहन गर्दै भविष्यमा यस्ता घटना दोहोरिन नदिने प्रतिबद्धताको पालना एवं सुनिश्चितता नेपालले चाहेको बताएका थिए।",
-      "published": "2026-12-24T01:30:55+00:00",
-      "source": "BBC Nepali",
-      "category": "nepal",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/777d/live/b0f80db0-fedd-11f1-83aa-1be806eb3ef7.jpg",
-      "related_sources": [
-        "BBC Nepali"
-      ],
-      "id": "4d795537fe45b745",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 13,
-      "story_size": 1
-    },
-    {
       "title": "विपद् पूर्वसूचनामा सेल ब्रोडकास्ट - कति छिटो, कति भरपर्दो",
       "link": "https://www.bbc.com/nepali/listen/c6p9953lzrngo?at_medium=RSS&at_campaign=rss",
       "description": "हालै सरकारले विपद्को पूर्वसूचना प्रणाली प्रभावकारी बनाउने भन्दै प्राप्त जानकारीलाई द्रुत गतिमा सर्वसाधारण मानिससम्म पुर्‍याउने उद्देश्यले 'सेल ब्रोडकास्ट' प्रणालीको प्राविधिक परीक्षण गरेको छ।",
@@ -2668,60 +2743,6 @@
       "story_size": 1
     },
     {
-      "title": "प्रहरीले लियो चोलेन्द्र शम्शेरसँग 'बयान', यसले न्यायपालिकालाई दिएको 'सङ्केत' कस्तो",
-      "link": "https://www.bbc.com/nepali/articles/c6lyyvp09w70o?at_medium=RSS&at_campaign=rss",
-      "description": "गत असोज दोस्रो सातामा एक रात प्रहरी कार्यालयमा राखिएका भूतपूर्व प्रधानन्यायाधीश जबरासँग प्रहरीले बयान लिएको विषय न्यायपालिकाको स्वतन्त्रता र शक्ति पृथकीकरणसँग कसरी जोडिन्छ?",
-      "published": "2026-12-23T11:07:25+00:00",
-      "source": "BBC Nepali",
-      "category": "society",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/db47/live/16afc300-feb1-11f1-83aa-1be806eb3ef7.jpg",
-      "related_sources": [
-        "BBC Nepali"
-      ],
-      "id": "4de4f6337be0f8cf",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 13,
-      "story_size": 1
-    },
-    {
-      "title": "सिरियामा मारिएका ४ सैनिकप्रति प्रधानमन्त्रीद्वारा श्रद्धाञ्जलि, विगतका घटनामा कारबाहीको नजिर के छ?",
-      "link": "https://www.bbc.com/nepali/articles/cmwyylp0dw90o?at_medium=RSS&at_campaign=rss",
-      "description": "इजरेलले नेपाली शान्ति सैनिकको मारिनुको कारण 'मानवीय त्रुटि' भएको भन्दै अनुसन्धान भइरहेको बताएको छ। राष्ट्रसङ्घको केही अघिको एउटा प्रतिवेदनले शान्ति सैनिकले ज्यान गुमाएका घटनामा खासै जबाफदेहिता सुनिश्चित गर्न नसकिएको देखाएको छ।",
-      "published": "2026-12-23T09:47:49+00:00",
-      "source": "BBC Nepali",
-      "category": "politics",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/305b/live/85ba5ba0-feb3-11f1-9254-ef00a0bb8b1e.jpg",
-      "related_sources": [
-        "BBC Nepali"
-      ],
-      "id": "af2701c37855c855",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 13,
-      "story_size": 1
-    },
-    {
-      "title": "शेख हसिना 'फर्किने मिति' नजिकिँदै जाँदा दिल्ली र ढाकाबीच तनाव पनि चुलिँदै",
-      "link": "https://www.bbc.com/nepali/articles/cjx224vv6pdlo?at_medium=RSS&at_campaign=rss",
-      "description": "निकट सांस्कृतिक र भाषिक सम्बन्ध अनि ४,०९६ किलोमिटर लामो साझा सीमा रहेका दुई दक्षिण एशियाली छिमेकी देशबीचको कूटनीतिक तनावको प्रमुख कारण हसिनाको दिल्ली निर्वासन बनेको छ।",
-      "published": "2026-12-23T04:42:53+00:00",
-      "source": "BBC Nepali",
-      "category": "nepal",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e717/live/bb6794c0-fe81-11f1-83aa-1be806eb3ef7.jpg",
-      "related_sources": [
-        "BBC Nepali"
-      ],
-      "id": "8428e7bfbf44e53f",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 13,
-      "story_size": 1
-    },
-    {
       "title": "भूकम्पपछि बाढीको मार परेका मानिस सुरक्षित पुनर्स्थापनाको पर्खाइमा, सरकारको योजना के छ",
       "link": "https://www.bbc.com/nepali/listen/c64gglr8m7e4o?at_medium=RSS&at_campaign=rss",
       "description": "विसं २०७२ मा आएको भूकम्पमा क्षति बेहोरेका कतिपय मानिसहरूलाई यसपालि फेरि बाढीले प्रभावित बनायो। लगालग विपत्ति झेलेका मानिसहरूको निम्ति राहत तथा पुनर्स्थापनाको काम अझ जटिल बनेको छ।",
@@ -2733,24 +2754,6 @@
         "BBC Nepali"
       ],
       "id": "9eaf55c476cbf114",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 13,
-      "story_size": 1
-    },
-    {
-      "title": "बाढीमा बेपत्ता भएकाहरूको मृत्यु घोषणा केका आधारमा, अझै फेला नपरेका मानिसका परिवारले के गर्ने",
-      "link": "https://www.bbc.com/nepali/listen/c61mm0k2m5j2o?at_medium=RSS&at_campaign=rss",
-      "description": "राष्ट्रिय विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन कार्यकारी समितिको सिफारिसमा सरकारले बाढीमा परी बेपत्ता भएकाहरूको मृत्यु भएको घोषणा गर्न सुरु गरेको छ।",
-      "published": "2026-12-21T11:02:27+00:00",
-      "source": "BBC Nepali",
-      "category": "society",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f23a/live/19ecb3c0-fd2b-11f1-857b-116d6e26972c.jpg",
-      "related_sources": [
-        "BBC Nepali"
-      ],
-      "id": "b3bd71d8175df61f",
       "source_count": 1,
       "verified": false,
       "local": false,
