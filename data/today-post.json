@@ -1,6 +1,135 @@
 {
   "date_np": "2026-12-26",
-  "generated_at": "2026-12-25T20:13:41.681910+00:00",
-  "items": [],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n\n\n— I Am From Hetauda"
+  "generated_at": "2026-12-26T00:12:56.332679+00:00",
+  "items": [
+    {
+      "title": "कोभिडको नयाँ भेरिएन्टप्रति चासो",
+      "link": "https://gorkhapatraonline.com/news/233993",
+      "description": "काठमाडौँ, पुस ११ गते । कुनै बेला जनजीवनलाई नराम्ररी प्रभावित बनाएको कोभिड–१९ को प्रभाव अहिले पहिलाको जस्तो छैन तर यसको कारक भाइरस सार्स–कोभ–२ मा निरन्तर आनुवांशिक परिवर्तन भइरहेको...",
+      "published": "2026-12-26T05:48:17+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398197/conversions/covide-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "906314c3faf8e7bc",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.4,
+      "story_size": 1,
+      "image_local": "images/news_557a228554f2f8f5f9b7.jpg"
+    },
+    {
+      "title": "मिडियामा स्वनियमनको प्रस्ताव",
+      "link": "https://gorkhapatraonline.com/news/233992",
+      "description": "काठमाडौँ, पुस ११ गते । प्रचलित कानुनबमोजिम सजाय हुनेबाहेकका प्रकाशन तथा प्रसारणसम्बन्धी कसुरमा तीन महिनासम्म कैद र पाँच लाख रुपैयाँसम्म जरिबाना हुने व्यवस्थासहित सरकारले आमसञ्चारसम...",
+      "published": "2026-12-26T05:42:51+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "nepal",
+      "image": "https://gorkhapatraonline.com/storage/media/398196/conversions/445-original.jpg",
+      "related_sources": [
+        "Gorkhapatra Online"
+      ],
+      "id": "fc9bf83feed12ce3",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 112.0,
+      "story_size": 1,
+      "image_local": "images/news_27366a4bd2945309de34.jpg"
+    },
+    {
+      "title": "पोखरा ‘नाइट स्ट्रिट रेस’ मा विभिन्न देशका २०० धावक सहभागी",
+      "link": "https://khabarhub.com/2026/26/1061923/",
+      "description": "कास्की– पोखराको पर्यटन प्रवर्द्धन तथा रात्रिकालीन गतिविधिलाई चलायमान बनाउने उद्देश्यसहित आयोजना गरिएको दोस्रो संस्करणको ‘पोखरा नाइट स्ट्रिट रेस–२०२६’ सम्पन्न भएको छ । ‘जाग्छ पोखरा, दौडाउँछ पोखरा’ भन्ने नारासहित आयोजना गरिएको दौड शुक्रबार पोखरा महानगरपालिका–६ स्थित क्याम्पिङचोकबाट सुरु भई हल्लनचोक, जिरो किलोमिटर, सिर्जनाचोक, सभागृहचोक, न्युरोड र चिप्लेढुङ्गा हुँदै महेन्द्रपुलस्थित अन्तर्राष्ट्रिय झण्डा पार्क अगाडिको फल्चामा पुगेर सम्पन्न [&#8230;]",
+      "published": "2026-12-26T00:00:57+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "16ef100c5114b34e",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 109.2,
+      "story_size": 1
+    },
+    {
+      "title": "एक अद्भुत महात्मा र हाम्रो शिवपुरी",
+      "link": "https://baahrakhari.com/detail/511282",
+      "description": "",
+      "published": "2026-12-26T05:39:28+05:45",
+      "source": "Baahrakhari",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Baahrakhari"
+      ],
+      "id": "8cdcd4561ab7e4f7",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.8,
+      "story_size": 1
+    },
+    {
+      "title": "शनिबारका लागि तोकियो विदेशी मुद्राको विनिमयदर",
+      "link": "https://khabarhub.com/2026/26/1061921/",
+      "description": "काठमाडौँ– नेपाल राष्ट्र बैङ्कले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैङ्कका अनुसार अमेरिकी डलर एकको खरिददर १४८ रुपैयाँ ४८ पैसा र बिक्रीदर १४९ रुपैयाँ निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५८ रुपैयाँ ७७ पैसा र बिक्रीदर १५९ रुपैयाँ ४१ पैसा, युके पाउण्ड स्ट्रलिङ एकको खरिददर १९९ रुपैयाँ ८९ पैसा [&#8230;]",
+      "published": "2026-12-25T23:47:52+00:00",
+      "source": "Khabarhub",
+      "category": "business",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "18d97e807a57638f",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.3,
+      "story_size": 1
+    },
+    {
+      "title": "शनिबार भगवान सूर्यदेवको पूजा गर्नुहोस्",
+      "link": "https://khabarhub.com/2026/26/1061919/",
+      "description": "काठमाडौँ– आज २०८३ साल पुस ११ गते शनिबार सन् २०२६ डिसेम्बर २६ तारिख। पुष कृष्ण पक्षको तृतिया तिथि। हिन्दु धर्ममा विश्वास राख्ने मानिसहरुले हप्ताको सातै दिन फरक फरक भगवानको पूजा गर्ने चलन रहेको छ । आज शनिबार भएकाले शनिदेवलाई खुशी पारेर तपाईंले आफ्नो जीवनमा नयाँ ऊर्जा ल्याउन सक्नुहुन्छ। शनिदेवको व्रत बस्नुभन्दा पहिले शनिदेवसँग जोडिएका केही [&#8230;]",
+      "published": "2026-12-25T23:44:57+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "0d10a533b1601075",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 108.1,
+      "story_size": 1
+    },
+    {
+      "title": "आज २०८३ साल पुस ११ गते शनिबारको राशिफल",
+      "link": "https://khabarhub.com/2026/26/1061905/",
+      "description": "काठमाडौँ – २०८३ साल पुस ११ गते शनिबार सन् २०२६ डिसेम्बर २६ तारिख। पुष कृष्ण पक्षको तृतिया तिथि। नक्षत्र अनुसार १२ वटा राशि हुन्छन्। चन्द्रमा अनुसार राशि र नक्षत्रका पद अनुसार नाम राखिन्छ। त्यही आधारमा व्यक्तिको दैनिकीको विषयमा भविष्यवाणी हुन्छ। खबरहबका लागि ज्योतिष पण्डित सूर्यनाथ लुइटेलले तयार पार्नुभएको आजको फलादेशः मेष : पश्चिमको लामो यात्रा [&#8230;]",
+      "published": "2026-12-25T23:39:39+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub"
+      ],
+      "id": "a6072210c4fa4132",
+      "source_count": 1,
+      "verified": false,
+      "local": false,
+      "score": 107.8,
+      "story_size": 1
+    }
+  ],
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. कोभिडको नयाँ भेरिएन्टप्रति चासो\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233993\n\n2. मिडियामा स्वनियमनको प्रस्ताव\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/233992\n\n3. पोखरा ‘नाइट स्ट्रिट रेस’ मा विभिन्न देशका २०० धावक सहभागी\nस्रोत: Khabarhub\nhttps://khabarhub.com/2026/26/1061923/\n\n4. एक अद्भुत महात्मा र हाम्रो शिवपुरी\nस्रोत: Baahrakhari\nhttps://baahrakhari.com/detail/511282\n\n5. शनिबारका लागि तोकियो विदेशी मुद्राको विनिमयदर\nस्रोत: Khabarhub\nhttps://khabarhub.com/2026/26/1061921/\n\n6. शनिबार भगवान सूर्यदेवको पूजा गर्नुहोस्\nस्रोत: Khabarhub\nhttps://khabarhub.com/2026/26/1061919/\n\n7. आज २०८३ साल पुस ११ गते शनिबारको राशिफल\nस्रोत: Khabarhub\nhttps://khabarhub.com/2026/26/1061905/\n\n— I Am From Hetauda"
 }
