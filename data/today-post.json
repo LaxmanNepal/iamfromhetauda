@@ -1,116 +1,159 @@
 {
   "date_np": "2027-01-01",
-  "generated_at": "2027-01-01T00:10:25.691001+00:00",
+  "generated_at": "2027-01-01T07:00:15.128866+00:00",
   "items": [
     {
-      "title": "पशुपालनबाटै मासिक दस लाख !",
-      "link": "https://gorkhapatraonline.com/news/234615",
-      "description": "ठाकुरप्रसाद आचार्य म्याग्दी, पुस १७ गते । बाह्र वर्षअघि एउटा गाई र एउटा भैँसीबाट सुरु गरेको व्यवसायमा अहिले साढे दुई करोड रुपैयाँभन्दा बढी लगानी पुगेको छ । लगानी जस्तै आम्दानी प...",
-      "published": "2027-01-01T05:41:41+05:45",
-      "source": "Gorkhapatra Online",
+      "title": "फेवातालमा डुबेर एक चिनियाँ नागरिकको मृत्यु",
+      "link": "https://khabarhub.com/2027/01/1063940/",
+      "description": "कास्की&#8211; पोखराको फेवातालमा डुबेर एक चिनियाँ नागरिकको मृत्यु भएको छ भने एक जनाको सकुशल उद्धार गरिएको छ । जिल्ला प्रहरी कार्यालय कास्कीका प्रवक्ता प्रहरी नायब उपरीक्षक प्रकाश श्रीमलका अनुसार आज बिहान तालमा डुबेका २८ वर्षीय चिनियाँ पुरुष चुजुङ्गलाई उद्धार गरी पश्चिमाञ्चल क्षेत्रीय अस्पताल लगिएकामा चिकित्सले मृत घोषणा गरेका हुन् । सोही घटनामा २४ वर्षीया चिनियाँ [&#8230;]",
+      "published": "2027-01-01T06:40:25+00:00",
+      "source": "Khabarhub",
       "category": "nepal",
-      "image": "https://gorkhapatraonline.com/storage/media/399099/conversions/suresh-dhunga-news-photo-(7)(1)-original.jpg",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "Thaha Khabar",
+        "Kendrabindu",
+        "OnlineKhabar"
+      ],
+      "id": "160a68dc0829abfd",
+      "source_count": 4,
+      "verified": true,
+      "local": false,
+      "score": 152.7,
+      "story_size": 4
+    },
+    {
+      "title": "जाडो छल्न सहर झरे भोटखोलावासी",
+      "link": "https://www.thahakhabar.com/detail/314761",
+      "description": "",
+      "published": "2027-01-01T12:14:21+05:45",
+      "source": "Thaha Khabar",
+      "category": "nepal",
+      "image": "https://www.thahakhabar.com/uploads/posts/Untitled-1-Recovered-1798784950.png",
+      "related_sources": [
+        "Thaha Khabar",
+        "Khabarhub"
+      ],
+      "id": "2adbdf9b969fd5aa",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 135.0,
+      "story_size": 2
+    },
+    {
+      "title": "हेटौँडामा दुई मोटरसाइकल ठोक्किँदा भारतीय नागरिकको मृत्यु, तीन घाइते",
+      "link": "https://khabarhub.com/2027/01/1063929/",
+      "description": "हेटौँडा &#8211; पूर्वपश्चिम राजमार्गअन्तर्गत हेटौँडा–१९ बस्तीपुरमा दुईवटा मोटरसाइकल एकापसमा ठोक्किँदा एक जनाको मृत्यु भएको छ भने तीन जना घाइते भएका छन् । मनहरीबाट हेटौँडातर्फ जाँदै गरेको ना५८प ८६१ नम्बरको मोटरसाइकल र वीरगन्जबाट पोखरातर्फ जाँदै गरेको भारतीय नम्बर प्लेट बीआर ३० एएस ८५७९ को मोटरसाइकल बस्तीपुरको ओरालोस्थित घुमाउरोमा ठोक्किएर दुर्घटना भएको हो । दुर्घटनामा भारतीय नम्बर [&#8230;]",
+      "published": "2027-01-01T05:21:33+00:00",
+      "source": "Khabarhub",
+      "category": "nepal",
+      "image": "",
+      "related_sources": [
+        "Khabarhub",
+        "Ratopati"
+      ],
+      "id": "a52e5e523e023cb4",
+      "source_count": 2,
+      "verified": true,
+      "local": false,
+      "score": 127.4,
+      "story_size": 2
+    },
+    {
+      "title": "मोटरसाइकल दुर्घटनामा एकको मृत्यु, तीन जना घाइते",
+      "link": "https://gorkhapatraonline.com/news/234666",
+      "description": "सरिता दाहालहेटौँडा, पुस १७ गते । मकवानपुरको हेटौँडामा भएको मोटरसाइकल दुर्घटनामा एक जनाको मृत्यु भएको छ भने तीन जना घाइते भएका छन् । आज बिहान ७:५५ बजे मकवानपुरको हेटौँडा उपमहानगरपाल...",
+      "published": "2027-01-01T11:50:06+05:45",
+      "source": "Gorkhapatra Online",
+      "category": "society",
+      "image": "https://gorkhapatraonline.com/storage/media/399156/conversions/accident--original.jpg",
       "related_sources": [
         "Gorkhapatra Online"
       ],
-      "id": "c3f21051651a5c69",
+      "id": "4b3b097eb200abf4",
       "source_count": 1,
       "verified": false,
-      "local": false,
-      "score": 112.1,
+      "local": true,
+      "score": 127.3,
       "story_size": 1,
-      "image_local": "images/news_4b6bfdc3c43fd7aa258b.jpg"
+      "image_local": "images/news_99cf28b5e47a96115d4b.jpg"
     },
     {
-      "title": "इस्वी संवत्‌को नयाँ वर्ष आजदेखि सुरु",
-      "link": "https://baahrakhari.com/detail/511937",
-      "description": "",
-      "published": "2027-01-01T05:49:00+05:45",
-      "source": "Baahrakhari",
-      "category": "nepal",
-      "image": "",
+      "title": "सरकारी स्रोतसाधनमा मितव्ययिता अपनाउन मन्त्री आलेको आग्रह",
+      "link": "https://www.ratopati.com/story/615589/minister-ale-urges-government-to-adopt-frugality-in-resources",
+      "description": "मकवानपुर । बागमती प्रदेशकी मन्त्री रमा आले मगरले सरकारी स्रोतसाधनमा अधिकतम मितव्ययिता अपनाउन आग्रह गरेकी छिन् । उनले अनावश्यक रूपमा निजी भवन भाडामा लिएर राज्यकोषमाथि व्ययभार थप्न नहुने बताइन् । हेटौँडामा कृषि पशुपन्छी वन तथा वातावरण",
+      "published": "2027-01-01T06:01:15+00:00",
+      "source": "Ratopati",
+      "category": "politics",
+      "image": "https://npcdn.ratopati.com/media/news/mnatri-aale-2_MR9ChjQQPz.webp",
       "related_sources": [
-        "Baahrakhari"
+        "Ratopati"
       ],
-      "id": "1e9106db94c31020",
+      "id": "737939d9958f161e",
       "source_count": 1,
       "verified": false,
-      "local": false,
-      "score": 109.6,
-      "story_size": 1
+      "local": true,
+      "score": 127.1,
+      "story_size": 1,
+      "image_local": "images/news_d9acce929beb2df25ed5.webp"
     },
     {
-      "title": "शुक्रबारका लागि कुन विदेशी मुद्राको विनिमय दर कति ?",
-      "link": "https://khabarhub.com/2027/01/1063855/",
-      "description": "काठमाडौँ – नेपाल राष्ट्र बैङ्कले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैङ्कका अनुसार अमेरिकी डलर एकको खरिददर १४९ रुपैयाँ २४ पैसा र बिक्रीदर १४९ रुपैयाँ ८४ पैसा निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५८ रुपैयाँ २४ पैसा र बिक्रीदर १५८ रुपैयाँ ८८ पैसा, युके पाउण्ड स्ट्रलिङ एकको खरिददर १८९ [&#8230;]",
-      "published": "2027-01-01T00:02:15+00:00",
-      "source": "Khabarhub",
-      "category": "business",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "e3aed0dfd0c34079",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 109.5,
-      "story_size": 1
-    },
-    {
-      "title": "शुक्रबार, सन्तोषी माता र वैभवलक्ष्मीको पूजा",
-      "link": "https://khabarhub.com/2027/01/1063853/",
-      "description": "काठमाडौँ – २०८३ साल पुस १७ गते शुक्रबार सन् २०२७ जनावरी १ तारिख। पुष कृष्ण पक्षको नवमी तिथि। नयाँ वर्ष २०२७ प्रारम्भ, राष्ट्रिय पोशाक दिवस र टोपी दिवस । हिन्दू धर्मावलम्बीले आज शुक्रका साथै सन्तोषी माता र वैभवलक्ष्मीको पूजाआराधना गर्दछन्। साथै यस दिनमा लक्ष्मी माताका अवतार अन्नपूर्णेश्वरी माता र दुर्गा भवानीको पनि पूजा गरिन्छ। धर्मशास्त्रमा [&#8230;]",
-      "published": "2026-12-31T23:59:20+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "bd4cb83d48c88f03",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 109.3,
-      "story_size": 1
-    },
-    {
-      "title": "आज २०८३ साल पुस १७ गते शुक्रबारको राशिफल",
-      "link": "https://khabarhub.com/2027/01/1063849/",
-      "description": "काठमाडौँ – २०८३ साल पुस १७ गते शुक्रबार सन् २०२७ जनावरी १ तारिख। पुष कृष्ण पक्षको नवमी तिथि। नयाँ वर्ष २०२७ प्रारम्भ, राष्ट्रिय पोशाक दिवस र टोपी दिवस । नक्षत्र अनुसार १२ वटा राशि हुन्छन्। चन्द्रमा अनुसार राशि र नक्षत्रका पद अनुसार नाम राखिन्छ। त्यही आधारमा व्यक्तिको दैनिकीको विषयमा भविष्यवाणी हुन्छ। खबरहबका लागि ज्योतिष पण्डित [&#8230;]",
-      "published": "2026-12-31T23:52:10+00:00",
-      "source": "Khabarhub",
-      "category": "nepal",
-      "image": "",
-      "related_sources": [
-        "Khabarhub"
-      ],
-      "id": "265534ef1ac80f1c",
-      "source_count": 1,
-      "verified": false,
-      "local": false,
-      "score": 108.8,
-      "story_size": 1
-    },
-    {
-      "title": "शार्क ट्यांकबाट ‘लेकबेसी’ ले पायो डेढ करोड लगानी",
-      "link": "https://www.onlinekhabar.com/2027/01/2088589/lekbase-receives-rs-15-million-investment-from-shark-tank",
-      "description": "तीन जना शार्कले ३० प्रतिशत सेयरका लागि १ करोड ५० लाख रुपैयाँ लगानी गर्ने प्रस्तावमा डिल भयो ।",
-      "published": "2026-12-31T18:33:01+00:00",
+      "title": "साढे नौ वर्षसम्म हाट बजार अलपत्र पारेपछि पप्पु–शिवशक्ति जेभीको ठेक्का तोडियो, कालोसूचीमा राख्न सिफारिस",
+      "link": "https://www.onlinekhabar.com/2027/01/2088681/pappu-shiva-shakti-jvs-contract-terminated-after-stalling-the-market-for-nine-and-a-half-years-recommendation-to-blacklist",
+      "description": "१७ पुस, काठमाडौं । पूर्वाधार विकास मन्त्रालयले नवलपरासी (बर्दघाट सुस्ता पश्चिम) को रामग्राम नगरपालिका–२ स्थित हाट बजार निर्माण सुधार कार्य अलपत्र पार्ने निर्माण व्यवसायीसँगको ठेक्का सम्झौता अन्त्य गरेको छ । मन्त्रालय अन्तर्गतको सहरी विकास तथा भवन निर्माण विभागअन्तर्गतको सघन सहरी तथा भवन निर्माण आयोजना, रुपन्देहीले शुक्रबार सार्वजनिक सूचना जारी गर्दै मकवानपुरको हेटौँडा–४ स्थित पप्पु–शिवशक्ति जेभीसँगको [&#8230;]",
+      "published": "2027-01-01T04:44:24+00:00",
       "source": "OnlineKhabar",
       "category": "business",
       "image": "",
       "related_sources": [
         "OnlineKhabar"
       ],
-      "id": "9e05330eb798f99f",
+      "id": "2fac750fecaa77bf",
+      "source_count": 1,
+      "verified": false,
+      "local": true,
+      "score": 119.0,
+      "story_size": 1
+    },
+    {
+      "title": "कांग्रेस मकवानपुरको सभापतिमा धेरै मत पाएका पराजुली सर्वसम्मत",
+      "link": "https://www.onlinekhabar.com/2027/01/2088668/parajuli-who-received-the-most-votes-is-unanimously-elected-as-the-president-of-the-congress-makawanpur",
+      "description": "१७ पुस, हेटौंडा । नेपाली कांग्रेस मकवानपुरको जिल्ला सभापतिमा आनन्दराम पराजुली निर्वाचित भएका छन् । सभापति पदका चार जनाले उम्मेदवारी दिएका थिए । उनीहरू कसैले पनि ५१ प्रतिशत मत प्राप्त गर्न सकेनन् । पराजुलीलाई कांग्रेसका केन्द्रीय सदस्य तथा जिल्ला नेताहरूसहितको सर्वपक्षीय बैठकले सर्वसम्मत रूपमा सभापतिमा निर्वाचित भएको घोषणा गरिएको हो । यसअघि भएको अधिवेशनमा पराजुली [&#8230;]",
+      "published": "2027-01-01T04:14:00+00:00",
+      "source": "OnlineKhabar",
+      "category": "politics",
+      "image": "",
+      "related_sources": [
+        "OnlineKhabar"
+      ],
+      "id": "5e41171206226765",
+      "source_count": 1,
+      "verified": false,
+      "local": true,
+      "score": 116.9,
+      "story_size": 1
+    },
+    {
+      "title": "सन् २०२६ मा नेपालको पर्यटन : अपेक्षा धेरै, प्रगति मध्यम",
+      "link": "https://nepalsamaya.com/detail/149027",
+      "description": "",
+      "published": "2027-01-01T12:40:25+05:45",
+      "source": "Nepal Samaya",
+      "category": "nepal",
+      "image": "https://nepalsamaya.com/uploads/posts/himal5465465-1798786500.jpg",
+      "related_sources": [
+        "Nepal Samaya"
+      ],
+      "id": "d100cf94d47b9d70",
       "source_count": 1,
       "verified": false,
       "local": false,
-      "score": 87.5,
-      "story_size": 1
+      "score": 112.7,
+      "story_size": 1,
+      "image_local": "images/news_cbe43ce39dd1005c050f.jpg"
     }
   ],
-  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. पशुपालनबाटै मासिक दस लाख !\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/234615\n\n2. इस्वी संवत्‌को नयाँ वर्ष आजदेखि सुरु\nस्रोत: Baahrakhari\nhttps://baahrakhari.com/detail/511937\n\n3. शुक्रबारका लागि कुन विदेशी मुद्राको विनिमय दर कति ?\nस्रोत: Khabarhub\nhttps://khabarhub.com/2027/01/1063855/\n\n4. शुक्रबार, सन्तोषी माता र वैभवलक्ष्मीको पूजा\nस्रोत: Khabarhub\nhttps://khabarhub.com/2027/01/1063853/\n\n5. आज २०८३ साल पुस १७ गते शुक्रबारको राशिफल\nस्रोत: Khabarhub\nhttps://khabarhub.com/2027/01/1063849/\n\n6. शार्क ट्यांकबाट ‘लेकबेसी’ ले पायो डेढ करोड लगानी\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2027/01/2088589/lekbase-receives-rs-15-million-investment-from-shark-tank\n\n— I Am From Hetauda"
+  "whatsapp": "🇳🇵 आजका प्रमुख समाचार\n\n1. फेवातालमा डुबेर एक चिनियाँ नागरिकको मृत्यु\nस्रोत: Khabarhub, Thaha Khabar, Kendrabindu\nhttps://khabarhub.com/2027/01/1063940/\n\n2. जाडो छल्न सहर झरे भोटखोलावासी\nस्रोत: Thaha Khabar, Khabarhub\nhttps://www.thahakhabar.com/detail/314761\n\n3. हेटौँडामा दुई मोटरसाइकल ठोक्किँदा भारतीय नागरिकको मृत्यु, तीन घाइते\nस्रोत: Khabarhub, Ratopati\nhttps://khabarhub.com/2027/01/1063929/\n\n4. मोटरसाइकल दुर्घटनामा एकको मृत्यु, तीन जना घाइते\nस्रोत: Gorkhapatra Online\nhttps://gorkhapatraonline.com/news/234666\n\n5. सरकारी स्रोतसाधनमा मितव्ययिता अपनाउन मन्त्री आलेको आग्रह\nस्रोत: Ratopati\nhttps://www.ratopati.com/story/615589/minister-ale-urges-government-to-adopt-frugality-in-resources\n\n6. साढे नौ वर्षसम्म हाट बजार अलपत्र पारेपछि पप्पु–शिवशक्ति जेभीको ठेक्का तोडियो, कालोसूचीमा राख्न सिफारिस\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2027/01/2088681/pappu-shiva-shakti-jvs-contract-terminated-after-stalling-the-market-for-nine-and-a-half-years-recommendation-to-blacklist\n\n7. कांग्रेस मकवानपुरको सभापतिमा धेरै मत पाएका पराजुली सर्वसम्मत\nस्रोत: OnlineKhabar\nhttps://www.onlinekhabar.com/2027/01/2088668/parajuli-who-received-the-most-votes-is-unanimously-elected-as-the-president-of-the-congress-makawanpur\n\n8. सन् २०२६ मा नेपालको पर्यटन : अपेक्षा धेरै, प्रगति मध्यम\nस्रोत: Nepal Samaya\nhttps://nepalsamaya.com/detail/149027\n\n— I Am From Hetauda"
 }
